@@ -87,10 +87,10 @@ def quad_contains(q, p, eps=1e-9):
     return all(v >= -eps for v in s) or all(v <= eps for v in s)
 
 HUBS = [
-    dict(key='design', title='GLOBAL AI DESIGN HUB', col=(236, 78, 172), piece='L', uv=(0.5, 0.80), R=0.20, z=0.55, reveal=11.9),
-    dict(key='supply', title='GLOBAL SUPPLY CHAIN HUB', col=(104, 196, 255), piece='L', uv=(0.5, 0.25), R=0.135, z=-0.30, reveal=16.8),
-    dict(key='manufacturing', title='GLOBAL MANUFACTURING HUB', col=(160, 140, 255), piece='R', uv=(0.30, 0.82), R=0.135, z=0.40, reveal=20.6),
-    dict(key='hr', title='GLOBAL HR HUB', col=(112, 226, 214), piece='R', uv=(0.70, 0.18), R=0.135, z=-0.40, reveal=23.8),
+    dict(key='design', title='GLOBAL AI DESIGN HUB', col=(236, 78, 172), piece='L', uv=(0.5, 0.80), R=0.20, z=0.55, reveal=11.9, leave=15.0),
+    dict(key='supply', title='GLOBAL SUPPLY CHAIN HUB', col=(104, 196, 255), piece='L', uv=(0.5, 0.25), R=0.135, z=-0.30, reveal=16.8, leave=19.3),
+    dict(key='manufacturing', title='GLOBAL MANUFACTURING HUB', col=(160, 140, 255), piece='R', uv=(0.30, 0.82), R=0.135, z=0.40, reveal=20.6, leave=23.2),
+    dict(key='hr', title='GLOBAL HR HUB', col=(112, 226, 214), piece='R', uv=(0.70, 0.18), R=0.135, z=-0.40, reveal=23.8, leave=27.6),
 ]
 
 rng = np.random.default_rng(11)
@@ -385,7 +385,7 @@ KEYS = [
     (14.3,    DES + V(0.10, -0.62, 2.35), DES + V(0.85, 0.20, 0), (0, 0)),
     (15.9,    L3(DES, SUP, 0.55) + V(-0.55, -0.35, 1.45), SUP + V(0.2, 0.0, 0), (0, 0)),
     (17.4,    SUP + V(-0.30, -0.45, 2.45), SUP + V(0.55, 0.02, 0), (0, 0)),
-    (18.9,    SUP + V(0.25, -0.55, 2.45), SUP + V(1.15, -0.5, 0), (0, 0)),
+    (18.9,    SUP + V(0.25, -0.55, 2.45), SUP + V(1.15, -0.25, 0), (0, 0)),
     (20.25,   L3(SUP, MAN, 0.55) + V(-0.55, 0.25, 3.2), L3(SUP, MAN, 0.88), (0, 0)),
     (21.5,    MAN + V(-0.45, 0.05, 2.55), MAN + V(0.55, -0.05, 0), (0, 0)),
     (22.8,    MAN + V(0.05, -0.35, 2.35), MAN + V(0.90, 0.25, 0), (0, 0)),
@@ -639,7 +639,7 @@ def render(t):
             sig = coc_sigma(z, zf) * dof_k
             k = hub_fade * net_in * near_fade(z) * depth_fade(z)
             layers[bin_of(sig)].append((z, 'hub', (h, Pn, (sx, sy), z, grow, rv, k, t)))
-            la = sstep(0.3, 1.0, rv) * (1 - sstep(27.0, 28.2, t)) * k
+            la = sstep(0.3, 1.0, rv) * (1 - sstep(h['leave'] - 0.8, h['leave'], t)) * k
             if la > 0.003:
                 cap_px = FOC * 0.055 / z
                 la *= sstep(6.0 * SS, 14.0 * SS, cap_px)
