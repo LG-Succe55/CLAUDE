@@ -3,8 +3,6 @@
 #
 #   ./build.sh <A1.mp4> <logo.svg> <out_dir> [width height]
 #
-# <logo.svg> must be the OFFICIAL Stellantis wordmark vector for final delivery.
-# (source/standin.svg is a labelled placeholder used only for previews.)
 set -euo pipefail
 A1=$1; SVG=$2; OUT=$3; W=${4:-1920}; H=${5:-1080}
 HERE=$(cd "$(dirname "$0")" && pwd)

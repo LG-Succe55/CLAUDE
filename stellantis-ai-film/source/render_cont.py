@@ -1,8 +1,8 @@
 """STELLANTIS AI | INTELLIGENCE AMPLIFIED -- procedural continuation renderer.
 
 Renders film time [T_START, 45.0) (the part after the approved A1 footage):
-  A1 last frame -> push into GLOBAL AI DESIGN HUB -> 3D space-frame network with
-  four AI hubs -> pullback reveals the network IS the master AI logo ->
+  A1 last frame -> push into GLOBAL AI DESIGN HUB -> organic neural network with
+  four global hubs -> pullback reveals the network IS the master AI logo ->
   consolidation into the solid identity + INTELLIGENCE AMPLIFIED ->
   geometric transformation into the STELLANTIS wordmark (official SVG target) -> hold.
 
@@ -69,143 +69,211 @@ NM = {'L': (4, 11), 'G': (4, 3), 'R': (4, 7)}
 DIAG = {'L': 'main', 'G': 'anti', 'R': 'anti'}
 APEX = np.array([(QUAD['L'][1][0] + QUAD['G'][0][0]) / 2, QUAD['L'][1][1]])
 
-# ----------------------------------------------------------------- network graph (world: x right, y up, z toward camera)
-LAYERS = [-0.45, 0.0, 0.45]
-nodes = []          # dict(p0=world xyz, piece, i, j, k, local=(x,y))
-node_idx = {}
-def add_node(piece, i, j, k, loc):
-    key = (piece, i, j, k)
-    p = np.array([loc[0], -loc[1], LAYERS[k]])
-    # merge coincident nodes (G/L share the apex)
-    for kk, idx in node_idx.items():
-        if kk[3] == k and np.linalg.norm(nodes[idx]['p0'] - p) < 0.06:
-            node_idx[key] = idx; return idx
-    node_idx[key] = len(nodes)
-    nodes.append({'p0': p, 'piece': piece, 'i': i, 'j': j, 'k': k, 'loc': np.array(loc)})
-    return node_idx[key]
+# ----------------------------------------------------------------- organic neural network
+# Every node has a home position inside the master AI logo (local plane units, y down).
+# During the journey the nodes float on a smooth 3D displacement field (the network reads as
+# a loose, living web); during the pullback the field relaxes to zero and the same nodes and
+# strands settle into the logo plane: the network itself becomes the logo.
+from scipy.spatial import Delaunay
+def cross2(a, b): return a[0] * b[1] - a[1] * b[0]
 
-def lattice_point(q, n, m, i, j):
-    TL, TR, BR, BL = q
-    a = TL + (TR - TL) * i / n; b = BL + (BR - BL) * i / n
-    return a + (b - a) * j / m
+def piece_point(piece, u, v):
+    TL, TR, BR, BL = QUAD[piece]
+    a = TL + (TR - TL) * u; b = BL + (BR - BL) * u
+    return a + (b - a) * v
 
-edges = set()
-cells = []          # (piece, local triangle 3x2, node ids front-layer)
+def quad_contains(q, p, eps=1e-9):
+    s = [(q[(i + 1) % 4][0] - q[i][0]) * (p[1] - q[i][1]) - (q[(i + 1) % 4][1] - q[i][1]) * (p[0] - q[i][0]) for i in range(4)]
+    return all(v >= -eps for v in s) or all(v <= eps for v in s)
+
+HUBS = [
+    dict(key='design', title='GLOBAL AI DESIGN HUB', col=(236, 78, 172), piece='L', uv=(0.5, 0.80), R=0.20, z=0.55, reveal=11.9),
+    dict(key='supply', title='GLOBAL SUPPLY CHAIN HUB', col=(104, 196, 255), piece='L', uv=(0.5, 0.25), R=0.135, z=-0.30, reveal=16.8),
+    dict(key='manufacturing', title='GLOBAL MANUFACTURING HUB', col=(160, 140, 255), piece='R', uv=(0.30, 0.82), R=0.135, z=0.40, reveal=20.6),
+    dict(key='hr', title='GLOBAL HR HUB', col=(112, 226, 214), piece='R', uv=(0.70, 0.18), R=0.135, z=-0.40, reveal=23.8),
+]
+
+rng = np.random.default_rng(11)
+NLOC, NPIECES, NBND, NKIND = [], [], [], []      # kind: 0 node, 1 big node, 2 hub
+def add_node(p, piece, bnd, kind=0):
+    for i, q in enumerate(NLOC):
+        if np.linalg.norm(q - p) < 0.05:
+            NPIECES[i].add(piece); NBND[i] = NBND[i] or bnd; return i
+    NLOC.append(np.array(p, float)); NPIECES.append({piece}); NBND.append(bnd); NKIND.append(kind)
+    return len(NLOC) - 1
+
+for h in HUBS:
+    h['loc'] = piece_point(h['piece'], *h['uv'])
+DENS = {'L': 2.5, 'G': 4.8, 'R': 2.6}
 for piece in 'LGR':
-    n, m = NM[piece]; q = QUAD[piece]
-    for k in range(3):
-        for i in range(n + 1):
-            for j in range(m + 1):
-                add_node(piece, i, j, k, lattice_point(q, n, m, i, j))
-    for k in range(3):
-        I = lambda i, j: node_idx[(piece, i, j, k)]
-        for i in range(n + 1):
-            for j in range(m + 1):
-                if i < n: edges.add(tuple(sorted((I(i, j), I(i + 1, j)))))
-                if j < m: edges.add(tuple(sorted((I(i, j), I(i, j + 1)))))
-                if i < n and j < m:
-                    if DIAG[piece] == 'main': edges.add(tuple(sorted((I(i, j), I(i + 1, j + 1)))))
-                    else: edges.add(tuple(sorted((I(i + 1, j), I(i, j + 1)))))
-    for k in range(2):
-        for i in range(n + 1):
-            for j in range(m + 1):
-                a = node_idx[(piece, i, j, k)]; b = node_idx[(piece, i, j, k + 1)]
-                edges.add(tuple(sorted((a, b))))
-                if (i + j + k) % 2 == 0 and i < n:
-                    edges.add(tuple(sorted((a, node_idx[(piece, i + 1, j, k + 1)]))))
-    # cells (front layer ids, used for consolidation fill & L dissolve)
-    for i in range(n):
-        for j in range(m):
-            P = lambda a, b: lattice_point(q, n, m, a, b)
-            F = lambda a, b: node_idx[(piece, a, b, 2)]
-            if DIAG[piece] == 'main':
-                tris = [((i, j), (i + 1, j), (i + 1, j + 1)), ((i, j), (i + 1, j + 1), (i, j + 1))]
-            else:
-                tris = [((i, j), (i + 1, j), (i, j + 1)), ((i + 1, j), (i + 1, j + 1), (i, j + 1))]
-            for t in tris:
-                cells.append({'piece': piece, 'tri': np.array([P(*v) for v in t]), 'ids': [F(*v) for v in t]})
-# bridges G -> R across the gap (fade away during consolidation)
-bridges = set()
-for k in (1, 2):
-    for i in range(NM['G'][0] + 1):
-        g = node_idx[('G', i, NM['G'][1], k)]
-        gp = nodes[g]['p0']
-        best = min((np.linalg.norm(nodes[node_idx[('R', ii, 0, k)]]['p0'] - gp), node_idx[('R', ii, 0, k)])
-                   for ii in range(NM['R'][0] + 1))
-        e = tuple(sorted((g, best[1]))); edges.add(e); bridges.add(e)
-edges = sorted(edges)
-EDGE_A = np.array([e[0] for e in edges]); EDGE_B = np.array([e[1] for e in edges])
-IS_BRIDGE = np.array([e in bridges for e in edges])
-P0 = np.array([nd['p0'] for nd in nodes])
-NN = len(nodes)
+    q = QUAD[piece]
+    for i in range(4):
+        a, b = q[i], q[(i + 1) % 4]
+        n = max(1, int(round(np.linalg.norm(b - a) / 0.72)))
+        for k in range(n):
+            add_node(a + (b - a) * k / n, piece, True)
+    for h in HUBS:
+        if h['piece'] == piece:
+            h['node'] = add_node(h['loc'], piece, False, 2)
+    area = 0.5 * abs(sum(q[i][0] * q[(i + 1) % 4][1] - q[(i + 1) % 4][0] * q[i][1] for i in range(4)))
+    want = int(area * DENS[piece]); got = 0
+    rmin = 0.42 if piece != 'G' else 0.34
+    for _ in range(6000):
+        if got >= want: break
+        p = piece_point(piece, rng.uniform(0.08, 0.92), rng.uniform(0.05, 0.95))
+        ok = True
+        for i, qn in enumerate(NLOC):
+            if piece not in NPIECES[i]: continue
+            dmin = rmin if NKIND[i] != 2 else max(rmin, 0.62)
+            if np.linalg.norm(qn - p) < dmin: ok = False; break
+        if ok:
+            add_node(p, piece, False, 1 if rng.random() < (0.22 if piece == 'G' else 0.08) else 0); got += 1
+NLOC = np.array(NLOC); NN = len(NLOC)
+HUB_NODES = {h['node'] for h in HUBS}
+
+# per-piece Delaunay: cells (exactly tile each quad -> consolidation) and candidate strands
+cells, edges_set = [], set()
+on_edge = lambda i, j, q: any(
+    abs(cross2(q[(k + 1) % 4] - q[k], NLOC[i] - q[k])) < 1e-6 and abs(cross2(q[(k + 1) % 4] - q[k], NLOC[j] - q[k])) < 1e-6
+    for k in range(4))
+for piece in 'LGR':
+    ids = [i for i in range(NN) if piece in NPIECES[i]]
+    tri = Delaunay(NLOC[ids])
+    for s in tri.simplices:
+        g = [ids[k] for k in s]
+        T = NLOC[g]
+        if abs(cross2(T[1] - T[0], T[2] - T[0])) < 1e-6: continue
+        cells.append({'piece': piece, 'tri': T.copy(), 'ids': g})
+        for a, b in ((g[0], g[1]), (g[1], g[2]), (g[0], g[2])):
+            e = tuple(sorted((a, b)))
+            if e in edges_set: continue
+            bnd = NBND[a] and NBND[b] and on_edge(a, b, QUAD[piece])
+            hub = a in HUB_NODES or b in HUB_NODES
+            if bnd or hub or rng.random() < 0.6:
+                edges_set.add(e)
+edges = sorted(edges_set)
+deg = np.zeros(NN, int)
+for a, b in edges: deg[a] += 1; deg[b] += 1
+# bridging strands between the pieces (they dissolve as the logo resolves)
+BRIDGES = []
+Gb = [i for i in range(NN) if 'G' in NPIECES[i] and abs(NLOC[i][1] - QUAD['G'][2][1]) < 1e-6]
+Rt = [i for i in range(NN) if 'R' in NPIECES[i] and abs(NLOC[i][1] - QUAD['R'][0][1]) < 1e-6]
+for g in Gb:
+    r = min(Rt, key=lambda r: np.linalg.norm(NLOC[r] - NLOC[g])); BRIDGES.append((g, r))
+Lr = [i for i in range(NN) if 'L' in NPIECES[i] and NLOC[i][0] > -2.9 and 'G' not in NPIECES[i]]
+Rl = [i for i in range(NN) if 'R' in NPIECES[i]]
+cand = sorted(((np.linalg.norm(NLOC[a] - NLOC[b]), a, b) for a in Lr for b in Rl if np.linalg.norm(NLOC[a] - NLOC[b]) < 3.6))
+used = set()
+for d, a, b in cand:
+    if a in used or b in used: continue
+    BRIDGES.append((a, b)); used.update((a, b))
+    if len(used) >= 10: break
+NB_EDGE = len(edges)
+edges = edges + [tuple(sorted(b)) for b in BRIDGES]
+EA = np.array([e[0] for e in edges]); EB = np.array([e[1] for e in edges])
+IS_BRIDGE = np.arange(len(edges)) >= NB_EDGE
+NE = len(edges)
 adj = [[] for _ in range(NN)]
 for ei, (a, b) in enumerate(edges):
     adj[a].append((b, ei)); adj[b].append((a, ei))
-print(f'network: {NN} nodes, {len(edges)} members, {len(cells)} cells', file=sys.stderr)
 
-# ----------------------------------------------------------------- hubs
-def nearest_front(piece, loc):
-    best = None
-    for (pc, i, j, k), idx in node_idx.items():
-        if pc == piece and k == 2:
-            d = np.linalg.norm(nodes[idx]['loc'] - loc)
-            if best is None or d < best[0]: best = (d, idx)
-    return best[1]
-def piece_point(piece, u, v):
-    q = QUAD[piece]; return lattice_point(q, 1, 1, u, v)
-
-HUBS = [
-    dict(key='design', title='DESIGN AI HUB', sub='DESIGN AMPLIFIED', col=(196, 120, 255),
-         node=nearest_front('G', piece_point('G', 0.5, 0.45)), reveal=12.2, icon='design'),
-    dict(key='engineering', title='ENGINEERING AI HUB', sub='ENGINEERING AMPLIFIED', col=(96, 206, 255),
-         node=nearest_front('L', piece_point('L', 0.5, 0.27)), reveal=18.5, icon='gear'),
-    dict(key='manufacturing', title='MANUFACTURING AI HUB', sub='MANUFACTURING AMPLIFIED', col=(255, 168, 104),
-         node=nearest_front('L', piece_point('L', 0.5, 0.80)), reveal=21.8, icon='factory'),
-    dict(key='finance', title='FINANCE AI HUB', sub='FINANCE AMPLIFIED', col=(112, 232, 196),
-         node=nearest_front('R', piece_point('R', 0.5, 0.70)), reveal=24.5, icon='finance'),
-]
-HUB_Z = 0.62
+# smooth 3D displacement field (journey state)
+def zfield(x, y):
+    return 0.95 * np.sin(0.62 * x + 0.9) * np.cos(0.45 * y - 0.3) + 0.45 * np.sin(1.25 * y + 0.55 * x + 1.7)
+X, Y = NLOC[:, 0], NLOC[:, 1]
+Z = zfield(X, Y)
+GC_LOC = piece_point('G', 0.6, 0.5)
+Z += -0.75 * np.exp(-np.sum((NLOC - GC_LOC) ** 2, 1) / 1.3 ** 2)          # the far cluster recedes
 for h in HUBS:
-    p = P0[h['node']].copy(); h['c0'] = np.array([p[0], p[1], HUB_Z])
+    corr = h['z'] - Z[h['node']]
+    Z += corr * np.exp(-np.sum((NLOC - h['loc']) ** 2, 1) / 0.9 ** 2)
+interior = ~np.array(NBND)
+Z += interior * rng.normal(0, 0.24, NN) * np.array([k != 2 for k in NKIND])
+JXY = rng.normal(0, 0.11, (NN, 2)) * (interior & np.array([k != 2 for k in NKIND]))[:, None]
+OFF = np.stack([JXY[:, 0], -JXY[:, 1], Z], 1)                  # world offset (x, y up, z)
+P_LOGO = np.stack([X, -Y, np.zeros(NN)], 1)
+PHASE = rng.uniform(0, 2 * np.pi, NN)
+GC_NODE = int(np.argmin(np.linalg.norm(NLOC - GC_LOC, axis=1)))
+NODE_R = np.where(np.array(NKIND) == 1, 0.05, 0.026)
+NODE_COL = [((150, 175, 255) if rng.random() < 0.55 else (186, 150, 255)) for _ in range(NN)]
+for h in HUBS: NODE_COL[h['node']] = h['col']
+# strand bow: mostly out of plane, a little sideways
+BOW = np.zeros((NE, 3))
+for ei in range(NE):
+    d = P_LOGO[EB[ei]] - P_LOGO[EA[ei]]; L_ = np.linalg.norm(d)
+    side = np.array([-d[1], d[0], 0]) / max(L_, 1e-6)
+    BOW[ei] = side * rng.normal(0, 0.10) * L_ + np.array([0, 0, rng.normal(0, 0.16) * L_])
+E_PHASE = rng.uniform(0, 2 * np.pi, NE)
+E_COL = np.array([mix(NODE_COL[EA[i]], NODE_COL[EB[i]], 0.5) for i in range(NE)])
 
-# hub-to-hub routes (Dijkstra over members; excluding back layer for clarity)
-def route(a, b):
-    dist = {a: 0.0}; prev = {}; pq = [(0.0, a)]
-    while pq:
-        d, u = heapq.heappop(pq)
-        if u == b: break
-        if d > dist[u]: continue
-        for v, ei in adj[u]:
-            if nodes[v]['k'] == 0: continue
-            w = np.linalg.norm(P0[u] - P0[v]) * (1.0 if nodes[v]['k'] == 2 else 1.15)
-            if d + w < dist.get(v, 1e9):
-                dist[v] = d + w; prev[v] = u; heapq.heappush(pq, (d + w, v))
-    path = [b]
-    while path[-1] != a: path.append(prev[path[-1]])
-    return path[::-1]
-ROUTES = []
-for ia in range(4):
-    for ib in range(4):
-        if ia != ib:
-            ROUTES.append((ia, ib, route(HUBS[ia]['node'], HUBS[ib]['node'])))
+# hub-to-hub intelligence threads: bundles of three strands (sketch), multidirectional exchange
+THREAD_PAIRS = [(0, 1), (0, 2), (1, 2), (2, 3), (1, 3), (0, 3), (1, 'gc'), (3, 'gc')]
+THREADS = []
+for a, b in THREAD_PAIRS:
+    na = HUBS[a]['node']; nb = GC_NODE if b == 'gc' else HUBS[b]['node']
+    d = P_LOGO[nb] - P_LOGO[na]; L_ = np.linalg.norm(d)
+    side = np.array([-d[1], d[0], 0]) / L_
+    lift = rng.uniform(0.6, 1.05) * (1 if len(THREADS) % 2 == 0 else -1)
+    strands = []
+    for k in range(3):
+        strands.append(np.array([0, 0, lift]) + side * (0.16 * L_ * rng.uniform(-0.3, 0.3) + 0.07 * (k - 1))
+                       + np.array([0, 0, 0.06 * (k - 1)]))
+    ca = HUBS[a]['col']; cb = (186, 150, 255) if b == 'gc' else HUBS[b]['col']
+    THREADS.append(dict(a=na, b=nb, bows=strands, ca=ca, cb=cb, ph=rng.uniform(0, 6.28)))
+print(f'organic network: {NN} nodes, {NE} strands, {len(THREADS)} hub threads, {len(cells)} cells', file=sys.stderr)
 
-rng = np.random.default_rng(7)
-PULSES = []       # (t_start, path node list, speed, color, size)
-for ia, ib, path in ROUTES:
-    t = T_START + rng.uniform(0, 1.2)
-    while t < 33.0:
-        PULSES.append((t, path, rng.uniform(1.7, 2.3), HUBS[ia]['col'], 1.0))
-        t += rng.uniform(0.9, 1.6)
-for _ in range(420):           # ambient exchange: short random walks across the structure
-    t = rng.uniform(T_START, 33.0)
-    u = int(rng.integers(NN)); path = [u]
-    for _s in range(int(rng.integers(3, 8))):
-        nxt = [v for v, _e in adj[u] if v not in path]
+def settle_of(t):
+    return s5((t - 28.0) / 3.8)
+
+def node_positions(t):
+    s = settle_of(t)
+    P = P_LOGO + OFF * (1 - s)
+    P[:, 2] += 0.05 * np.sin(0.8 * t + PHASE) * (1 - s)
+    return P, s
+
+NSEG = 8
+_U = np.linspace(0, 1, NSEG + 1)[:, None]
+def edge_curves(P, t, s):
+    A, B = P[EA], P[EB]
+    und = np.sin(0.9 * t + E_PHASE)[:, None] * np.array([0, 0, 0.035])
+    C = (A + B) / 2 + (BOW + und) * (1 - s)
+    u = _U[None]
+    return (1 - u) ** 2 * A[:, None] + 2 * u * (1 - u) * C[:, None] + u ** 2 * B[:, None]     # NE x 9 x 3
+
+TSEG = 16
+_TU = np.linspace(0, 1, TSEG + 1)[:, None]
+def thread_curves(P, t, s):
+    out = []
+    for th in THREADS:
+        A, B = P[th['a']], P[th['b']]
+        cs = []
+        for k, bw in enumerate(th['bows']):
+            C = (A + B) / 2 + bw * (1 - s) + np.array([0, 0, 0.04 * math.sin(0.7 * t + th['ph'] + k)])
+            u = _TU
+            cs.append((1 - u) ** 2 * A + 2 * u * (1 - u) * C + u ** 2 * B)
+        out.append(cs)
+    return out
+
+# pulses: (t0, kind, ref, direction, speed, colour, size)
+PULSES = []
+for ti, th in enumerate(THREADS):
+    for direction in (1, -1):                    # both ways along every thread
+        t = T_START + rng.uniform(0.3, 2.0)
+        while t < 31.5:
+            col = th['ca'] if direction == 1 else th['cb']
+            PULSES.append((t, 'thread', (ti, int(rng.integers(3))), direction, rng.uniform(1.6, 2.2), col, 1.0))
+            t += rng.uniform(1.1, 2.0)
+for _ in range(520):                            # ambient exchange: short walks across the web
+    t = rng.uniform(T_START, 31.5)
+    u = int(rng.integers(NN)); path = [u]; eids = []
+    for _s in range(int(rng.integers(3, 7))):
+        nxt = [(v, e) for v, e in adj[u] if v not in path]
         if not nxt: break
-        u = int(rng.choice(nxt)); path.append(u)
-    if len(path) > 2:
-        col = [(120, 200, 255), (170, 130, 255), (225, 120, 220)][int(rng.integers(3))]
-        PULSES.append((t, path, rng.uniform(1.0, 1.6), col, 0.6))
+        v, e = nxt[int(rng.integers(len(nxt)))]
+        path.append(v); eids.append(e); u = v
+    if len(eids) >= 2:
+        col = [(120, 196, 255), (176, 140, 255), (230, 110, 196)][int(rng.integers(3))]
+        PULSES.append((t, 'walk', (path, eids), 1, rng.uniform(1.0, 1.5), col, 0.6))
 
 # ----------------------------------------------------------------- Stellantis target (local plane units)
 A_HEIGHT = QUAD['L'][2][1] - QUAD['L'][0][1]     # = 5.0
@@ -272,8 +340,8 @@ for rank, i in enumerate(order):
     LET[i]['side'] = -1 if i < AI_ else 1
 
 # constellation particles: L-piece front-layer nodes -> dots
-L_nodes = sorted({node_idx[('L', i, j, 2)] for i in range(NM['L'][0] + 1) for j in range(NM['L'][1] + 1)})
-src = np.array([nodes[n]['loc'] for n in L_nodes])
+# constellation particles: network nodes lift off their home positions -> official dots
+src = NLOC.copy()
 dst = np.array([[d['x'], d['y']] for d in DOTS]) if DOTS else np.zeros((0, 2))
 PART = []
 if len(dst):
@@ -281,25 +349,23 @@ if len(dst):
     srcR = np.repeat(np.arange(len(src)), reps)
     cost = np.linalg.norm(src[srcR][:, None, :] - dst[None, :, :], axis=2)
     ri, ci = linear_sum_assignment(cost)
-    used = set()
     for r_, c_ in zip(ri, ci):
-        s_ = srcR[r_]; PART.append(dict(s=s_, d=c_, primary=True)); used.add(s_)
-    for s_ in range(len(src)):
-        if s_ not in used:
-            c_ = int(np.argmin(np.linalg.norm(dst - src[s_], axis=1)))
-            PART.append(dict(s=s_, d=c_, primary=False))
+        PART.append(dict(s=int(srcR[r_]), d=int(c_), primary=True))
 for k_, p in enumerate(PART):
     a, b = src[p['s']], dst[p['d']]
     v = b - a; nrm = np.array([-v[1], v[0]])
-    p['a'] = a; p['b'] = b; p['ctrl'] = (a + b) / 2 + nrm * (0.22 + 0.1 * math.sin(k_ * 1.7))
+    p['a'] = a; p['b'] = b; p['ctrl'] = (a + b) / 2 + nrm * (0.18 + 0.08 * math.sin(k_ * 1.7))
     rank = np.linalg.norm(a - APEX)
-    p['t0'] = 37.05 + 0.9 * rank / 6.0 + 0.05 * ((k_ * 7) % 5)
-    p['dur'] = 1.35 + 0.15 * ((k_ * 3) % 4) / 3
+    p['t0'] = 36.95 + 0.85 * rank / 6.0 + 0.05 * ((k_ * 7) % 5)
+    p['dur'] = 1.4 + 0.15 * ((k_ * 3) % 4) / 3
+    p['tint'] = NODE_COL[p['s']]
 
 # ----------------------------------------------------------------- camera
 VFOV = math.radians(30.0)
 FOC = (H / 2) / math.tan(VFOV / 2)
-DES, ENG, MAN, FIN = (h['c0'] for h in HUBS)
+HW = P_LOGO + OFF
+DES, SUP, MAN, HRH = (HW[h['node']] for h in HUBS)
+GCW = HW[GC_NODE]
 FRONT_D = 16.0
 FRONT_T = np.array([0.0, -0.43, 0.0])
 def wm_framing():
@@ -310,23 +376,24 @@ def wm_framing():
     return np.array([cx, cy, 0.0]), D
 WM_T, WM_D = wm_framing()
 V = lambda *a: np.array(a, float)
+def L3(a, b, u): return a + (b - a) * u
 # (time, camera position, look-at target, principal point offset px @1080p)
 KEYS = [
-    (T_START, DES + V(0.42, 0.06, 4.6), DES + V(0.0, 0.0, 0), (601, -6)),
-    (10.6,    DES + V(0.30, -0.06, 3.1), DES + V(-0.02, -0.02, 0), (180, -2)),
-    (12.4,    DES + V(0.12, -0.30, 2.95), DES + V(-0.02, -0.26, 0), (0, 0)),
-    (14.4,    DES + V(-0.30, -0.36, 2.75), DES + V(-0.12, -0.28, 0), (0, 0)),
-    (16.4,    DES + V(-1.10, -0.35, 3.3), DES + V(-1.5, -0.35, -0.1), (0, 0)),
-    (17.9,    ENG + V(0.90, 0.00, 3.0), ENG + V(0.15, -0.15, 0), (0, 0)),
-    (19.3,    ENG + V(0.25, -0.26, 2.9), ENG + V(0.02, -0.27, 0), (0, 0)),
-    (20.6,    ENG + V(-0.25, -0.42, 2.7), ENG + V(-0.08, -0.29, 0), (0, 0)),
-    (21.9,    MAN + V(0.70, 0.70, 3.4), MAN + V(0.10, 0.0, 0), (0, 0)),
-    (22.9,    MAN + V(0.22, -0.20, 2.9), MAN + V(0.02, -0.27, 0), (0, 0)),
-    (23.8,    MAN + V(-0.12, -0.40, 2.8), MAN + V(-0.03, -0.29, 0), (0, 0)),
-    (24.7,    (MAN + FIN) / 2 + V(-0.6, -0.1, 3.9), (MAN + FIN) / 2 + V(0.9, -0.2, 0), (0, 0)),
-    (25.4,    FIN + V(-0.28, -0.18, 2.95), FIN + V(-0.02, -0.26, 0), (0, 0)),
-    (27.0,    FIN + V(0.22, -0.40, 2.75), FIN + V(0.06, -0.29, 0), (0, 0)),
-    (29.3,    V(1.6, -1.2, 6.2), V(0.9, -0.9, 0), (0, 0)),
+    (T_START, DES + V(0.42, 0.06, 4.6), DES, (601, -6)),
+    (10.6,    DES + V(0.30, -0.06, 3.2), DES + V(0.05, 0.0, 0), (180, -2)),
+    (12.3,    DES + V(-0.30, -0.50, 2.6), DES + V(0.55, 0.02, 0), (0, 0)),
+    (14.3,    DES + V(0.10, -0.62, 2.35), DES + V(0.85, 0.20, 0), (0, 0)),
+    (15.9,    L3(DES, SUP, 0.55) + V(-0.55, -0.35, 1.45), SUP + V(0.2, 0.0, 0), (0, 0)),
+    (17.4,    SUP + V(-0.30, -0.45, 2.45), SUP + V(0.55, 0.02, 0), (0, 0)),
+    (18.9,    SUP + V(0.25, -0.55, 2.45), SUP + V(1.15, -0.5, 0), (0, 0)),
+    (20.25,   L3(SUP, MAN, 0.55) + V(-0.55, 0.25, 3.2), L3(SUP, MAN, 0.88), (0, 0)),
+    (21.5,    MAN + V(-0.45, 0.05, 2.55), MAN + V(0.55, -0.05, 0), (0, 0)),
+    (22.8,    MAN + V(0.05, -0.35, 2.35), MAN + V(0.90, 0.25, 0), (0, 0)),
+    (23.6,    L3(MAN, HRH, 0.5) + V(-0.6, -0.15, 1.7), HRH + V(0.2, 0.0, 0), (0, 0)),
+    (24.5,    HRH + V(-0.30, -0.45, 2.45), HRH + V(0.55, 0.02, 0), (0, 0)),
+    (26.2,    HRH + V(0.10, -0.62, 2.35), HRH + V(0.65, 0.35, 0), (0, 0)),
+    (27.2,    HRH + V(-0.15, -0.95, 3.3), L3(HRH, GCW, 0.6), (0, 0)),
+    (29.6,    V(4.6, -3.2, 8.2), V(0.6, -0.3, 0), (0, 0)),
     (32.0,    FRONT_T + V(0, 0, FRONT_D), FRONT_T, (0, 0)),
     (36.0,    FRONT_T + V(0, 0, FRONT_D * 1.02), FRONT_T, (0, 0)),
 ]
@@ -405,37 +472,6 @@ def coc_sigma(z, zf):
 def bin_of(sig):
     return int(np.argmin([abs(sig - b * SS) for b in NBINS]))
 
-# icon paths in hub-local units (ring radius = 1, y down)
-def icon_path(kind):
-    p = skia.Path()
-    if kind == 'gear':
-        p.addCircle(0, 0, 0.17)
-        for k in range(8):
-            a = k * math.pi / 4
-            pts = [(0.25, -0.055), (0.36, -0.045), (0.36, 0.045), (0.25, 0.055)]
-            for n_, (x, y) in enumerate(pts):
-                X = x * math.cos(a) - y * math.sin(a); Y = x * math.sin(a) + y * math.cos(a)
-                (p.moveTo if n_ == 0 else p.lineTo)(X, Y)
-        p.addCircle(0, 0, 0.26)
-    elif kind == 'factory':
-        p.moveTo(-0.38, 0.26); p.lineTo(-0.38, -0.02); p.lineTo(-0.2, 0.08); p.lineTo(-0.2, -0.02)
-        p.lineTo(-0.02, 0.08); p.lineTo(-0.02, -0.02); p.lineTo(0.16, 0.08); p.lineTo(0.16, -0.30)
-        p.lineTo(0.27, -0.30); p.lineTo(0.27, 0.08); p.lineTo(0.38, 0.08); p.lineTo(0.38, 0.26); p.close()
-        for x in (-0.28, -0.1, 0.08):
-            p.addRect(skia.Rect.MakeXYWH(x, 0.13, 0.08, 0.06))
-    elif kind == 'finance':
-        for x, h in ((-0.3, 0.2), (-0.1, 0.32), (0.1, 0.44)):
-            p.addRect(skia.Rect.MakeLTRB(x, 0.28 - h, x + 0.12, 0.28))
-        p.moveTo(-0.36, 0.0); p.lineTo(-0.08, -0.2); p.lineTo(0.08, -0.1); p.lineTo(0.34, -0.34)
-        p.moveTo(0.22, -0.34); p.lineTo(0.34, -0.34); p.lineTo(0.34, -0.22)
-    elif kind == 'design':
-        # pen nib
-        p.moveTo(0, 0.36); p.lineTo(-0.2, 0.0); p.lineTo(-0.12, -0.3); p.lineTo(0.12, -0.3); p.lineTo(0.2, 0.0); p.close()
-        p.moveTo(0, 0.36); p.lineTo(0, 0.02); p.addCircle(0, -0.02, 0.05)
-        p.moveTo(-0.16, -0.3); p.lineTo(0.16, -0.3)
-    return p
-ICONS = {h['icon']: icon_path(h['icon']) for h in HUBS}
-RING_R = 0.36
 
 TXT_PT = 100.0
 def text_blob(text, tf, size, track_em, center=True):
@@ -478,16 +514,17 @@ def draw_plate(canvas, t):
     canvas.drawImage(plate, 0, 0, skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear), p)
     canvas.restore()
 
-def network_state(t):
-    """per-node world positions & global fades for the 3D network."""
-    conv = s5((t - 32.0) / 1.6)                   # layers converge into the logo plane
-    P = P0.copy(); P[:, 2] *= (1 - conv)
-    alpha_net = 1.0
-    return P, conv
 
 def hub_state(h, t):
-    rev = clamp((t - h['reveal']) / 1.1)
-    return rev
+    return clamp((t - h['reveal']) / 1.1)
+
+def _arc_param(pts):
+    seg = np.linalg.norm(np.diff(pts, axis=0), axis=1)
+    return seg, np.concatenate([[0], np.cumsum(seg)])
+
+def _at(pts, seg, cum, sv):
+    sv = clamp(sv, 0, cum[-1]); k = int(np.clip(np.searchsorted(cum, sv) - 1, 0, len(seg) - 1))
+    return pts[k] + (pts[k + 1] - pts[k]) * ((sv - cum[k]) / max(seg[k], 1e-6))
 
 def render(t):
     surf = skia.Surface(W, H)
@@ -495,8 +532,8 @@ def render(t):
     canvas.clear(skia.Color4f(0, 0, 0, 1))
     cam = Cam(t)
     net_in = sstep(9.55, 10.9, t)                  # 3D world fades in under the push
-    solid = s5((t - 33.0) / 2.0)                   # cells close
-    net_vis = 1.0 - sstep(34.6, 35.6, t)           # lattice lines embed into the surfaces
+    net_vis = 1.0 - sstep(34.6, 35.6, t)           # strands embed into the surfaces
+    P, s = node_positions(t)
 
     # --- background: deep navy volume, fades to pure black for the identity
     bg_a = net_in * (1.0 - sstep(31.5, 34.0, t))
@@ -505,158 +542,193 @@ def render(t):
                                             [skia.Color4f(0.035, 0.05, 0.11, bg_a), skia.Color4f(0.008, 0.012, 0.03, bg_a), skia.Color4f(0, 0, 0, bg_a)],
                                             [0.0, 0.55, 1.0])
         canvas.drawPaint(skia.Paint(Shader=sh))
-        # volumetric light behind revealed hubs
-        for h in HUBS:
-            rv = hub_state(h, t)
+        for h in HUBS:                              # volumetric light behind the hubs
+            rv = 1.0 if h['key'] == 'design' else hub_state(h, t)
             if rv <= 0: continue
-            (sx, sy), z = cam.project(h['c0'] - V(0, 0, 0.8))
+            (sx, sy), z = cam.project(P[h['node']] - V(0, 0, 0.6))
             if z <= 0.2: continue
-            rad = FOC * 1.6 / z
-            a = 0.16 * rv * bg_a
+            rad = FOC * 1.5 / z
+            a = 0.15 * rv * bg_a
             sh = skia.GradientShader.MakeRadial(skia.Point(sx, sy), rad,
-                                                [c4(h['col'], a), c4(h['col'], a * 0.35), c4(h['col'], 0)], [0, 0.45, 1])
+                                                [c4(h['col'], a), c4(h['col'], a * 0.3), c4(h['col'], 0)], [0, 0.45, 1])
             canvas.drawPaint(skia.Paint(Shader=sh, BlendMode=skia.BlendMode.kPlus))
 
     draw_plate(canvas, t)
 
-    # --- 3D network
-    layers = [[] for _ in NBINS]       # per DOF bin: list of (z, draw fn)
+    layers = [[] for _ in NBINS]
     zf = None
     if t < 31.0:
-        # focus on the hub nearest the look-at point
         _, T_, _ = camera(t)
         zf = float(np.linalg.norm(T_ - cam.C))
-        zf = lerp(zf, None or zf, 0)
     dof_k = 1.0 - sstep(27.0, 30.5, t)
+    depth_fade = lambda z: math.exp(-max(0.0, z - 4.5) / 10.0) if t < 30 else 1.0
+    near_fade = lambda z: sstep(0.14, 0.55, z)
 
-    P, conv = network_state(t)
     if net_in > 0 and net_vis > 0 and t < 37.5:
-        S, Z = cam.project(P)
-        mem_w_world = 0.0042 * (1 - 0.35 * conv)
-        node_r_world = 0.017
-        # members
-        za, zb = Z[EDGE_A], Z[EDGE_B]
-        vis = (za > 0.15) & (zb > 0.15)
-        zm = 0.5 * (za + zb)
-        # base tone
-        for ei in np.nonzero(vis)[0]:
-            a_, b_ = EDGE_A[ei], EDGE_B[ei]
+        Cv = edge_curves(P, t, s)
+        S, Zc = cam.project(Cv.reshape(-1, 3))
+        S = S.reshape(NE, NSEG + 1, 2); Zc = Zc.reshape(NE, NSEG + 1)
+        zmin = Zc.min(1); zm = Zc.mean(1)
+        plane_boost = 0.25 * sstep(30.0, 32.0, t)
+        for ei in range(NE):
+            if zmin[ei] < 0.14: continue
             z = zm[ei]
-            w = max(0.7 * SS, FOC * mem_w_world * 2 / z)
-            depth_fade = math.exp(-max(0.0, z - 3.0) / 14.0) if t < 30 else 1.0
-            al = net_in * net_vis * depth_fade * (0.55 if nodes[a_]['k'] != 2 or nodes[b_]['k'] != 2 else 0.8)
-            if IS_BRIDGE[ei]: al *= 1.0 - sstep(32.0, 33.2, t)
-            if nodes[a_]['k'] == 0 and nodes[b_]['k'] == 0: al *= 0.75
-            if w < 1.0 * SS: al *= w / (1.0 * SS)
-            col = mix((150, 175, 235), (210, 214, 245), 0.4 if nodes[a_]['k'] == 2 else 0.0)
+            w = FOC * 0.0055 / z
+            al = net_in * net_vis * (0.5 + plane_boost) * near_fade(zmin[ei]) * depth_fade(z)
+            if IS_BRIDGE[ei]: al *= 1.0 - sstep(29.8, 31.8, t)
+            if al <= 0.004: continue
+            if w < 0.9 * SS: al *= w / (0.9 * SS); w = 0.9 * SS
             sig = coc_sigma(z, zf) * dof_k
-            layers[bin_of(sig)].append((z, 'line', (S[a_], S[b_], w, col, al)))
+            layers[bin_of(sig)].append((z, 'fil', (S[ei], w, E_COL[ei], al)))
+        # hub threads (bundled strands)
+        TC = thread_curves(P, t, s)
+        th_a = net_in * (1.0 - sstep(29.4, 31.6, t))
+        if th_a > 0:
+            for ti, th in enumerate(THREADS):
+                for k, cw in enumerate(TC[ti]):
+                    Sp, Zp = cam.project(cw)
+                    if Zp.min() < 0.14: continue
+                    z = Zp.mean()
+                    w = max(0.8 * SS, FOC * 0.0035 / z)
+                    al = th_a * 0.40 * near_fade(Zp.min()) * depth_fade(z)
+                    sig = coc_sigma(z, zf) * dof_k
+                    layers[bin_of(sig)].append((z, 'thread', (Sp, w, th['ca'], th['cb'], al)))
         # nodes
+        Sn, Zn = cam.project(P)
         for ni in range(NN):
-            z = Z[ni]
-            if z <= 0.15: continue
-            r = FOC * node_r_world / z
-            depth_fade = math.exp(-max(0.0, z - 3.0) / 14.0) if t < 30 else 1.0
-            al = net_in * net_vis * depth_fade * (1.0 if nodes[ni]['k'] == 2 else 0.6)
+            if NKIND[ni] == 2: continue
+            z = Zn[ni]
+            if z <= 0.14: continue
+            r = FOC * NODE_R[ni] / z
+            al = net_in * net_vis * near_fade(z) * depth_fade(z) * (0.85 if NKIND[ni] == 0 else 1.0)
             sig = coc_sigma(z, zf) * dof_k
-            layers[bin_of(sig)].append((z, 'node', (S[ni], max(r, 0.8 * SS), al)))
+            layers[bin_of(sig)].append((z, 'node', (Sn[ni], max(r, 0.9 * SS), NODE_COL[ni], al, NKIND[ni] == 1)))
         # pulses
-        for (t0, path, speed, col, size) in PULSES:
-            if t < t0: continue
-            pts = P[path]
-            seg = np.linalg.norm(np.diff(pts, axis=0), axis=1)
-            cum = np.concatenate([[0], np.cumsum(seg)])
-            s_ = (t - t0) * speed
-            if s_ > cum[-1] + 0.3: continue
-            def at(sv):
-                sv = clamp(sv, 0, cum[-1]); k = int(np.clip(np.searchsorted(cum, sv) - 1, 0, len(seg) - 1))
-                return pts[k] + (pts[k + 1] - pts[k]) * ((sv - cum[k]) / max(seg[k], 1e-6))
-            head = at(s_); tail = at(s_ - 0.28)
-            (hs, hz), (ts, tz) = cam.project(head), cam.project(tail)
-            if hz < 0.2 or tz < 0.2: continue
-            fade = min(1.0, s_ / 0.2, (cum[-1] + 0.3 - s_) / 0.3) * net_in * (1 - sstep(31.5, 33.5, t))
-            sig = coc_sigma(hz, zf) * dof_k
-            layers[bin_of(sig)].append((hz - 0.01, 'pulse', (hs, ts, FOC * 0.011 * size / hz, col, fade)))
-        # hubs
+        pf = net_in * (1 - sstep(31.0, 33.0, t))
+        if pf > 0:
+            for (t0, kind, ref, direction, speed, col, size) in PULSES:
+                if t < t0: continue
+                if kind == 'thread':
+                    ti, k = ref; pts = TC[ti][k]
+                    if direction < 0: pts = pts[::-1]
+                else:
+                    path, eids = ref
+                    if t - t0 > 6.0: continue
+                    parts = []
+                    for i_, e in enumerate(eids):
+                        c_ = Cv[e] if EA[e] == path[i_] else Cv[e][::-1]
+                        parts.append(c_ if i_ == 0 else c_[1:])
+                    pts = np.concatenate(parts)
+                seg, cum = _arc_param(pts)
+                s_ = (t - t0) * speed
+                if s_ > cum[-1] + 0.3: continue
+                head = _at(pts, seg, cum, s_); tail = _at(pts, seg, cum, s_ - 0.3)
+                (hs, hz), (ts, tz) = cam.project(head), cam.project(tail)
+                if hz < 0.2 or tz < 0.2: continue
+                fade = min(1.0, s_ / 0.2, (cum[-1] + 0.3 - s_) / 0.3) * pf * near_fade(hz) * depth_fade(hz)
+                sig = coc_sigma(hz, zf) * dof_k
+                layers[bin_of(sig)].append((hz - 0.01, 'pulse', (hs, ts, FOC * 0.010 * size / hz, col, fade)))
+        # hubs: luminous intelligence centres + environmental labels
+        hub_fade = 1.0 - sstep(31.4, 33.0, t)
         for h in HUBS:
             rv = hub_state(h, t)
-            if rv <= 0: continue
-            O = h['c0'].copy(); O[2] *= (1 - conv)
-            hub_fade = 1.0 - sstep(31.6, 33.2, t)
-            M, z = cam.plane_matrix(O, [1, 0, 0], [0, -1, 0])
-            if z <= 0.3: continue
+            grow = lerp(0.2, 1.0, s5((t - 10.3) / 1.5)) if h['key'] == 'design' else lerp(0.32, 1.0, ease_out(rv))
+            Pn = P[h['node']]
+            (sx, sy), z = cam.project(Pn)
+            if z <= 0.2: continue
             sig = coc_sigma(z, zf) * dof_k
-            cap_px = FOC * 0.085 / z
-            label_a = sstep(5.0 * SS, 16.0 * SS, cap_px) * (1 - sstep(28.0, 30.5, t))
-            layers[bin_of(sig)].append((z - 0.02, 'hub', (h, M, rv, hub_fade, label_a, t)))
+            k = hub_fade * net_in * near_fade(z) * depth_fade(z)
+            layers[bin_of(sig)].append((z, 'hub', (h, Pn, (sx, sy), z, grow, rv, k, t)))
+            la = sstep(0.3, 1.0, rv) * (1 - sstep(27.0, 28.2, t)) * k
+            if la > 0.003:
+                cap_px = FOC * 0.055 / z
+                la *= sstep(6.0 * SS, 14.0 * SS, cap_px)
+                layers[bin_of(sig)].append((z - 0.03, 'label', (h, Pn, rv, la)))
 
     def draw_item(c, kind, d):
-        if kind == 'line':
-            a, b, w, col, al = d
-            c.drawLine(a[0], a[1], b[0], b[1], paint(col, al, width=w))
+        if kind == 'fil':
+            pts, w, col, al = d
+            p = skia.Path(); p.moveTo(*pts[0])
+            for q in pts[1:]: p.lineTo(*q)
+            if w > 1.6 * SS:
+                c.drawPath(p, paint(col, 0.10 * al, width=w * 3.2, blur=w))
+            c.drawPath(p, paint(mix(col, (255, 255, 255), 0.25), al, width=w))
+        elif kind == 'thread':
+            pts, w, ca, cb, al = d
+            p = skia.Path(); p.moveTo(*pts[0])
+            for q in pts[1:]: p.lineTo(*q)
+            sh = skia.GradientShader.MakeLinear([skia.Point(*pts[0]), skia.Point(*pts[-1])], [c4(ca, al), c4(cb, al)])
+            c.drawPath(p, skia.Paint(AntiAlias=True, Shader=sh, Style=skia.Paint.kStroke_Style, StrokeWidth=w,
+                                     StrokeCap=skia.Paint.kRound_Cap, BlendMode=skia.BlendMode.kPlus))
         elif kind == 'node':
-            p, r, al = d
-            sh = skia.GradientShader.MakeRadial(skia.Point(p[0] - 0.3 * r, p[1] - 0.35 * r), r * 1.25,
-                                                [c4((255, 255, 255), al), c4((205, 210, 245), al), c4((120, 130, 200), al * 0.85)],
-                                                [0, 0.5, 1])
+            p, r, col, al, big = d
+            sh = skia.GradientShader.MakeRadial(skia.Point(*p), r * 3.2, [c4(col, 0.30 * al), c4(col, 0)], [0, 1])
+            c.drawCircle(p[0], p[1], r * 3.2, skia.Paint(AntiAlias=True, Shader=sh, BlendMode=skia.BlendMode.kPlus))
+            sh = skia.GradientShader.MakeRadial(skia.Point(p[0] - 0.25 * r, p[1] - 0.3 * r), r * 1.2,
+                                                [c4((255, 255, 255), al), c4(mix(col, (255, 255, 255), 0.45), al), c4(col, 0.7 * al)],
+                                                [0, 0.45, 1])
             c.drawCircle(p[0], p[1], r, skia.Paint(AntiAlias=True, Shader=sh))
+            if big:
+                c.drawCircle(p[0], p[1], r * 1.9, paint(col, 0.35 * al, width=max(0.7 * SS, r * 0.08)))
         elif kind == 'pulse':
             hs, ts, r, col, fade = d
-            sh = skia.GradientShader.MakeLinear([skia.Point(*ts), skia.Point(*hs)], [c4(col, 0), c4(col, 0.9 * fade)])
-            pp = skia.Paint(AntiAlias=True, Shader=sh, StrokeWidth=max(1.0 * SS, 1.4 * r), Style=skia.Paint.kStroke_Style,
+            sh = skia.GradientShader.MakeLinear([skia.Point(*ts), skia.Point(*hs)], [c4(col, 0), c4(col, 0.85 * fade)])
+            pp = skia.Paint(AntiAlias=True, Shader=sh, StrokeWidth=max(1.0 * SS, 1.3 * r), Style=skia.Paint.kStroke_Style,
                             StrokeCap=skia.Paint.kRound_Cap, BlendMode=skia.BlendMode.kPlus)
             c.drawLine(ts[0], ts[1], hs[0], hs[1], pp)
-            c.drawCircle(hs[0], hs[1], max(1.2 * SS, 2.2 * r), paint(col, 0.35 * fade, blur=max(1.0, 2.0 * r), blend=skia.BlendMode.kPlus))
-            c.drawCircle(hs[0], hs[1], max(0.8 * SS, 0.9 * r), paint((255, 255, 255), fade, blend=skia.BlendMode.kPlus))
+            c.drawCircle(hs[0], hs[1], max(1.2 * SS, 2.2 * r), paint(col, 0.3 * fade, blur=max(1.0, 2.0 * r), blend=skia.BlendMode.kPlus))
+            c.drawCircle(hs[0], hs[1], max(0.8 * SS, 0.85 * r), paint((255, 255, 255), fade, blend=skia.BlendMode.kPlus))
         elif kind == 'hub':
-            h, M, rv, hub_fade, label_a, tt = d
+            h, Pn, (sx, sy), z, grow, rv, k, tt = d
+            col = h['col']; R = h['R'] * grow
+            r = FOC * R / z
+            sh = skia.GradientShader.MakeRadial(skia.Point(sx, sy), r * 5.0, [c4(col, 0.30 * k), c4(col, 0.08 * k), c4(col, 0)], [0, 0.35, 1])
+            c.drawCircle(sx, sy, r * 5.0, skia.Paint(AntiAlias=True, Shader=sh, BlendMode=skia.BlendMode.kPlus))
+            sh = skia.GradientShader.MakeRadial(skia.Point(sx - 0.22 * r, sy - 0.28 * r), r * 1.25,
+                                                [c4((255, 255, 255), 0.97 * k), c4(mix(col, (255, 255, 255), 0.45), 0.92 * k),
+                                                 c4(col, 0.75 * k), c4(col, 0.0)], [0, 0.3, 0.78, 1])
+            c.drawCircle(sx, sy, r * 1.25, skia.Paint(AntiAlias=True, Shader=sh))
+            # two slow orbital rings in tilted planes (the hub's synaptic field)
+            for j, (rr, tilt, spd) in enumerate(((1.65, 1.15, 0.35), (2.1, -0.9, -0.25))):
+                th = spd * tt + j * 1.3
+                U = np.array([math.cos(th), 0, math.sin(th)])
+                Vv = np.array([-math.sin(th) * math.sin(tilt), math.cos(tilt), math.cos(th) * math.sin(tilt)])
+                M, zz = cam.plane_matrix(Pn, U, Vv)
+                if zz <= 0.2: continue
+                c.save(); c.concat(M)
+                sweep = 300 * ease_out(max(rv, 0.0) if h['key'] != 'design' else 1.0)
+                arc = skia.Path(); arc.addArc(skia.Rect.MakeLTRB(-rr * R, -rr * R, rr * R, rr * R), 20 + 40 * j, sweep)
+                c.drawPath(arc, paint(mix(col, (255, 255, 255), 0.3), 0.42 * k, width=0.0045))
+                c.restore()
+        elif kind == 'label':
+            h, Pn, rv, la = d
+            U = 0.45 * np.array([1.0, 0, 0]) + 0.55 * cam.R[0]; U /= np.linalg.norm(U)
+            Up = 0.45 * np.array([0, 1.0, 0]) + 0.55 * cam.R[1]; Up /= np.linalg.norm(Up)
+            M, zz = cam.plane_matrix(Pn, U, -Up)
+            if zz <= 0.2: return
             c.save(); c.concat(M)
-            # ring draw-on + inner ring + ticks
-            sweep = 360 * ease_out(rv)
-            k = hub_fade
-            ring = skia.Path(); ring.addArc(skia.Rect.MakeLTRB(-RING_R, -RING_R, RING_R, RING_R), -90, sweep)
-            c.drawPath(ring, paint(h['col'], 0.35 * k, width=0.05, blur=0.03))
-            c.drawPath(ring, paint(mix(h['col'], (255, 255, 255), 0.55), 0.95 * k, width=0.010))
-            inner = skia.Path(); inner.addArc(skia.Rect.MakeLTRB(-RING_R * 0.84, -RING_R * 0.84, RING_R * 0.84, RING_R * 0.84), 90, sweep * 0.9)
-            c.drawPath(inner, paint(h['col'], 0.55 * k, width=0.004))
-            for q in range(24):
-                if q / 24 > ease_out(rv): break
-                a = q / 24 * 2 * math.pi
-                r0, r1 = RING_R * 1.06, RING_R * (1.12 if q % 6 == 0 else 1.09)
-                c.drawLine(r0 * math.sin(a), -r0 * math.cos(a), r1 * math.sin(a), -r1 * math.cos(a), paint(h['col'], 0.6 * k, width=0.004))
-            # icon
-            ia = sstep(0.3, 0.8, rv) * k
-            if ia > 0:
-                c.save(); c.scale(RING_R * 0.95, RING_R * 0.95)
-                c.drawPath(ICONS[h['icon']], paint((235, 238, 250), ia, width=0.035))
-                c.restore()
-            # environmental typography on the hub plane
-            la = label_a * k * sstep(0.35, 1.0, rv)
-            if la > 0:
-                f, g, xs, width, kk = text_blob(h['title'], TF500, 0.118, 0.06)
-                width *= kk
-                y0 = RING_R + 0.24
-                draw_glyphs(c, f, g, xs, kk, 0, y0, paint(h['col'], 0.32 * la, blur=0.02 / kk))
-                # letter-by-letter reveal via a moving clip
-                prog = sstep(0.35, 1.0, rv)
-                c.save()
-                c.clipRect(skia.Rect.MakeLTRB(-width / 2 - 0.1, -10, -width / 2 + (width + 0.2) * prog, 10))
-                draw_glyphs(c, f, g, xs, kk, 0, y0, paint((236, 240, 252), la))
-                c.restore()
-                # rule (A1 label language)
-                rule_w = width * ease_out((rv - 0.4) / 0.6)
-                c.drawLine(-width / 2, y0 + 0.045, -width / 2 + rule_w, y0 + 0.045, paint(h['col'], 0.9 * la, width=0.006))
-                f2, g2, xs2, w2, k2 = text_blob(h['sub'], TF300, 0.062, 0.32)
-                draw_glyphs(c, f2, g2, xs2, k2, 0, y0 + 0.15, paint(mix(h['col'], (255, 255, 255), 0.45), la * sstep(0.6, 1.0, rv)))
+            size = 0.080 if h['key'] == 'design' else 0.070
+            f, g, xs, width, kk = text_blob(h['title'], TF400, size, 0.07, center=False)
+            width *= kk
+            x0 = h['R'] * 1.85 + 0.06
+            base = 0.35 * size
+            prog = sstep(0.3, 1.0, rv)
+            lead = ease_out((rv - 0.15) / 0.5)
+            c.drawLine(h['R'] * 1.25, 0, h['R'] * 1.25 + (x0 - 0.035 - h['R'] * 1.25) * lead, 0, paint(h['col'], 0.7 * la, width=0.0035))
+            draw_glyphs(c, f, g, xs, kk, x0, base, paint(h['col'], 0.35 * la, blur=0.012 / kk))
+            c.save()
+            c.clipRect(skia.Rect.MakeLTRB(x0 - 0.05, -10, x0 + (width + 0.1) * prog, 10))
+            draw_glyphs(c, f, g, xs, kk, x0, base, paint((238, 241, 252), la))
+            c.restore()
+            rule_w = width * ease_out((rv - 0.45) / 0.55)
+            if rule_w > 0:
+                c.drawLine(x0, base + 0.032, x0 + rule_w, base + 0.032, paint(h['col'], 0.85 * la, width=0.0035))
             c.restore()
 
-    # reveal mask: during the push-in the network emerges from the Design Hub cluster outward
     grow = sstep(9.45, 11.3, t)
     masked = grow < 1.0
     if masked:
         canvas.saveLayer(None, None)
-    # depth-correct compositing: truss behind focus (most blurred first), in-focus, truss in front,
-    # then hub planes (they sit in front of the whole truss) last.
     def flush(items, sig):
         if not items: return
         items.sort(key=lambda it: -it[0])
@@ -667,18 +739,18 @@ def render(t):
         if sig > 0.3:
             canvas.restore()
     zf_ = zf if zf is not None else 1e9
-    for phase in ('behind', 'front', 'hub'):
+    for phase in ('behind', 'front', 'label'):
         rng_bins = range(len(NBINS) - 1, -1, -1) if phase == 'behind' else range(len(NBINS))
         for bi in rng_bins:
             sel = []
             for it in layers[bi]:
-                is_hub = it[1] == 'hub'
-                if phase == 'hub' and is_hub: sel.append(it)
-                elif phase == 'behind' and not is_hub and it[0] >= zf_: sel.append(it)
-                elif phase == 'front' and not is_hub and it[0] < zf_: sel.append(it)
+                is_lab = it[1] == 'label'
+                if phase == 'label' and is_lab: sel.append(it)
+                elif phase == 'behind' and not is_lab and it[0] >= zf_: sel.append(it)
+                elif phase == 'front' and not is_lab and it[0] < zf_: sel.append(it)
             flush(sel, NBINS[bi] * SS)
     if masked:
-        (hx, hy), hz = cam.project(DES)
+        (hx, hy), hz = cam.project(P[HUBS[0]['node']])
         rad = lerp(110 * SS, 2.4 * W, ease_in(grow) * 0.7 + 0.3 * grow)
         sh = skia.GradientShader.MakeRadial(skia.Point(hx, hy), max(rad, 1.0),
                                             [skia.Color4f(0, 0, 0, 1), skia.Color4f(0, 0, 0, 1), skia.Color4f(0, 0, 0, 0)], [0, 0.55, 1])
@@ -720,6 +792,7 @@ def render(t):
         arr[:, :, :3] = np.clip(rgb, 0, 255).astype(np.uint8)
     return arr
 
+
 # ----------------------------------------------------------------- identity phases
 def grad_shader(alpha=1.0, drain=0.0, offset=(0, 0)):
     p0, c0, p1, c1 = GRAD
@@ -751,15 +824,21 @@ def draw_identity(c, t, cam):
     for piece in 'LGR':
         q = QUAD[piece]
         is_g = piece == 'G'
-        if t < 35.05:
+        if t < 34.86:
+            done = skia.Path()
             for ci, cell in enumerate(cells):
                 if cell['piece'] != piece: continue
                 cen = cell['tri'].mean(0)
                 stag = 0.55 * ((cen[0] - QUAD['L'][3][0]) / 9.4 + (cen[1] + 2.5) / 5.0) / 2
                 k = s5((t - 33.0 - stag) / 1.3)
                 if k <= 0: continue
+                if k >= 1.0:
+                    done.addPath(tri_path(cell['tri'], 1.0)); continue
                 pnt = skia.Paint(AntiAlias=True, Shader=grad_shader(1.0)) if is_g else paint(WHITE, 1.0)
-                c.drawPath(tri_path(cell['tri'], min(1.0, k * 1.002)), pnt)
+                c.drawPath(tri_path(cell['tri'], k), pnt)
+            if not done.isEmpty():          # closed cells drawn as one path: no anti-aliasing seams
+                done.setFillType(skia.PathFillType.kWinding)
+                c.drawPath(done, skia.Paint(AntiAlias=True, Shader=grad_shader(1.0)) if is_g else paint(WHITE, 1.0))
             continue
         if piece == 'L':
             if t < 36.15 or keep_left:
@@ -874,51 +953,31 @@ def bez(p, u):
     return (1 - u) ** 2 * p['a'] + 2 * (1 - u) * u * p['ctrl'] + u ** 2 * p['b']
 
 def draw_particles(canvas, t, cam):
-    """lattice nodes + members of the re-opened L, then node migration to the constellation."""
-    if keep_left and not PART: return
-    if t < 36.15 or t > 41.0: return
+    """neural nodes light up on the solid, detach (tethered for a moment) and migrate to the constellation."""
+    if not PART or t < 36.0 or t > 41.5: return
     M = cam.logo_matrix()
     canvas.save(); canvas.concat(M)
-    open_a = s5((t - 36.2) / 0.6)
-    node_r0 = 0.03
-    pos = {}
-    for k_, p in enumerate(PART):
-        u = clamp((t - p['t0']) / p['dur'])
-        e = s5(u)
-        pos[p['s']] = pos.get(p['s'], bez(p, e)) if not p['primary'] else bez(p, e)
-    # members between L nodes stretch & fade as nodes depart
-    for ei in range(len(edges)):
-        a_, b_ = EDGE_A[ei], EDGE_B[ei]
-        if a_ not in L_nodes or b_ not in L_nodes: continue
-        if nodes[a_]['k'] != 2 or nodes[b_]['k'] != 2: continue
-        sa, sb = L_nodes.index(a_), L_nodes.index(b_)
-        if sa not in pos or sb not in pos: continue
-        prog = max(clamp((t - min(p['t0'] for p in PART if p['s'] == sa)) / 0.9),
-                   clamp((t - min(p['t0'] for p in PART if p['s'] == sb)) / 0.9))
-        al = open_a * (1 - prog) ** 1.5
-        if al <= 0.01: continue
-        A_, B_ = pos[sa], pos[sb]
-        canvas.drawLine(A_[0], A_[1], B_[0], B_[1], paint((200, 205, 240), 0.85 * al, width=0.012))
+    wake = s5((t - 36.05) / 0.7)
     for k_, p in enumerate(PART):
         u = clamp((t - p['t0']) / p['dur'])
         if u >= 1: continue
         e = s5(u)
         q = bez(p, e)
         rt = DOTS[p['d']]['r']
-        if p['primary']:
-            r = lerp(node_r0, rt, e); al = open_a
-        else:
-            r = lerp(node_r0, rt * 0.6, e); al = open_a * (1 - sstep(0.75, 1.0, u))
+        r = lerp(0.045, rt, e)
+        tint = p['tint']
         moving = math.sin(math.pi * u)
-        col = mix((205, 210, 245), (255, 255, 255), e)
-        tint = [(150, 120, 255), (225, 95, 190), (110, 190, 255)][k_ % 3]
-        # short trail
+        # tether: the strand that held the node stretches and lets go
+        if 0 < u < 0.45:
+            ta = wake * (1 - u / 0.45) ** 1.5
+            canvas.drawLine(p['a'][0], p['a'][1], q[0], q[1], paint(mix(tint, (255, 255, 255), 0.3), 0.7 * ta, width=0.014))
         for s_ in range(1, 6):
             uu = clamp(u - s_ * 0.025)
             qq = bez(p, s5(uu))
-            canvas.drawCircle(qq[0], qq[1], r * (1 - s_ * 0.13), paint(tint, 0.10 * moving * al * (1 - s_ / 6), blend=skia.BlendMode.kPlus))
-        canvas.drawCircle(q[0], q[1], r * 2.2, paint(tint, 0.22 * moving * al, blur=r, blend=skia.BlendMode.kPlus))
-        canvas.drawCircle(q[0], q[1], r, paint(col, al))
+            canvas.drawCircle(qq[0], qq[1], r * (1 - s_ * 0.13), paint(tint, 0.10 * moving * wake * (1 - s_ / 6), blend=skia.BlendMode.kPlus))
+        canvas.drawCircle(q[0], q[1], r * 2.4, paint(tint, (0.30 * moving + 0.25 * (1 - e)) * wake, blur=r, blend=skia.BlendMode.kPlus))
+        core = mix(tint, logo_rgb(DOTS[p['d']]['color']), sstep(0.35, 1.0, u))
+        canvas.drawCircle(q[0], q[1], r, paint(core, wake))
     canvas.restore()
 
 # ----------------------------------------------------------------- main

@@ -94,6 +94,20 @@ def load(svg_file, a_height, apex_xy, a_index=None):
             L['parts'].append(g); L['r'] = max(L['r'], g[1][2])
         else:
             letters.append({'parts': [g], 'r': g[1][2]})
+    # merge glyph pieces separated by a hairline gap (e.g. an A drawn as two
+    # separate legs, as in the official Stellantis wordmark)
+    if len(letters) > 2:
+        lb = [min(g[1][0] for g in L['parts']) for L in letters]
+        gaps = [lb[i + 1] - letters[i]['r'] for i in range(len(letters) - 1)]
+        med = float(np.median(gaps))
+        merged = [letters[0]]
+        for i in range(1, len(letters)):
+            if gaps[i - 1] < 0.25 * med:
+                merged[-1]['parts'] += letters[i]['parts']
+                merged[-1]['r'] = max(merged[-1]['r'], letters[i]['r'])
+            else:
+                merged.append(letters[i])
+        letters = merged
     if a_index is None:
         a_index = 5 if len(letters) == 10 else len(letters) // 2
     out_letters = []
