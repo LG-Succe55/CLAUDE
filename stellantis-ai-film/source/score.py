@@ -12,6 +12,10 @@ DUR = 45.0
 N = int(SR * DUR)
 rng = np.random.default_rng(11)
 A1_RAW, OUT = sys.argv[1], sys.argv[2]
+# hub reveal and exchange-ripple times exported by render_cont.py --cues-out (optional 3rd arg)
+import json
+CUES = json.load(open(sys.argv[3])) if len(sys.argv) > 3 else {'reveals': [[0, 11.9], [1, 24.35], [2, 16.65], [3, 20.05]], 'emits': []}
+CUE = {h: t for h, t in CUES['reveals']}
 
 def midi(n): return 440.0 * 2 ** ((n - 69) / 12)
 NOTE = {n: i for i, n in enumerate(['C', 'C#', 'D', 'Eb', 'E', 'F', 'F#', 'G', 'Ab', 'A', 'Bb', 'B'])}
@@ -76,10 +80,10 @@ def sine_pad(notes, start, end, a=2.0, r=2.5, gain=0.05):
 
 # chords (film time)
 CH = [
-    (8.1, 16.8, ['C2', 'G2', 'C3', 'Eb3', 'G3', 'D4']),
-    (16.8, 20.6, ['Ab1', 'Eb2', 'Ab2', 'C3', 'Eb3', 'G3']),
-    (20.6, 23.8, ['F1', 'C2', 'F2', 'Ab2', 'C3', 'Eb3', 'G3']),
-    (23.8, 27.0, ['Eb2', 'Bb2', 'Eb3', 'G3', 'Bb3', 'D4']),
+    (8.1, CUE[2], ['C2', 'G2', 'C3', 'Eb3', 'G3', 'D4']),
+    (CUE[2], CUE[3], ['Ab1', 'Eb2', 'Ab2', 'C3', 'Eb3', 'G3']),
+    (CUE[3], CUE[1], ['F1', 'C2', 'F2', 'Ab2', 'C3', 'Eb3', 'G3']),
+    (CUE[1], 27.0, ['Eb2', 'Bb2', 'Eb3', 'G3', 'Bb3', 'D4']),
     (27.0, 29.5, ['Ab1', 'Eb2', 'Ab2', 'C3', 'Eb3', 'Bb3']),
     (29.5, 32.0, ['Bb1', 'F2', 'Bb2', 'Eb3', 'F3', 'C4']),
     (32.0, 34.0, ['C2', 'G2', 'C3', 'Eb3', 'G3', 'D4']),
@@ -90,7 +94,7 @@ CH = [
     (41.0, 45.0, ['C1', 'C2', 'G2', 'C3', 'E3', 'G3', 'C4', 'E4', 'D5']),
 ]
 def intensity(tt):
-    pts = [(8.6, 0.55), (12, 0.6), (16.8, 0.7), (23.8, 0.8), (27, 0.85), (32, 1.25), (32.8, 0.7),
+    pts = [(8.6, 0.55), (12, 0.6), (CUE[2], 0.7), (CUE[1], 0.8), (27, 0.85), (32, 1.25), (32.8, 0.7),
            (34, 0.8), (36, 0.9), (39, 1.25), (41, 1.55), (43, 1.1), (45, 0.7)]
     xs, ys = zip(*pts); return float(np.interp(tt, xs, ys))
 for (a, b, notes) in CH:
@@ -107,10 +111,17 @@ def bell(f, dur=4.0, idx=2.2):
     mod = np.sin(2 * np.pi * f * 3.5 * tt) * idx * np.exp(-tt * 3)
     s = np.sin(2 * np.pi * f * tt + mod) * np.exp(-tt * 1.4)
     return s * np.minimum(1, tt / 0.004)
-for tt_, nm, pan in ((11.9, 'G5', -0.2), (16.8, 'Eb5', 0.25), (20.6, 'C5', -0.3), (23.8, 'Bb5', 0.3)):
+for tt_, nm, pan in ((CUE[0], 'G5', -0.2), (CUE[2], 'Eb5', 0.25), (CUE[3], 'C5', -0.3), (CUE[1], 'Bb5', 0.3)):
     add(bell(midi(m(nm))), tt_, 0.05, pan)
     add(bell(midi(m(nm)) * 2, 2.5, 1.0), tt_ + 0.02, 0.018, -pan)
 
+# soft chimes when a hub passes the exchange on (the co-dependence ripples in the wide shot)
+HUB_NOTE = {0: 'G5', 1: 'Bb5', 2: 'Eb5', 3: 'C5'}
+for te, h in CUES['emits']:
+    add(bell(midi(m(HUB_NOTE[h])), 2.5, 1.4), te, 0.022, [-0.35, 0.3, -0.15, 0.4][h])
+# a clearer bell as each hub is spotlit inside the forming AI mark
+for ts, h in CUES.get('spots', []):
+    add(bell(midi(m(HUB_NOTE[h])) * 0.5, 3.5, 1.6), ts, 0.040, [-0.35, 0.3, -0.15, 0.4][h])
 # --------------------------------------------------------------- arpeggio (information pulses)
 BEAT = 60 / 96
 def pluck(f, dur=0.5):
@@ -122,12 +133,12 @@ def chord_at(tt):
         if a <= tt < b: return notes
     return CH[-1][2]
 k = 0
-tt_ = 16.8
+tt_ = CUE[2]
 while tt_ < 32.6:
     notes = [n for n in chord_at(tt_) if int(n[-1]) >= 3]
     nm = notes[[0, 2, 1, 3, 2, 4, 1, 3][k % 8] % len(notes)]
     f = midi(m(nm) + 12)
-    g = 0.022 * (0.6 + 0.8 * min(1, max(0, (tt_ - 16.8) / 15.2))) * (1 - max(0, (tt_ - 31.6)) / 1.0)
+    g = 0.022 * (0.6 + 0.8 * min(1, max(0, (tt_ - CUE[2]) / (32.6 - CUE[2])))) * (1 - max(0, (tt_ - 31.6)) / 1.0)
     add(pluck(f), tt_, g, -0.45 if k % 2 else 0.45)
     k += 1
     step = BEAT / 2 if tt_ < 27 else BEAT / 4 if tt_ > 29.5 else BEAT / 3
@@ -139,7 +150,7 @@ def thump(f0=55, dur=0.6):
     f = f0 * (1 + 0.9 * np.exp(-tt * 30))
     ph = 2 * np.pi * np.cumsum(f) / SR
     return np.sin(ph) * np.exp(-tt * 6)
-tt_ = 20.6; k = 0
+tt_ = CUE[3]; k = 0
 while tt_ < 32.0:
     g = 0.16 * (0.5 + 0.5 * min(1, max(0, (tt_ - 20.6) / 11)))
     add(thump(), tt_, g)

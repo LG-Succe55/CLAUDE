@@ -18,11 +18,11 @@ python3 "$HERE/a1_retitle.py" "$WORK/a1f" "$WORK/title_track.json" "$WORK/a1.mp4
 # 2) procedural continuation (09.42 s -> 45 s) + the six critical stills
 python3 "$HERE/render_cont.py" --svg "$SVG" --plate "$WORK/a1_last.png" --w "$W" --h "$H" \
         --fonts "$HERE/fonts" --out "$WORK/cont.mp4" \
-        --stills 15,27,32,36,39,42 --stills-dir "$OUT/stills"
+        --stills 15,27,32,36,39,42 --stills-dir "$OUT/stills" --cues-out "$WORK/cues.json"
 
 # 3) score: A1's original audio + procedural continuation score
 ffmpeg -v error -y -i "$A1" -ac 2 -ar 32000 -f f32le "$WORK/a1.raw"
-python3 "$HERE/score.py" "$WORK/a1.raw" "$WORK/score"
+python3 "$HERE/score.py" "$WORK/a1.raw" "$WORK/score" "$WORK/cues.json"
 
 # 4) masters (H.264 High, yuv420p, AAC 48 kHz, faststart: PowerPoint-safe)
 ENC=(-c:v libx264 -profile:v high -pix_fmt yuv420p -crf 16 -preset slow -movflags +faststart)
