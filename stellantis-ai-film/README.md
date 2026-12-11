@@ -1,5 +1,59 @@
 # STELLANTIS AI | INTELLIGENCE AMPLIFIED — film sources
 
+## V3: from functional intelligence to enterprise orchestration (current, 50 s)
+
+**Status: review gate.** The seven keyframes (`stills/v3/`, 4K) and the low-resolution camera
+choreography preview are rendered from the production scene and renderer. The full 1080p and 4K
+masters are rendered only after review: `source/build_v3.sh` produces them in one command.
+
+| Time | Section | Implementation |
+|---|---|---|
+| 00:00–09.42 | A1, approved | Title re-typeset as **GLOBAL AI DESIGN HUB** (unchanged from V2) |
+| 09.42–15 | Global AI Design Hub | Push from A1's last frame into the Design hub, which resolves into a Reference-01 technical hub; slow arc around it |
+| 15–20 | Beyond the planet | Pull back out past its vertices and membranes, the dotted planet behind it. The other hubs are there, dormant; light leaves Design at 15.35 s and travels along the bundles, waking each hub (16.2–20.6 s) |
+| 20–26 | Nine functional hubs | Lateral tracking with a gradual orbit, three clusters: Design / Engineering / Manufacturing (labels 19.9–20.4), Procurement / Supply Chain / Operations (21.5–22.0), Finance / HR / Sales & Marketing (23.75–24.45) |
+| 26–28 | The whole ecosystem | Wide view, all nine labels together |
+| 28–33 | STELLANTIS AI ORCHESTRATOR | Crane up and back. The orchestrator assembles (28.3 s) at the centre of the network, with spokes to all nine hubs; coordinated waves of light every 1.6 s pulse out to every hub and back, while the hubs keep exchanging directly |
+| 33–38.6 | The hidden A | An orbital arc (about 75°) down to the hero viewpoint. Hub labels recede; hubs shrink to neural points; bundles tighten to lines. At 38.6 s the same network is exactly the technical AI letter A |
+| 38.6–43 | Intelligence Amplified | The solid surfaces grow out of the hubs inside the A's own geometry; **INTELLIGENCE AMPLIFIED** |
+| 43–47 | Transformation | Official Stellantis A; network points migrate to the 60 constellation dots; STELL + A + NTIS |
+| 47–50 | One Stellantis | Clean hold, white on black, musical resolution |
+
+**How the A is hidden.** Every hub, vertex, membrane and connection is placed on a ray from one
+hero viewpoint through the matching point of the master AI logo, at its own depth. From anywhere
+else the network is an open 3D ecosystem in three clusters; from the hero viewpoint it is exactly
+the A. Nothing rearranges for the reveal: the camera finds the viewpoint. Each of the nine hubs is
+a primary vertex of the A; the orchestrator sits at the centre of the gradient piece.
+
+**Hubs.** `TechHub` builds each hub procedurally from its own seed: an irregular star-shaped
+polyhedron (17–23 outer neural vertices at varying radii, about 40% extended), fine edges and
+chords, translucent triangular membranes on the spike facets, a dotted point-cloud core inside a
+dark glass sphere, halos, and data packets. The orchestrator adds a geodesic full-palette shell and
+three gyroscopic rings. Connections are six-strand intertwined bundles (three-strand spokes for the
+orchestrator), ending on identified hub vertices, with packets travelling both ways.
+
+**Camera.** Positions are authored in network coordinates; each key's orientation is solved so a
+chosen hub lands at a chosen point of the frame (`aim()`). Keys are splined, then smoothed.
+
+**Renderer.** Custom deterministic 3D renderer in Python + Skia (`render_v3.py`): perspective
+projection, depth-binned depth of field, additive light, bloom, motion blur (`--mblur`), grain.
+Blender was not used: this machine has no GPU, and the look is emissive lines, points and
+translucent triangles, which a projection rasteriser renders exactly and fast.
+
+### V3 files (`source/`)
+
+- `build_v3.sh`: `./build_v3.sh A1.mp4 source/stellantis_logo.svg out/ [1920 1080 | 3840 2160] [preview]`
+- `render_v3.py`: the continuation renderer (`--stills`, `--frames`, `--mblur`, `--plan` for a top/side map of the network and camera path, `--cues-out` for the score)
+- `score_v3.py`: score cued from the renderer (`cues_v3.json`): a sparkle as each hub wakes, a bell as each hub is named, a low chord for the orchestrator and its waves, the build through the orbit, the resolution at 47 s
+- `land_05deg.npy`: land mask for the dotted planet (0.5°), from the MIT-licensed `global-land-mask` package (GLOBE data)
+- `sheet.py`: contact sheets for review
+
+V3 keyframes: `stills/v3/V3_FRAME_01_00m17s_4K.png` … `V3_FRAME_07_00m47s_4K.png`.
+
+---
+
+## V2 (superseded, 45 s)
+
 Deterministic, procedural production of the 45 s film: approved A1 footage, then a
 continuation built from vector geometry, a scripted camera and procedural animation.
 No generative video is used for typography or identity-critical geometry.
@@ -11,7 +65,7 @@ The 60 constellation dots are fitted as exact circles; the letters are traced. T
 the logo white on black. If an original vector file from Stellantis brand services is
 available, pass it to `build.sh` instead: nothing else changes.
 
-## Timeline (film time)
+### Timeline (film time)
 
 | Time | Section | Implementation |
 |---|---|---|
@@ -27,7 +81,7 @@ available, pass it to `build.sh` instead: nothing else changes.
 A1 runs 9.42 s, not 15 s. It plays at native speed and the extra time goes into the
 entry into the network, so every later cue keeps its timestamp.
 
-## Files (`source/`)
+### Files (`source/`)
 
 - `build.sh`: rebuilds everything: `./build.sh A1.mp4 source/stellantis_logo.svg out/ [1920 1080 | 3840 2160]`
 - `render_cont.py`: continuation renderer (structured network, hub highways, camera track, exchange ripples, consolidation, transformation). `--cues-out` writes the hub reveal and exchange times for the score
