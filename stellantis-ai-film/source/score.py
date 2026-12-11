@@ -119,6 +119,10 @@ for tt_, nm, pan in ((CUE[0], 'G5', -0.2), (CUE[2], 'Eb5', 0.25), (CUE[3], 'C5',
 HUB_NOTE = {0: 'G5', 1: 'Bb5', 2: 'Eb5', 3: 'C5'}
 for te, h in CUES['emits']:
     add(bell(midi(m(HUB_NOTE[h])), 2.5, 1.4), te, 0.022, [-0.35, 0.3, -0.15, 0.4][h])
+# the light spreading to the other eleven hubs: a quiet rising sparkle, one note per hub
+_SPARK = ['C5', 'Eb5', 'F5', 'G5', 'Bb5', 'C6', 'Eb6', 'F6', 'G6', 'Bb6', 'C7']
+for i_, (ti, k) in enumerate(CUES.get('ignites', [])):
+    add(bell(midi(m(_SPARK[i_ % len(_SPARK)])), 1.6, 1.0), ti, 0.013, -0.6 + 1.2 * (i_ % 2))
 # a clearer bell as each hub is spotlit inside the forming AI mark
 for ts, h in CUES.get('spots', []):
     add(bell(midi(m(HUB_NOTE[h])) * 0.5, 3.5, 1.6), ts, 0.040, [-0.35, 0.3, -0.15, 0.4][h])
