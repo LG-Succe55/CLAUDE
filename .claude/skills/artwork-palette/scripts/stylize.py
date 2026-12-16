@@ -21,10 +21,11 @@ Pipeline
      one of each near-duplicate); the nearest-paint palette in faithful mode.
   4. Assign a paint to every region, minimising
        value error and value order across photo edges (legibility),
-       hue error, weighted by the region's chroma (mode-dependent),
+       hue error, weighted by the region's chroma above the scene's colour cast (mode-dependent),
        one paint across a strong photo edge (it would merge two shapes),
        minus learned placement lift on every shared border,
-       minus a bonus for near-identical photo colours sharing a paint.
+       minus a bonus for near-identical photo colours sharing a paint,
+       plus a penalty when one colour family covers more of the frame than on her canvases.
      ICM plus whole-palette swap moves for every candidate; restarts and annealing for the best five.
   5. Render. Per-paint masks upsampled, blurred and arg-maxed at 2x, then downsampled: flat fields with
      smooth anti-aliased edges.
@@ -40,7 +41,7 @@ import os
 import sys
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, ImageOps
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from colorlib import delta_e2000, lab_to_lch, srgb_to_lab  # noqa: E402
@@ -51,10 +52,11 @@ MODES = {
     # chroma (colourful things keep their colour, neutrals are free); remap: how far photo values move
     # to the corpus value distribution; sigma: value tolerance; unity: one photo tone -> one paint;
     # same: penalty for flattening a strong photo edge into one paint; adj: weight of the learned
-    # placement lift on borders
-    "faithful": dict(hue=1.0, hue_chroma=0.0, remap=0.25, sigma=11.0, unity=1.0, same=8.0, adj=0.3),
-    "balanced": dict(hue=0.0, hue_chroma=2.5, remap=0.8, sigma=13.0, unity=0.8, same=12.0, adj=0.6),
-    "shifted": dict(hue=0.0, hue_chroma=0.0, remap=1.0, sigma=15.0, unity=0.6, same=12.0, adj=1.0),
+    # placement lift on borders; fam: penalty on any colour family covering more of the frame than the
+    # artist's canvases do (cap = 75th percentile of her largest-family share)
+    "faithful": dict(hue=1.0, hue_chroma=0.0, remap=0.25, sigma=11.0, unity=1.0, same=8.0, adj=0.3, fam=0.0),
+    "balanced": dict(hue=0.0, hue_chroma=2.5, remap=0.8, sigma=13.0, unity=0.8, same=12.0, adj=0.6, fam=25.0),
+    "shifted": dict(hue=0.0, hue_chroma=0.0, remap=1.0, sigma=15.0, unity=0.6, same=12.0, adj=1.0, fam=25.0),
 }
 
 
@@ -215,6 +217,10 @@ class Problem:
         self.M, self.mode = M, MODES[mode]
         R = len(area)
         self.R, self.area, self.mean = R, area, mean
+        fams = sorted({c.get("family", "") for c in M.C})
+        self.fam_idx = np.array([fams.index(c.get("family", "")) for c in M.C])
+        self.n_fam = len(fams)
+        self.fam_cap = family_cap(M)
         # fidelity weight grows sub-linearly with area: a small subject still has to read
         self.uw_area = area ** 0.7 / (area ** 0.7).sum()
         B = border_counts(reg, R)
@@ -231,8 +237,12 @@ class Problem:
         Lq[o] = np.interp(q, cc, M.L[oc])
         k = self.mode["remap"]
         self.Lt = k * Lq + (1 - k) * L
+        # chroma counts only where it beats the scene's colour cast (area-weighted median a*, b*): under
+        # coloured stage light the background is tinted, not colourful, and should be free to change
         C = lab_to_lch(mean)[:, 1]
-        self.hue_w = self.mode["hue"] + self.mode["hue_chroma"] * np.clip((C - 4) / 25.0, 0, 1)
+        cast = [np.interp(0.5, np.cumsum(area[np.argsort(mean[:, k])]), np.sort(mean[:, k])) for k in (1, 2)]
+        Crel = np.hypot(mean[:, 1] - cast[0], mean[:, 2] - cast[1])
+        self.hue_w = self.mode["hue"] + self.mode["hue_chroma"] * np.clip(np.minimum(C - 6, Crel - 8) / 25.0, 0, 1)
         self.mean_t = np.c_[self.Lt, mean[:, 1:]]          # photo colour at its target value
         self.dE_src = delta_e2000(mean[:, None], mean[None])
         self.dL_src = L[:, None] - L[None]
@@ -260,6 +270,7 @@ class Problem:
         self.U = U * self.uw_area[:, None]
         self.S = md["adj"] * np.clip(np.log(np.maximum(M.lift[np.ix_(ids, ids)], 1e-3)), -1.5, 1.5)
         self.Lp, self.ids, self.n = Lp, ids, n
+        self.pf = self.fam_idx[ids]                         # family of each candidate paint
 
     def pair(self, r, j, p, q):
         """Cost of region r painted p (vector ok) next to region j painted q."""
@@ -272,9 +283,19 @@ class Problem:
             c = c + 2.0 / (1 + np.exp((d - 4) / 3.0))
         return w * c
 
+    def fam_pen(self, tot):
+        """tot: (..., n_fam) area per family -> penalty for families above the artist's cap."""
+        return self.mode["fam"] * (np.clip(tot - self.fam_cap, 0, None) ** 2).sum(-1)
+
     def local(self, x, r):
         P = np.arange(self.n)
         c = self.U[r].copy()
+        if self.mode["fam"]:
+            tot = np.bincount(self.pf[x], weights=self.area, minlength=self.n_fam)
+            tot[self.pf[x[r]]] -= self.area[r]
+            alt = np.repeat(tot[None], self.n, 0)
+            alt[P, self.pf] += self.area[r]
+            c += self.fam_pen(alt)
         for j in self.nb[r]:
             c += self.pair(r, j, P, x[j])
         st = self.same_tone[r]
@@ -289,6 +310,8 @@ class Problem:
         c = c + (np.abs(self.edl) > 8) * 2.0 / (1 + np.exp((d - 4) / 3.0))
         e = self.U[np.arange(self.R), x].sum() + (self.ew * c).sum()
         e -= self.mode["unity"] * (self.uw * (x[self.ui] == x[self.uj])).sum()
+        if self.mode["fam"]:
+            e += self.fam_pen(np.bincount(self.pf[x], weights=self.area, minlength=self.n_fam))
         return float(e)
 
     def polish(self, x):
@@ -347,6 +370,20 @@ class Problem:
                 if cur < best_e - 1e-12:
                     best, best_e = x.copy(), cur
         return self.polish(self.icm(best))
+
+
+def family_cap(M: Model, q=75):
+    """The artist's limit on one colour family: q-th percentile, over canvases, of the largest
+    family's share of the canvas."""
+    fam = {c["id"]: c.get("family", "") for c in M.C}
+    shares = []
+    for im in M.per:
+        t = {}
+        for c in im["colours"]:
+            t[fam[c["id"]]] = t.get(fam[c["id"]], 0) + c["area"]
+        if t:
+            shares.append(max(t.values()) / sum(t.values()))
+    return float(np.percentile(shares, q)) if shares else 1.0
 
 
 def nearest_palette(M: Model, mean, area, n):
@@ -411,7 +448,7 @@ def main():
     a = ap.parse_args()
 
     M = Model(a.data)
-    src = Image.open(a.photo).convert("RGB")
+    src = ImageOps.exif_transpose(Image.open(a.photo)).convert("RGB")  # phone photos are often rotated
     W_in, H_in = src.size
     work = src.copy()
     work.thumbnail((a.work, a.work), Image.LANCZOS)

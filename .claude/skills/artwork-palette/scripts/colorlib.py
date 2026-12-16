@@ -6,7 +6,7 @@ so the skill runs in minimal sandboxes.
 from __future__ import annotations
 
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageOps
 
 # ---------------------------------------------------------------- sRGB <-> Lab
 _M_RGB2XYZ = np.array([[0.4124564, 0.3575761, 0.1804375],
@@ -138,7 +138,7 @@ def kmeans(X: np.ndarray, k: int, w: np.ndarray | None = None, iters: int = 30,
 
 # ---------------------------------------------------------------- image helpers
 def load_rgb(path: str, max_side: int) -> np.ndarray:
-    im = Image.open(path).convert("RGB")
+    im = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
     im.thumbnail((max_side, max_side), Image.LANCZOS)
     return np.asarray(im)
 

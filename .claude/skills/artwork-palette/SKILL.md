@@ -39,6 +39,12 @@ survive. Each shape's paint is chosen by optimising the learned adjacency togeth
   field of the same paint. If it does, try another seed or more regions.
 - **Low-key photos** (night, black backgrounds) are lifted to her key by value histogram matching. Expect
   dark areas to become coloured mid-tones; that is intended.
+- **Coloured lighting** (stage light, neon): chroma counts only above the scene's colour cast, so a
+  blue-lit background is treated as neutral and repainted, while the genuinely blue subject keeps its blue.
+- **One-colour scenes:** no colour family may cover more of the frame than on 75% of her canvases (about
+  half). Without that cap, her strong tonal ladders (cobalt, navy, cornflower) turn a blue photo
+  monochrome.
+- **Phone photos:** the EXIF rotation is applied, so portrait shots stay upright.
 - **Rights and credit:** the output is a new image made from the user's photo. Keep the credit line from
   the JSON with anything shared, and remember that the source photo has its own rights holder.
 
