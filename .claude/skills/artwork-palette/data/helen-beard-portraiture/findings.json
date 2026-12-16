@@ -1,0 +1,34 @@
+{
+ "title": "Helen Beard palette study",
+ "headline": "Forty pre-harmonised paints and a handful of rules",
+ "lede": "Colour analysis of 62 flat-colour oil works (2010–2023) from Helen Beard's portraiture page. Almost any eight of these paints, at her proportions, are statistically indistinguishable from her canvases on contrast. The palette carries the style. The rules below are the decisions that beat chance.",
+ "source": {"label": "helenbeard.art/portraiture-1", "url": "https://www.helenbeard.art/portraiture-1"},
+ "hero_caption": "Original composition generated from the model with the bundled generator. It is not a Helen Beard work.",
+ "rules": [
+  {"title": "One dark anchor per canvas",
+   "body": "Exactly one dark field (L* < 28) in 50% of works against 39% for random palettes; three or more in 6% against 13%. The near-blacks almost never share a canvas (co-occurrence lift 0.11–0.14): pick one.",
+   "chips": ["mulberry black", "warm black", "midnight", "slate navy", "navy"]},
+  {"title": "Lilac is the hub, ochre the second",
+   "body": "Lilac is in 40 of 62 works and touches 15% of all edge length, more than any other paint. Ochre is in 31 works and 13% of edges. Their shared border is the second most common in the corpus.",
+   "chips": ["lilac", "ochre"]},
+  {"title": "Cool hues ladder, warm hues don't",
+   "body": "Two or three values of one cool hue are placed touching at 2–3× chance: mauve with lilac, teal with spruce, and the cornflower–cobalt–navy run. Warm same-hue pairs are avoided or swapped: ochre with lemon touches at 0.79×, and ochre/biscuit or vermilion/blush rarely share a canvas.",
+   "chips": ["lilac", "mauve", "teal", "spruce", "cornflower", "cobalt", "navy"]},
+  {"title": "Saturated poles against dusty pastels",
+   "body": "Mean canvas chroma is 37 (mid, not neon). The loud paints (vermilion, golden yellow, lemon, grass green) are always set against chalky ones. Signature borders include crimson–golden yellow (2.0×), lilac–lemon (1.6×) and ochre–raspberry (2.1×), the last at almost equal lightness, so the edge vibrates.",
+   "chips": ["vermilion", "golden yellow", "lemon", "lilac", "mint", "cornflower"]},
+  {"title": "Neutrals come as a set",
+   "body": "64% of works have no light or mid neutral field, against 52% for random palettes. When neutrals do appear, bone against warm black is the single most common border in the corpus (1.6% of all edges, 4.4× chance): stripes, teeth, nails, stockings.",
+   "chips": ["bone", "warm black", "concrete grey"]},
+  {"title": "Keep cerulean off lilac and golden yellow",
+   "body": "Cerulean shares canvases with lilac (12 works) but touches it at 0.40× chance, and touches golden yellow at 0.60×. It works as a framing field: put a third paint between them.",
+   "chips": ["cerulean", "lilac", "golden yellow"]}
+ ],
+ "caveats": [
+  "Measured from published photographs by several photographers, so read any hex as ±5 ΔE2000. Gold leaf reads as flat ochre or tan.",
+  "62 works: pair statistics are sparse. Intervals are 90% bootstrap over canvases. A pair seen in 3 of 3 works is a tendency, not a law.",
+  "Co-occurrence mixes deliberate choice with period palettes; check the era rows before treating a kept-apart pair as a rule.",
+  "The 7 acrylic-and-wallpaper works (1999–2009) are a different system and are excluded here.",
+  "Colour names are descriptive labels added for this study."
+ ]
+}

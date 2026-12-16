@@ -1,0 +1,1778 @@
+{
+ "n_images": 62,
+ "params": {
+  "max_side": 480,
+  "k": 14,
+  "local_merge": 6.0,
+  "merge_de": 11.0,
+  "min_area": 0.003,
+  "edge_drop": 0.55,
+  "offset": 3,
+  "min_support": 3,
+  "groups": [
+   "core"
+  ]
+ },
+ "colors": [
+  {
+   "id": 0,
+   "hex": "#eb9691",
+   "rgb": [
+    235,
+    150,
+    145
+   ],
+   "lab": [
+    70.44,
+    31.43,
+    15.83
+   ],
+   "lch": [
+    70.44,
+    35.19,
+    26.73
+   ],
+   "name": "salmon",
+   "family": "red-pink",
+   "area_share": 0.02017,
+   "image_count": 5,
+   "image_frac": 0.0806,
+   "median_area_when_present": 0.2211,
+   "max_area": 0.5457,
+   "spread_de2000": 1.76,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0,
+    "2018": 0.0,
+    "2019": 0.0,
+    "2020": 0.0004,
+    "2023": 0.1246
+   },
+   "largest_in": [
+    "Untitled 07 (2023 upload)",
+    "Untitled 01 (2023 upload)",
+    "Untitled 09 (2023 upload)"
+   ],
+   "role": "field"
+  },
+  {
+   "id": 1,
+   "hex": "#4e9b98",
+   "rgb": [
+    78,
+    155,
+    152
+   ],
+   "lab": [
+    59.43,
+    -24.74,
+    -5.33
+   ],
+   "lch": [
+    59.43,
+    25.31,
+    192.16
+   ],
+   "name": "teal",
+   "family": "teal-green",
+   "area_share": 0.03014,
+   "image_count": 15,
+   "image_frac": 0.2419,
+   "median_area_when_present": 0.0655,
+   "max_area": 0.3623,
+   "spread_de2000": 6.12,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0575,
+    "2018": 0.0266,
+    "2019": 0.0035,
+    "2020": 0.0117,
+    "2023": 0.0742
+   },
+   "largest_in": [
+    "Shining the Kitchen Floor",
+    "Temporarily Banishing Isolation",
+    "Untitled 06 (2023 upload)"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 2,
+   "hex": "#9c2029",
+   "rgb": [
+    156,
+    32,
+    41
+   ],
+   "lab": [
+    34.46,
+    49.96,
+    27.26
+   ],
+   "lch": [
+    34.46,
+    56.91,
+    28.62
+   ],
+   "name": "crimson",
+   "family": "red-pink",
+   "area_share": 0.05534,
+   "image_count": 24,
+   "image_frac": 0.3871,
+   "median_area_when_present": 0.1209,
+   "max_area": 0.5608,
+   "spread_de2000": 5.14,
+   "by_year": {
+    "2010": 0.2399,
+    "2011": 0.0558,
+    "2017": 0.0652,
+    "2018": 0.0545,
+    "2019": 0.0033,
+    "2020": 0.0912,
+    "2023": 0.0348
+   },
+   "largest_in": [
+    "Red Moon",
+    "Wetting A New Tongue With No Telling",
+    "The Big Dipper"
+   ],
+   "role": "field"
+  },
+  {
+   "id": 3,
+   "hex": "#a46b9e",
+   "rgb": [
+    164,
+    107,
+    158
+   ],
+   "lab": [
+    52.94,
+    31.1,
+    -18.34
+   ],
+   "lch": [
+    52.94,
+    36.11,
+    329.48
+   ],
+   "name": "mauve",
+   "family": "violet-magenta",
+   "area_share": 0.05237,
+   "image_count": 22,
+   "image_frac": 0.3548,
+   "median_area_when_present": 0.0907,
+   "max_area": 0.3721,
+   "spread_de2000": 6.81,
+   "by_year": {
+    "2010": 0.0427,
+    "2011": 0.0,
+    "2017": 0.0,
+    "2018": 0.0262,
+    "2019": 0.0526,
+    "2020": 0.0629,
+    "2023": 0.1319
+   },
+   "largest_in": [
+    "Untitled 05 (2023 upload)",
+    "Untitled 10 (2023 upload)",
+    "This Is The Colour Of My Dreams"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 4,
+   "hex": "#421f2a",
+   "rgb": [
+    66,
+    31,
+    42
+   ],
+   "lab": [
+    17.08,
+    17.93,
+    0.6
+   ],
+   "lch": [
+    17.08,
+    17.94,
+    1.93
+   ],
+   "name": "mulberry black",
+   "family": "dark-anchor",
+   "area_share": 0.03713,
+   "image_count": 19,
+   "image_frac": 0.3065,
+   "median_area_when_present": 0.1232,
+   "max_area": 0.2647,
+   "spread_de2000": 4.39,
+   "by_year": {
+    "2010": 0.1204,
+    "2011": 0.0,
+    "2017": 0.0058,
+    "2018": 0.0306,
+    "2019": 0.0459,
+    "2020": 0.0094,
+    "2023": 0.0896
+   },
+   "largest_in": [
+    "Untitled 06 (2023 upload)",
+    "Lazy Susan",
+    "Untitled 02 (2023 upload)"
+   ],
+   "role": "field"
+  },
+  {
+   "id": 5,
+   "hex": "#a3cec3",
+   "rgb": [
+    163,
+    206,
+    195
+   ],
+   "lab": [
+    79.58,
+    -16.2,
+    0.78
+   ],
+   "lch": [
+    79.58,
+    16.22,
+    177.24
+   ],
+   "name": "mint",
+   "family": "teal-green",
+   "area_share": 0.04718,
+   "image_count": 23,
+   "image_frac": 0.371,
+   "median_area_when_present": 0.0709,
+   "max_area": 0.5192,
+   "spread_de2000": 6.48,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0777,
+    "2018": 0.0218,
+    "2019": 0.0517,
+    "2020": 0.0508,
+    "2023": 0.0446
+   },
+   "largest_in": [
+    "Beastie Boy",
+    "Untitled 05 (2023 upload)",
+    "Temporarily Banishing Isolation"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 6,
+   "hex": "#629e5f",
+   "rgb": [
+    98,
+    158,
+    95
+   ],
+   "lab": [
+    59.83,
+    -32.7,
+    27.15
+   ],
+   "lch": [
+    59.83,
+    42.5,
+    140.3
+   ],
+   "name": "leaf green",
+   "family": "teal-green",
+   "area_share": 0.01365,
+   "image_count": 7,
+   "image_frac": 0.1129,
+   "median_area_when_present": 0.085,
+   "max_area": 0.2952,
+   "spread_de2000": 4.15,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0,
+    "2018": 0.0462,
+    "2019": 0.0233,
+    "2020": 0.0,
+    "2023": 0.0011
+   },
+   "largest_in": [
+    "Purple Heart",
+    "Sidesaddle",
+    "Small Double Fantasy"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 7,
+   "hex": "#243744",
+   "rgb": [
+    36,
+    55,
+    68
+   ],
+   "lab": [
+    21.98,
+    -3.38,
+    -10.86
+   ],
+   "lch": [
+    21.98,
+    11.37,
+    252.7
+   ],
+   "name": "slate navy",
+   "family": "dark-anchor",
+   "area_share": 0.019,
+   "image_count": 11,
+   "image_frac": 0.1774,
+   "median_area_when_present": 0.1135,
+   "max_area": 0.2011,
+   "spread_de2000": 5.55,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0179,
+    "2018": 0.0297,
+    "2019": 0.0106,
+    "2020": 0.021,
+    "2023": 0.0233
+   },
+   "largest_in": [
+    "Tulip",
+    "Old Gold",
+    "Double Fantasy"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 8,
+   "hex": "#87a7d1",
+   "rgb": [
+    135,
+    167,
+    209
+   ],
+   "lab": [
+    67.5,
+    -0.72,
+    -24.91
+   ],
+   "lch": [
+    67.5,
+    24.92,
+    268.33
+   ],
+   "name": "cornflower",
+   "family": "blue",
+   "area_share": 0.03264,
+   "image_count": 17,
+   "image_frac": 0.2742,
+   "median_area_when_present": 0.0682,
+   "max_area": 0.3867,
+   "spread_de2000": 6.52,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.125,
+    "2017": 0.0226,
+    "2018": 0.0142,
+    "2019": 0.0565,
+    "2020": 0.0347,
+    "2023": 0.0252
+   },
+   "largest_in": [
+    "Take Good Care Of Yourself",
+    "The Blue Monarch",
+    "Yellow Moon"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 9,
+   "hex": "#2f56a1",
+   "rgb": [
+    47,
+    86,
+    161
+   ],
+   "lab": [
+    37.55,
+    12.48,
+    -44.8
+   ],
+   "lch": [
+    37.55,
+    46.5,
+    285.57
+   ],
+   "name": "cobalt",
+   "family": "blue",
+   "area_share": 0.02123,
+   "image_count": 11,
+   "image_frac": 0.1774,
+   "median_area_when_present": 0.0715,
+   "max_area": 0.3357,
+   "spread_de2000": 4.39,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.026,
+    "2018": 0.0,
+    "2019": 0.0073,
+    "2020": 0.0525,
+    "2023": 0.0245
+   },
+   "largest_in": [
+    "Wetting A New Tongue With No Telling",
+    "Blue Moon",
+    "Untitled 08 (2023 upload)"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 10,
+   "hex": "#ab812b",
+   "rgb": [
+    171,
+    129,
+    43
+   ],
+   "lab": [
+    56.66,
+    7.87,
+    50.47
+   ],
+   "lch": [
+    56.66,
+    51.08,
+    81.14
+   ],
+   "name": "ochre",
+   "family": "yellow-earth",
+   "area_share": 0.06432,
+   "image_count": 31,
+   "image_frac": 0.5,
+   "median_area_when_present": 0.1003,
+   "max_area": 0.3906,
+   "spread_de2000": 5.4,
+   "by_year": {
+    "2010": 0.0719,
+    "2011": 0.0,
+    "2017": 0.0336,
+    "2018": 0.1201,
+    "2019": 0.029,
+    "2020": 0.0916,
+    "2023": 0.0557
+   },
+   "largest_in": [
+    "Wear Me",
+    "Yellow Moon",
+    "Temporarily Banishing Isolation"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 11,
+   "hex": "#3987b0",
+   "rgb": [
+    57,
+    135,
+    176
+   ],
+   "lab": [
+    53.29,
+    -10.66,
+    -28.44
+   ],
+   "lch": [
+    53.29,
+    30.37,
+    249.46
+   ],
+   "name": "cerulean",
+   "family": "blue",
+   "area_share": 0.0458,
+   "image_count": 15,
+   "image_frac": 0.2419,
+   "median_area_when_present": 0.1554,
+   "max_area": 0.6292,
+   "spread_de2000": 4.94,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0787,
+    "2018": 0.0264,
+    "2019": 0.0356,
+    "2020": 0.0889,
+    "2023": 0.0029
+   },
+   "largest_in": [
+    "Blue Valentine",
+    "Tulip",
+    "Blue Moon"
+   ],
+   "role": "field"
+  },
+  {
+   "id": 12,
+   "hex": "#171d33",
+   "rgb": [
+    23,
+    29,
+    51
+   ],
+   "lab": [
+    11.42,
+    4.56,
+    -15.13
+   ],
+   "lch": [
+    11.42,
+    15.8,
+    286.78
+   ],
+   "name": "midnight",
+   "family": "dark-anchor",
+   "area_share": 0.02258,
+   "image_count": 12,
+   "image_frac": 0.1935,
+   "median_area_when_present": 0.1095,
+   "max_area": 0.3072,
+   "spread_de2000": 4.46,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0068,
+    "2018": 0.0345,
+    "2019": 0.0309,
+    "2020": 0.0185,
+    "2023": 0.0273
+   },
+   "largest_in": [
+    "Pothos",
+    "Deep Stack",
+    "Wetting A New Tongue With No Telling"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 13,
+   "hex": "#90417b",
+   "rgb": [
+    144,
+    65,
+    123
+   ],
+   "lab": [
+    39.86,
+    40.6,
+    -17.39
+   ],
+   "lch": [
+    39.86,
+    44.17,
+    336.81
+   ],
+   "name": "magenta plum",
+   "family": "violet-magenta",
+   "area_share": 0.03609,
+   "image_count": 25,
+   "image_frac": 0.4032,
+   "median_area_when_present": 0.0484,
+   "max_area": 0.3497,
+   "spread_de2000": 5.42,
+   "by_year": {
+    "2010": 0.1462,
+    "2011": 0.2715,
+    "2017": 0.0326,
+    "2018": 0.047,
+    "2019": 0.0292,
+    "2020": 0.001,
+    "2023": 0.0376
+   },
+   "largest_in": [
+    "Wear Me",
+    "Untitled 03 (2023 upload)",
+    "To Give and to Take"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 14,
+   "hex": "#502b54",
+   "rgb": [
+    80,
+    43,
+    84
+   ],
+   "lab": [
+    24.0,
+    24.5,
+    -17.75
+   ],
+   "lch": [
+    24.0,
+    30.26,
+    324.07
+   ],
+   "name": "aubergine",
+   "family": "violet-magenta",
+   "area_share": 0.02629,
+   "image_count": 11,
+   "image_frac": 0.1774,
+   "median_area_when_present": 0.1189,
+   "max_area": 0.3546,
+   "spread_de2000": 3.24,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0469,
+    "2018": 0.0138,
+    "2019": 0.0062,
+    "2020": 0.0243,
+    "2023": 0.0559
+   },
+   "largest_in": [
+    "Cyssan",
+    "Sweet Kisses",
+    "Untitled 08 (2023 upload)"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 15,
+   "hex": "#caa6c8",
+   "rgb": [
+    202,
+    166,
+    200
+   ],
+   "lab": [
+    72.12,
+    19.29,
+    -12.29
+   ],
+   "lch": [
+    72.12,
+    22.87,
+    327.51
+   ],
+   "name": "lilac",
+   "family": "violet-magenta",
+   "area_share": 0.06975,
+   "image_count": 40,
+   "image_frac": 0.6452,
+   "median_area_when_present": 0.0743,
+   "max_area": 0.3582,
+   "spread_de2000": 7.18,
+   "by_year": {
+    "2010": 0.3128,
+    "2011": 0.0889,
+    "2017": 0.0519,
+    "2018": 0.0909,
+    "2019": 0.0827,
+    "2020": 0.0514,
+    "2023": 0.0213
+   },
+   "largest_in": [
+    "What Women Want",
+    "Pink Moon",
+    "Big Night In"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 16,
+   "hex": "#a7bf5a",
+   "rgb": [
+    167,
+    191,
+    90
+   ],
+   "lab": [
+    73.66,
+    -23.44,
+    47.67
+   ],
+   "lch": [
+    73.66,
+    53.12,
+    116.19
+   ],
+   "name": "pea green",
+   "family": "teal-green",
+   "area_share": 0.00657,
+   "image_count": 5,
+   "image_frac": 0.0806,
+   "median_area_when_present": 0.045,
+   "max_area": 0.2183,
+   "spread_de2000": 5.2,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0131,
+    "2018": 0.0,
+    "2019": 0.0,
+    "2020": 0.0035,
+    "2023": 0.0218
+   },
+   "largest_in": [
+    "Untitled 03 (2023 upload)",
+    "Beastie Boy",
+    "Meaningless Recreation"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 17,
+   "hex": "#8e8d90",
+   "rgb": [
+    142,
+    141,
+    144
+   ],
+   "lab": [
+    58.81,
+    0.82,
+    -1.17
+   ],
+   "lch": [
+    58.81,
+    1.43,
+    304.95
+   ],
+   "name": "concrete grey",
+   "family": "neutral",
+   "area_share": 0.0152,
+   "image_count": 14,
+   "image_frac": 0.2258,
+   "median_area_when_present": 0.045,
+   "max_area": 0.1816,
+   "spread_de2000": 4.73,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0183,
+    "2018": 0.0421,
+    "2019": 0.0147,
+    "2020": 0.004,
+    "2023": 0.0019
+   },
+   "largest_in": [
+    "Shining the Kitchen Floor",
+    "Athene",
+    "Small Double Fantasy"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 18,
+   "hex": "#144239",
+   "rgb": [
+    20,
+    66,
+    57
+   ],
+   "lab": [
+    24.88,
+    -18.21,
+    0.83
+   ],
+   "lch": [
+    24.88,
+    18.23,
+    177.39
+   ],
+   "name": "spruce",
+   "family": "teal-green",
+   "area_share": 0.0164,
+   "image_count": 9,
+   "image_frac": 0.1452,
+   "median_area_when_present": 0.09,
+   "max_area": 0.2423,
+   "spread_de2000": 4.31,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0298,
+    "2018": 0.0097,
+    "2019": 0.0187,
+    "2020": 0.0186,
+    "2023": 0.0078
+   },
+   "largest_in": [
+    "Pink Moon",
+    "Each Peach Pear Plum",
+    "New Beginnings"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 19,
+   "hex": "#daab1b",
+   "rgb": [
+    218,
+    171,
+    27
+   ],
+   "lab": [
+    72.23,
+    5.22,
+    71.22
+   ],
+   "lch": [
+    72.23,
+    71.41,
+    85.81
+   ],
+   "name": "golden yellow",
+   "family": "yellow-earth",
+   "area_share": 0.04279,
+   "image_count": 27,
+   "image_frac": 0.4355,
+   "median_area_when_present": 0.0486,
+   "max_area": 0.4031,
+   "spread_de2000": 3.66,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0938,
+    "2018": 0.0364,
+    "2019": 0.053,
+    "2020": 0.0368,
+    "2023": 0.0
+   },
+   "largest_in": [
+    "Wet Wednesday",
+    "Yellow Moon",
+    "Shining the Kitchen Floor"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 20,
+   "hex": "#8c5041",
+   "rgb": [
+    140,
+    80,
+    65
+   ],
+   "lab": [
+    40.76,
+    23.66,
+    19.82
+   ],
+   "lch": [
+    40.76,
+    30.87,
+    39.96
+   ],
+   "name": "terracotta",
+   "family": "red-pink",
+   "area_share": 0.01514,
+   "image_count": 6,
+   "image_frac": 0.0968,
+   "median_area_when_present": 0.1548,
+   "max_area": 0.3116,
+   "spread_de2000": 5.78,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.1485,
+    "2017": 0.0,
+    "2018": 0.0,
+    "2019": 0.0006,
+    "2020": 0.024,
+    "2023": 0.0471
+   },
+   "largest_in": [
+    "Meaningless Recreation",
+    "Untitled 09 (2023 upload)",
+    "Untitled 10 (2023 upload)"
+   ],
+   "role": "field"
+  },
+  {
+   "id": 21,
+   "hex": "#2f6c4f",
+   "rgb": [
+    47,
+    108,
+    79
+   ],
+   "lab": [
+    40.98,
+    -27.42,
+    10.48
+   ],
+   "lch": [
+    40.98,
+    29.35,
+    159.08
+   ],
+   "name": "bottle green",
+   "family": "teal-green",
+   "area_share": 0.01225,
+   "image_count": 9,
+   "image_frac": 0.1452,
+   "median_area_when_present": 0.0548,
+   "max_area": 0.2382,
+   "spread_de2000": 5.69,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0005,
+    "2018": 0.0381,
+    "2019": 0.0141,
+    "2020": 0.0088,
+    "2023": 0.0023
+   },
+   "largest_in": [
+    "Deepcut",
+    "Remember Me As A Sunny Day",
+    "Small Double Fantasy"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 22,
+   "hex": "#d8d3c5",
+   "rgb": [
+    216,
+    211,
+    197
+   ],
+   "lab": [
+    84.75,
+    -0.83,
+    7.55
+   ],
+   "lch": [
+    84.75,
+    7.6,
+    96.24
+   ],
+   "name": "bone",
+   "family": "neutral",
+   "area_share": 0.02494,
+   "image_count": 24,
+   "image_frac": 0.3871,
+   "median_area_when_present": 0.0387,
+   "max_area": 0.2629,
+   "spread_de2000": 5.52,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0181,
+    "2018": 0.0401,
+    "2019": 0.0538,
+    "2020": 0.0086,
+    "2023": 0.0041
+   },
+   "largest_in": [
+    "Syntribation",
+    "I Think I May Be Enormous",
+    "Pinned and Mounted"
+   ],
+   "role": "accent"
+  },
+  {
+   "id": 23,
+   "hex": "#261e20",
+   "rgb": [
+    38,
+    30,
+    32
+   ],
+   "lab": [
+    12.43,
+    4.03,
+    0.54
+   ],
+   "lch": [
+    12.43,
+    4.07,
+    7.65
+   ],
+   "name": "warm black",
+   "family": "dark-anchor",
+   "area_share": 0.02297,
+   "image_count": 19,
+   "image_frac": 0.3065,
+   "median_area_when_present": 0.0728,
+   "max_area": 0.186,
+   "spread_de2000": 4.33,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0087,
+    "2018": 0.019,
+    "2019": 0.0386,
+    "2020": 0.022,
+    "2023": 0.0294
+   },
+   "largest_in": [
+    "Untitled 05 (2023 upload)",
+    "Royal Flush",
+    "Big Kiss"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 24,
+   "hex": "#c84b26",
+   "rgb": [
+    200,
+    75,
+    38
+   ],
+   "lab": [
+    48.96,
+    47.89,
+    46.69
+   ],
+   "lch": [
+    48.96,
+    66.89,
+    44.27
+   ],
+   "name": "vermilion",
+   "family": "red-pink",
+   "area_share": 0.05336,
+   "image_count": 26,
+   "image_frac": 0.4194,
+   "median_area_when_present": 0.0836,
+   "max_area": 0.507,
+   "spread_de2000": 5.15,
+   "by_year": {
+    "2010": 0.0661,
+    "2011": 0.1575,
+    "2017": 0.0992,
+    "2018": 0.0384,
+    "2019": 0.0669,
+    "2020": 0.01,
+    "2023": 0.0438
+   },
+   "largest_in": [
+    "Red Haunch",
+    "The Big Dipper",
+    "Untitled 06 (2023 upload)"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 25,
+   "hex": "#e6bcac",
+   "rgb": [
+    230,
+    188,
+    172
+   ],
+   "lab": [
+    79.39,
+    12.93,
+    13.87
+   ],
+   "lch": [
+    79.39,
+    18.96,
+    47.02
+   ],
+   "name": "blush",
+   "family": "red-pink",
+   "area_share": 0.02099,
+   "image_count": 11,
+   "image_frac": 0.1774,
+   "median_area_when_present": 0.0766,
+   "max_area": 0.2573,
+   "spread_de2000": 4.28,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0048,
+    "2018": 0.0382,
+    "2019": 0.04,
+    "2020": 0.0206,
+    "2023": 0.0
+   },
+   "largest_in": [
+    "Leda And The Swan",
+    "Do I Dare To Eat A Peach?",
+    "Deepcut"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 26,
+   "hex": "#1f5e6c",
+   "rgb": [
+    31,
+    94,
+    108
+   ],
+   "lab": [
+    36.82,
+    -14.91,
+    -13.89
+   ],
+   "lch": [
+    36.82,
+    20.38,
+    222.98
+   ],
+   "name": "petrol",
+   "family": "teal-green",
+   "area_share": 0.01222,
+   "image_count": 6,
+   "image_frac": 0.0968,
+   "median_area_when_present": 0.0723,
+   "max_area": 0.3602,
+   "spread_de2000": 4.6,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0065,
+    "2018": 0.0158,
+    "2019": 0.0029,
+    "2020": 0.0333,
+    "2023": 0.0039
+   },
+   "largest_in": [
+    "Illicit Kisses",
+    "The Mirror",
+    "Red Moon"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 27,
+   "hex": "#c4485b",
+   "rgb": [
+    196,
+    72,
+    91
+   ],
+   "lab": [
+    48.42,
+    50.65,
+    15.96
+   ],
+   "lch": [
+    48.42,
+    53.11,
+    17.49
+   ],
+   "name": "raspberry",
+   "family": "red-pink",
+   "area_share": 0.02509,
+   "image_count": 15,
+   "image_frac": 0.2419,
+   "median_area_when_present": 0.0809,
+   "max_area": 0.3241,
+   "spread_de2000": 5.85,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0007,
+    "2018": 0.0186,
+    "2019": 0.0387,
+    "2020": 0.0479,
+    "2023": 0.0178
+   },
+   "largest_in": [
+    "Pink Moon",
+    "Inside Straight",
+    "Untitled 10 (2023 upload)"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 28,
+   "hex": "#415729",
+   "rgb": [
+    65,
+    87,
+    41
+   ],
+   "lab": [
+    34.28,
+    -17.32,
+    24.16
+   ],
+   "lch": [
+    34.28,
+    29.73,
+    125.63
+   ],
+   "name": "olive",
+   "family": "teal-green",
+   "area_share": 0.00564,
+   "image_count": 7,
+   "image_frac": 0.1129,
+   "median_area_when_present": 0.0316,
+   "max_area": 0.2109,
+   "spread_de2000": 3.93,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0228,
+    "2018": 0.0024,
+    "2019": 0.0023,
+    "2020": 0.0007,
+    "2023": 0.0032
+   },
+   "largest_in": [
+    "Each Peach Pear Plum",
+    "Cyssan",
+    "Do I Dare To Eat A Peach?"
+   ],
+   "role": "accent"
+  },
+  {
+   "id": 29,
+   "hex": "#d2af7a",
+   "rgb": [
+    210,
+    175,
+    122
+   ],
+   "lab": [
+    73.4,
+    5.58,
+    31.83
+   ],
+   "lch": [
+    73.4,
+    32.32,
+    80.05
+   ],
+   "name": "biscuit",
+   "family": "yellow-earth",
+   "area_share": 0.01255,
+   "image_count": 9,
+   "image_frac": 0.1452,
+   "median_area_when_present": 0.0855,
+   "max_area": 0.1922,
+   "spread_de2000": 5.86,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0045,
+    "2018": 0.0202,
+    "2019": 0.0264,
+    "2020": 0.0106,
+    "2023": 0.0
+   },
+   "largest_in": [
+    "Deep Stack",
+    "Inside Straight",
+    "The Mirror"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 30,
+   "hex": "#172e6c",
+   "rgb": [
+    23,
+    46,
+    108
+   ],
+   "lab": [
+    20.98,
+    15.57,
+    -38.9
+   ],
+   "lch": [
+    20.98,
+    41.9,
+    291.82
+   ],
+   "name": "navy",
+   "family": "blue",
+   "area_share": 0.01822,
+   "image_count": 13,
+   "image_frac": 0.2097,
+   "median_area_when_present": 0.0735,
+   "max_area": 0.2618,
+   "spread_de2000": 4.95,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0225,
+    "2017": 0.0475,
+    "2018": 0.0185,
+    "2019": 0.0114,
+    "2020": 0.0171,
+    "2023": 0.0
+   },
+   "largest_in": [
+    "Big Night In",
+    "Pinned and Mounted",
+    "Sweet Kisses"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 31,
+   "hex": "#368a27",
+   "rgb": [
+    54,
+    138,
+    39
+   ],
+   "lab": [
+    50.71,
+    -44.27,
+    43.36
+   ],
+   "lch": [
+    50.71,
+    61.97,
+    135.6
+   ],
+   "name": "grass green",
+   "family": "teal-green",
+   "area_share": 0.01938,
+   "image_count": 6,
+   "image_frac": 0.0968,
+   "median_area_when_present": 0.2366,
+   "max_area": 0.4008,
+   "spread_de2000": 4.47,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0054,
+    "2018": 0.0,
+    "2019": 0.0522,
+    "2020": 0.0316,
+    "2023": 0.0
+   },
+   "largest_in": [
+    "Meaningless Recreation",
+    "New Beginnings",
+    "Syntribation"
+   ],
+   "role": "field"
+  },
+  {
+   "id": 32,
+   "hex": "#721d3c",
+   "rgb": [
+    114,
+    29,
+    60
+   ],
+   "lab": [
+    26.14,
+    39.16,
+    2.03
+   ],
+   "lch": [
+    26.14,
+    39.21,
+    2.96
+   ],
+   "name": "claret",
+   "family": "red-pink",
+   "area_share": 0.00647,
+   "image_count": 5,
+   "image_frac": 0.0806,
+   "median_area_when_present": 0.0854,
+   "max_area": 0.1655,
+   "spread_de2000": 4.33,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0116,
+    "2018": 0.0,
+    "2019": 0.019,
+    "2020": 0.0006,
+    "2023": 0.0
+   },
+   "largest_in": [
+    "The Seducer",
+    "The Big Dipper",
+    "A Position of Trust"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 33,
+   "hex": "#be9d94",
+   "rgb": [
+    190,
+    157,
+    148
+   ],
+   "lab": [
+    67.39,
+    11.09,
+    9.44
+   ],
+   "lch": [
+    67.39,
+    14.56,
+    40.41
+   ],
+   "name": "dusty rose",
+   "family": "red-pink",
+   "area_share": 0.01516,
+   "image_count": 10,
+   "image_frac": 0.1613,
+   "median_area_when_present": 0.0651,
+   "max_area": 0.2117,
+   "spread_de2000": 5.09,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0465,
+    "2018": 0.0,
+    "2019": 0.0109,
+    "2020": 0.0171,
+    "2023": 0.0053
+   },
+   "largest_in": [
+    "Each Peach Pear Plum",
+    "Cyssan",
+    "It's Complicated"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 34,
+   "hex": "#60b7bc",
+   "rgb": [
+    96,
+    183,
+    188
+   ],
+   "lab": [
+    69.49,
+    -25.1,
+    -10.36
+   ],
+   "lch": [
+    69.49,
+    27.16,
+    202.43
+   ],
+   "name": "turquoise",
+   "family": "teal-green",
+   "area_share": 0.01033,
+   "image_count": 9,
+   "image_frac": 0.1452,
+   "median_area_when_present": 0.0341,
+   "max_area": 0.33,
+   "spread_de2000": 4.28,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0,
+    "2018": 0.0059,
+    "2019": 0.0043,
+    "2020": 0.0331,
+    "2023": 0.0085
+   },
+   "largest_in": [
+    "Big Kiss",
+    "Pothos",
+    "Inside Straight"
+   ],
+   "role": "accent"
+  },
+  {
+   "id": 35,
+   "hex": "#6e7686",
+   "rgb": [
+    110,
+    118,
+    134
+   ],
+   "lab": [
+    49.38,
+    0.81,
+    -9.74
+   ],
+   "lch": [
+    49.38,
+    9.77,
+    274.76
+   ],
+   "name": "slate",
+   "family": "neutral",
+   "area_share": 0.00132,
+   "image_count": 2,
+   "image_frac": 0.0323,
+   "median_area_when_present": 0.0409,
+   "max_area": 0.0644,
+   "spread_de2000": 2.48,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0059,
+    "2018": 0.0,
+    "2019": 0.0,
+    "2020": 0.0013,
+    "2023": 0.0
+   },
+   "largest_in": [
+    "Wet Wednesday",
+    "Pink Moon"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 36,
+   "hex": "#595159",
+   "rgb": [
+    89,
+    81,
+    89
+   ],
+   "lab": [
+    35.58,
+    4.54,
+    -3.05
+   ],
+   "lch": [
+    35.58,
+    5.47,
+    326.16
+   ],
+   "name": "charcoal",
+   "family": "neutral",
+   "area_share": 0.00017,
+   "image_count": 1,
+   "image_frac": 0.0161,
+   "median_area_when_present": 0.0106,
+   "max_area": 0.0106,
+   "spread_de2000": 0.0,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0,
+    "2018": 0.001,
+    "2019": 0.0,
+    "2020": 0.0,
+    "2023": 0.0
+   },
+   "largest_in": [
+    "Double Fantasy"
+   ],
+   "role": "accent-rare"
+  },
+  {
+   "id": 37,
+   "hex": "#9b947d",
+   "rgb": [
+    155,
+    148,
+    125
+   ],
+   "lab": [
+    61.21,
+    -1.08,
+    12.96
+   ],
+   "lch": [
+    61.21,
+    13.0,
+    94.74
+   ],
+   "name": "khaki",
+   "family": "yellow-earth",
+   "area_share": 0.00041,
+   "image_count": 1,
+   "image_frac": 0.0161,
+   "median_area_when_present": 0.0255,
+   "max_area": 0.0255,
+   "spread_de2000": 0.0,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0023,
+    "2018": 0.0,
+    "2019": 0.0,
+    "2020": 0.0,
+    "2023": 0.0
+   },
+   "largest_in": [
+    "Each Peach Pear Plum"
+   ],
+   "role": "accent-rare"
+  },
+  {
+   "id": 38,
+   "hex": "#e4ce44",
+   "rgb": [
+    228,
+    206,
+    68
+   ],
+   "lab": [
+    82.42,
+    -7.1,
+    68.07
+   ],
+   "lch": [
+    82.42,
+    68.44,
+    95.96
+   ],
+   "name": "lemon",
+   "family": "yellow-earth",
+   "area_share": 0.04827,
+   "image_count": 26,
+   "image_frac": 0.4194,
+   "median_area_when_present": 0.0976,
+   "max_area": 0.3174,
+   "spread_de2000": 4.74,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.1303,
+    "2017": 0.0368,
+    "2018": 0.073,
+    "2019": 0.0628,
+    "2020": 0.0374,
+    "2023": 0.029
+   },
+   "largest_in": [
+    "A Position of Trust",
+    "Cyssan",
+    "Illicit Kisses"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 39,
+   "hex": "#564427",
+   "rgb": [
+    86,
+    68,
+    39
+   ],
+   "lab": [
+    30.21,
+    3.48,
+    20.42
+   ],
+   "lch": [
+    30.21,
+    20.71,
+    80.32
+   ],
+   "name": "raw umber",
+   "family": "yellow-earth",
+   "area_share": 0.00048,
+   "image_count": 1,
+   "image_frac": 0.0161,
+   "median_area_when_present": 0.03,
+   "max_area": 0.03,
+   "spread_de2000": 0.0,
+   "by_year": {
+    "2010": 0.0,
+    "2011": 0.0,
+    "2017": 0.0,
+    "2018": 0.0,
+    "2019": 0.0,
+    "2020": 0.0023,
+    "2023": 0.0
+   },
+   "largest_in": [
+    "It's Complicated"
+   ],
+   "role": "accent-rare"
+  }
+ ],
+ "composition": {
+  "quantiles": "p10,p25,p50,p75,p90",
+  "colours_ge_1pct": [
+   7.0,
+   7.25,
+   8.0,
+   9.0,
+   10.0
+  ],
+  "largest_field": [
+   0.216,
+   0.251,
+   0.281,
+   0.352,
+   0.401
+  ],
+  "top3_fields": [
+   0.55,
+   0.585,
+   0.679,
+   0.801,
+   0.839
+  ],
+  "regions": [
+   10.0,
+   13.0,
+   15.0,
+   20.0,
+   24.8
+  ],
+  "mean_lightness": [
+   43.65,
+   49.152,
+   52.216,
+   57.653,
+   63.243
+  ],
+  "mean_chroma": [
+   28.596,
+   31.229,
+   36.946,
+   40.652,
+   44.597
+  ]
+ },
+ "order_by_area": [
+  15,
+  10,
+  2,
+  24,
+  3,
+  38,
+  5,
+  11,
+  19,
+  4,
+  13,
+  8,
+  1,
+  14,
+  27,
+  22,
+  23,
+  12,
+  9,
+  25,
+  0,
+  31,
+  7,
+  30,
+  18,
+  17,
+  33,
+  20,
+  6,
+  29,
+  21,
+  26,
+  34,
+  16,
+  32,
+  28,
+  35,
+  39,
+  37,
+  36
+ ]
+}

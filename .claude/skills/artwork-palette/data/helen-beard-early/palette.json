@@ -1,0 +1,1053 @@
+{
+ "n_images": 7,
+ "params": {
+  "max_side": 480,
+  "k": 14,
+  "local_merge": 6.0,
+  "merge_de": 11.0,
+  "min_area": 0.003,
+  "edge_drop": 0.55,
+  "offset": 3,
+  "min_support": 2,
+  "groups": [
+   "early"
+  ]
+ },
+ "colors": [
+  {
+   "id": 0,
+   "hex": "#e27ebc",
+   "rgb": [
+    226,
+    126,
+    188
+   ],
+   "lab": [
+    65.6,
+    46.4,
+    -15.19
+   ],
+   "lch": [
+    65.6,
+    48.83,
+    341.88
+   ],
+   "name": "magenta",
+   "family": "violet-magenta",
+   "area_share": 0.10174,
+   "image_count": 3,
+   "image_frac": 0.4286,
+   "median_area_when_present": 0.2815,
+   "max_area": 0.4256,
+   "spread_de2000": 6.4,
+   "by_year": {
+    "1999": 0.2128,
+    "2000": 0.0026,
+    "2009": 0.0938
+   },
+   "largest_in": [
+    "Dildo Delight",
+    "Hot Hole",
+    "Dorchester Court Bedroom"
+   ],
+   "role": "field"
+  },
+  {
+   "id": 1,
+   "hex": "#9c2251",
+   "rgb": [
+    156,
+    34,
+    81
+   ],
+   "lab": [
+    35.68,
+    52.43,
+    2.88
+   ],
+   "lch": [
+    35.68,
+    52.51,
+    3.15
+   ],
+   "name": "raspberry",
+   "family": "red-pink",
+   "area_share": 0.00562,
+   "image_count": 1,
+   "image_frac": 0.1429,
+   "median_area_when_present": 0.0394,
+   "max_area": 0.0394,
+   "spread_de2000": 0.0,
+   "by_year": {
+    "1999": 0.0197,
+    "2000": 0.0,
+    "2009": 0.0
+   },
+   "largest_in": [
+    "Dildo Delight"
+   ],
+   "role": "accent-rare"
+  },
+  {
+   "id": 2,
+   "hex": "#901821",
+   "rgb": [
+    144,
+    24,
+    33
+   ],
+   "lab": [
+    31.08,
+    48.48,
+    27.6
+   ],
+   "lch": [
+    31.08,
+    55.79,
+    29.66
+   ],
+   "name": "oxblood",
+   "family": "red-pink",
+   "area_share": 0.03919,
+   "image_count": 3,
+   "image_frac": 0.4286,
+   "median_area_when_present": 0.0404,
+   "max_area": 0.2187,
+   "spread_de2000": 3.39,
+   "by_year": {
+    "1999": 0.1094,
+    "2000": 0.0076,
+    "2009": 0.0135
+   },
+   "largest_in": [
+    "Dildo Delight",
+    "Flock Cock",
+    "Dorchester Court Bedroom"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 3,
+   "hex": "#ebf1f2",
+   "rgb": [
+    235,
+    241,
+    242
+   ],
+   "lab": [
+    94.77,
+    -1.9,
+    -1.08
+   ],
+   "lch": [
+    94.77,
+    2.19,
+    209.64
+   ],
+   "name": "white",
+   "family": "neutral",
+   "area_share": 0.05144,
+   "image_count": 3,
+   "image_frac": 0.4286,
+   "median_area_when_present": 0.1021,
+   "max_area": 0.2138,
+   "spread_de2000": 3.5,
+   "by_year": {
+    "1999": 0.129,
+    "2000": 0.0,
+    "2009": 0.034
+   },
+   "largest_in": [
+    "Eager Beaver",
+    "Flock Cock",
+    "Dildo Delight"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 4,
+   "hex": "#c6a9c4",
+   "rgb": [
+    198,
+    169,
+    196
+   ],
+   "lab": [
+    72.54,
+    14.99,
+    -9.98
+   ],
+   "lch": [
+    72.54,
+    18.01,
+    326.34
+   ],
+   "name": "dusty lilac",
+   "family": "violet-magenta",
+   "area_share": 0.0624,
+   "image_count": 4,
+   "image_frac": 0.5714,
+   "median_area_when_present": 0.1132,
+   "max_area": 0.1804,
+   "spread_de2000": 4.71,
+   "by_year": {
+    "1999": 0.0942,
+    "2000": 0.1242,
+    "2009": 0.0
+   },
+   "largest_in": [
+    "Dorchester Court Bathroom",
+    "Dildo Delight",
+    "Dorchester Court Bedroom"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 5,
+   "hex": "#c6c2cb",
+   "rgb": [
+    198,
+    194,
+    203
+   ],
+   "lab": [
+    78.9,
+    3.46,
+    -4.25
+   ],
+   "lch": [
+    78.9,
+    5.48,
+    309.11
+   ],
+   "name": "pale grey",
+   "family": "neutral",
+   "area_share": 0.14023,
+   "image_count": 5,
+   "image_frac": 0.7143,
+   "median_area_when_present": 0.1935,
+   "max_area": 0.3392,
+   "spread_de2000": 3.38,
+   "by_year": {
+    "1999": 0.0837,
+    "2000": 0.2375,
+    "2009": 0.1131
+   },
+   "largest_in": [
+    "Blue Cumshot",
+    "Dorchester Court Bedroom",
+    "Dorchester Court Bathroom"
+   ],
+   "role": "field"
+  },
+  {
+   "id": 6,
+   "hex": "#5ecabb",
+   "rgb": [
+    94,
+    202,
+    187
+   ],
+   "lab": [
+    74.87,
+    -34.44,
+    -2.07
+   ],
+   "lch": [
+    74.87,
+    34.5,
+    183.43
+   ],
+   "name": "aqua",
+   "family": "teal-aqua",
+   "area_share": 0.06268,
+   "image_count": 3,
+   "image_frac": 0.4286,
+   "median_area_when_present": 0.0945,
+   "max_area": 0.2941,
+   "spread_de2000": 3.24,
+   "by_year": {
+    "1999": 0.0,
+    "2000": 0.0,
+    "2009": 0.1463
+   },
+   "largest_in": [
+    "Hot Hole",
+    "Blue Cumshot",
+    "Flock Cock"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 7,
+   "hex": "#c19438",
+   "rgb": [
+    193,
+    148,
+    56
+   ],
+   "lab": [
+    64.1,
+    7.44,
+    53.28
+   ],
+   "lch": [
+    64.1,
+    53.8,
+    82.05
+   ],
+   "name": "golden yellow",
+   "family": "yellow",
+   "area_share": 0.01614,
+   "image_count": 3,
+   "image_frac": 0.4286,
+   "median_area_when_present": 0.0376,
+   "max_area": 0.0669,
+   "spread_de2000": 3.18,
+   "by_year": {
+    "1999": 0.0,
+    "2000": 0.0,
+    "2009": 0.0377
+   },
+   "largest_in": [
+    "Hot Hole",
+    "Blue Cumshot",
+    "Flock Cock"
+   ],
+   "role": "accent"
+  },
+  {
+   "id": 8,
+   "hex": "#a0a6aa",
+   "rgb": [
+    160,
+    166,
+    170
+   ],
+   "lab": [
+    67.77,
+    -1.35,
+    -2.8
+   ],
+   "lch": [
+    67.77,
+    3.11,
+    244.24
+   ],
+   "name": "grey",
+   "family": "neutral",
+   "area_share": 0.02996,
+   "image_count": 3,
+   "image_frac": 0.4286,
+   "median_area_when_present": 0.0642,
+   "max_area": 0.1244,
+   "spread_de2000": 4.15,
+   "by_year": {
+    "1999": 0.0,
+    "2000": 0.0321,
+    "2009": 0.0485
+   },
+   "largest_in": [
+    "Flock Cock",
+    "Dorchester Court Bedroom",
+    "Hot Hole"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 9,
+   "hex": "#23544f",
+   "rgb": [
+    35,
+    84,
+    79
+   ],
+   "lab": [
+    32.36,
+    -17.9,
+    -2.29
+   ],
+   "lch": [
+    32.36,
+    18.05,
+    187.3
+   ],
+   "name": "dusty teal",
+   "family": "teal-aqua",
+   "area_share": 0.01202,
+   "image_count": 1,
+   "image_frac": 0.1429,
+   "median_area_when_present": 0.0841,
+   "max_area": 0.0841,
+   "spread_de2000": 0.0,
+   "by_year": {
+    "1999": 0.0,
+    "2000": 0.0,
+    "2009": 0.028
+   },
+   "largest_in": [
+    "Hot Hole"
+   ],
+   "role": "secondary-rare"
+  },
+  {
+   "id": 10,
+   "hex": "#5388c4",
+   "rgb": [
+    83,
+    136,
+    196
+   ],
+   "lab": [
+    55.51,
+    0.27,
+    -36.67
+   ],
+   "lch": [
+    55.51,
+    36.67,
+    270.43
+   ],
+   "name": "blue",
+   "family": "blue",
+   "area_share": 0.12945,
+   "image_count": 4,
+   "image_frac": 0.5714,
+   "median_area_when_present": 0.193,
+   "max_area": 0.4861,
+   "spread_de2000": 4.3,
+   "by_year": {
+    "1999": 0.2431,
+    "2000": 0.175,
+    "2009": 0.0233
+   },
+   "largest_in": [
+    "Eager Beaver",
+    "Dorchester Court Bedroom",
+    "Blue Cumshot"
+   ],
+   "role": "field"
+  },
+  {
+   "id": 11,
+   "hex": "#a46073",
+   "rgb": [
+    164,
+    96,
+    115
+   ],
+   "lab": [
+    48.84,
+    30.12,
+    1.23
+   ],
+   "lch": [
+    48.84,
+    30.14,
+    2.33
+   ],
+   "name": "raspberry",
+   "family": "red-pink",
+   "area_share": 0.00197,
+   "image_count": 1,
+   "image_frac": 0.1429,
+   "median_area_when_present": 0.0138,
+   "max_area": 0.0138,
+   "spread_de2000": 0.0,
+   "by_year": {
+    "1999": 0.0,
+    "2000": 0.0,
+    "2009": 0.0046
+   },
+   "largest_in": [
+    "Hot Hole"
+   ],
+   "role": "accent-rare"
+  },
+  {
+   "id": 12,
+   "hex": "#748729",
+   "rgb": [
+    116,
+    135,
+    41
+   ],
+   "lab": [
+    53.25,
+    -20.5,
+    46.36
+   ],
+   "lch": [
+    53.25,
+    50.69,
+    113.85
+   ],
+   "name": "chartreuse",
+   "family": "green",
+   "area_share": 0.01261,
+   "image_count": 2,
+   "image_frac": 0.2857,
+   "median_area_when_present": 0.0441,
+   "max_area": 0.0571,
+   "spread_de2000": 4.07,
+   "by_year": {
+    "1999": 0.0,
+    "2000": 0.0,
+    "2009": 0.0294
+   },
+   "largest_in": [
+    "Hot Hole",
+    "Blue Cumshot"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 13,
+   "hex": "#292c2f",
+   "rgb": [
+    41,
+    44,
+    47
+   ],
+   "lab": [
+    17.83,
+    -0.34,
+    -2.53
+   ],
+   "lch": [
+    17.83,
+    2.56,
+    262.44
+   ],
+   "name": "black",
+   "family": "neutral",
+   "area_share": 0.12879,
+   "image_count": 6,
+   "image_frac": 0.8571,
+   "median_area_when_present": 0.1602,
+   "max_area": 0.2254,
+   "spread_de2000": 6.24,
+   "by_year": {
+    "1999": 0.0853,
+    "2000": 0.129,
+    "2009": 0.1577
+   },
+   "largest_in": [
+    "Dorchester Court Bathroom",
+    "Blue Cumshot",
+    "Eager Beaver"
+   ],
+   "role": "field"
+  },
+  {
+   "id": 14,
+   "hex": "#c25831",
+   "rgb": [
+    194,
+    88,
+    49
+   ],
+   "lab": [
+    50.29,
+    39.92,
+    42.21
+   ],
+   "lch": [
+    50.29,
+    58.1,
+    46.59
+   ],
+   "name": "vermilion",
+   "family": "red-pink",
+   "area_share": 0.00204,
+   "image_count": 1,
+   "image_frac": 0.1429,
+   "median_area_when_present": 0.0143,
+   "max_area": 0.0143,
+   "spread_de2000": 0.0,
+   "by_year": {
+    "1999": 0.0,
+    "2000": 0.0,
+    "2009": 0.0047
+   },
+   "largest_in": [
+    "Hot Hole"
+   ],
+   "role": "accent-rare"
+  },
+  {
+   "id": 15,
+   "hex": "#6dba5f",
+   "rgb": [
+    109,
+    186,
+    95
+   ],
+   "lab": [
+    68.98,
+    -41.61,
+    38.55
+   ],
+   "lch": [
+    68.98,
+    56.73,
+    137.19
+   ],
+   "name": "green",
+   "family": "green",
+   "area_share": 0.0313,
+   "image_count": 1,
+   "image_frac": 0.1429,
+   "median_area_when_present": 0.2191,
+   "max_area": 0.2191,
+   "spread_de2000": 3.02,
+   "by_year": {
+    "1999": 0.0,
+    "2000": 0.0,
+    "2009": 0.073
+   },
+   "largest_in": [
+    "Flock Cock"
+   ],
+   "role": "field-rare"
+  },
+  {
+   "id": 16,
+   "hex": "#d4e9c5",
+   "rgb": [
+    212,
+    233,
+    197
+   ],
+   "lab": [
+    90.1,
+    -13.52,
+    15.09
+   ],
+   "lch": [
+    90.1,
+    20.26,
+    131.87
+   ],
+   "name": "mint",
+   "family": "green",
+   "area_share": 0.02741,
+   "image_count": 1,
+   "image_frac": 0.1429,
+   "median_area_when_present": 0.1919,
+   "max_area": 0.1919,
+   "spread_de2000": 0.0,
+   "by_year": {
+    "1999": 0.0,
+    "2000": 0.0,
+    "2009": 0.064
+   },
+   "largest_in": [
+    "Flock Cock"
+   ],
+   "role": "field-rare"
+  },
+  {
+   "id": 17,
+   "hex": "#6a936f",
+   "rgb": [
+    106,
+    147,
+    111
+   ],
+   "lab": [
+    57.05,
+    -21.56,
+    14.27
+   ],
+   "lch": [
+    57.05,
+    25.85,
+    146.49
+   ],
+   "name": "green",
+   "family": "green",
+   "area_share": 0.04128,
+   "image_count": 2,
+   "image_frac": 0.2857,
+   "median_area_when_present": 0.1445,
+   "max_area": 0.2687,
+   "spread_de2000": 3.78,
+   "by_year": {
+    "1999": 0.0,
+    "2000": 0.1343,
+    "2009": 0.0068
+   },
+   "largest_in": [
+    "Dorchester Court Bathroom",
+    "Flock Cock"
+   ],
+   "role": "field"
+  },
+  {
+   "id": 18,
+   "hex": "#e3c7aa",
+   "rgb": [
+    227,
+    199,
+    170
+   ],
+   "lab": [
+    81.8,
+    5.55,
+    17.9
+   ],
+   "lch": [
+    81.8,
+    18.74,
+    72.78
+   ],
+   "name": "sand",
+   "family": "orange-earth",
+   "area_share": 0.02178,
+   "image_count": 2,
+   "image_frac": 0.2857,
+   "median_area_when_present": 0.0762,
+   "max_area": 0.0934,
+   "spread_de2000": 3.39,
+   "by_year": {
+    "1999": 0.0,
+    "2000": 0.0,
+    "2009": 0.0508
+   },
+   "largest_in": [
+    "Flock Cock",
+    "Blue Cumshot"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 19,
+   "hex": "#294483",
+   "rgb": [
+    41,
+    68,
+    131
+   ],
+   "lab": [
+    29.9,
+    12.01,
+    -38.55
+   ],
+   "lch": [
+    29.9,
+    40.38,
+    287.31
+   ],
+   "name": "navy",
+   "family": "blue",
+   "area_share": 0.02836,
+   "image_count": 2,
+   "image_frac": 0.2857,
+   "median_area_when_present": 0.0993,
+   "max_area": 0.1526,
+   "spread_de2000": 3.49,
+   "by_year": {
+    "1999": 0.023,
+    "2000": 0.0,
+    "2009": 0.0509
+   },
+   "largest_in": [
+    "Blue Cumshot",
+    "Eager Beaver"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 20,
+   "hex": "#fcc411",
+   "rgb": [
+    252,
+    196,
+    17
+   ],
+   "lab": [
+    81.84,
+    6.83,
+    81.68
+   ],
+   "lch": [
+    81.84,
+    81.97,
+    85.22
+   ],
+   "name": "golden yellow",
+   "family": "yellow",
+   "area_share": 0.00659,
+   "image_count": 1,
+   "image_frac": 0.1429,
+   "median_area_when_present": 0.0461,
+   "max_area": 0.0461,
+   "spread_de2000": 0.0,
+   "by_year": {
+    "1999": 0.0,
+    "2000": 0.0,
+    "2009": 0.0154
+   },
+   "largest_in": [
+    "Blue Cumshot"
+   ],
+   "role": "secondary-rare"
+  },
+  {
+   "id": 21,
+   "hex": "#19162f",
+   "rgb": [
+    25,
+    22,
+    47
+   ],
+   "lab": [
+    8.77,
+    9.73,
+    -16.51
+   ],
+   "lch": [
+    8.77,
+    19.17,
+    300.51
+   ],
+   "name": "dusty aubergine",
+   "family": "violet-magenta",
+   "area_share": 0.00195,
+   "image_count": 1,
+   "image_frac": 0.1429,
+   "median_area_when_present": 0.0136,
+   "max_area": 0.0136,
+   "spread_de2000": 0.0,
+   "by_year": {
+    "1999": 0.0,
+    "2000": 0.0,
+    "2009": 0.0045
+   },
+   "largest_in": [
+    "Blue Cumshot"
+   ],
+   "role": "accent-rare"
+  },
+  {
+   "id": 22,
+   "hex": "#8b5c41",
+   "rgb": [
+    139,
+    92,
+    65
+   ],
+   "lab": [
+    43.46,
+    15.99,
+    22.97
+   ],
+   "lch": [
+    43.46,
+    27.99,
+    55.15
+   ],
+   "name": "orange",
+   "family": "orange-earth",
+   "area_share": 0.02271,
+   "image_count": 2,
+   "image_frac": 0.2857,
+   "median_area_when_present": 0.0795,
+   "max_area": 0.1492,
+   "spread_de2000": 4.75,
+   "by_year": {
+    "1999": 0.0,
+    "2000": 0.0795,
+    "2009": 0.0
+   },
+   "largest_in": [
+    "Dorchester Court Bedroom",
+    "Dorchester Court Bathroom"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 23,
+   "hex": "#a3aa96",
+   "rgb": [
+    163,
+    170,
+    150
+   ],
+   "lab": [
+    68.57,
+    -6.33,
+    9.5
+   ],
+   "lch": [
+    68.57,
+    11.42,
+    123.7
+   ],
+   "name": "dusty pale lime",
+   "family": "green",
+   "area_share": 0.01823,
+   "image_count": 2,
+   "image_frac": 0.2857,
+   "median_area_when_present": 0.0638,
+   "max_area": 0.1011,
+   "spread_de2000": 4.62,
+   "by_year": {
+    "1999": 0.0,
+    "2000": 0.0638,
+    "2009": 0.0
+   },
+   "largest_in": [
+    "Dorchester Court Bathroom",
+    "Dorchester Court Bedroom"
+   ],
+   "role": "secondary"
+  },
+  {
+   "id": 24,
+   "hex": "#bab360",
+   "rgb": [
+    186,
+    179,
+    96
+   ],
+   "lab": [
+    71.87,
+    -9.0,
+    42.75
+   ],
+   "lch": [
+    71.87,
+    43.69,
+    101.89
+   ],
+   "name": "pale lime",
+   "family": "yellow",
+   "area_share": 0.00106,
+   "image_count": 1,
+   "image_frac": 0.1429,
+   "median_area_when_present": 0.0074,
+   "max_area": 0.0074,
+   "spread_de2000": 0.0,
+   "by_year": {
+    "1999": 0.0,
+    "2000": 0.0037,
+    "2009": 0.0
+   },
+   "largest_in": [
+    "Dorchester Court Bedroom"
+   ],
+   "role": "accent-rare"
+  },
+  {
+   "id": 25,
+   "hex": "#73767a",
+   "rgb": [
+    115,
+    118,
+    122
+   ],
+   "lab": [
+    49.37,
+    -0.12,
+    -2.58
+   ],
+   "lch": [
+    49.37,
+    2.58,
+    267.33
+   ],
+   "name": "charcoal",
+   "family": "neutral",
+   "area_share": 0.00302,
+   "image_count": 1,
+   "image_frac": 0.1429,
+   "median_area_when_present": 0.0211,
+   "max_area": 0.0211,
+   "spread_de2000": 0.0,
+   "by_year": {
+    "1999": 0.0,
+    "2000": 0.0106,
+    "2009": 0.0
+   },
+   "largest_in": [
+    "Dorchester Court Bathroom"
+   ],
+   "role": "accent-rare"
+  }
+ ],
+ "composition": {
+  "quantiles": "p10,p25,p50,p75,p90",
+  "colours_ge_1pct": [
+   6.0,
+   6.0,
+   8.0,
+   9.5,
+   10.0
+  ],
+  "largest_field": [
+   0.249,
+   0.281,
+   0.339,
+   0.388,
+   0.45
+  ],
+  "top3_fields": [
+   0.634,
+   0.685,
+   0.709,
+   0.792,
+   0.83
+  ],
+  "regions": [
+   22.4,
+   26.0,
+   29.0,
+   33.0,
+   33.0
+  ],
+  "mean_lightness": [
+   56.387,
+   57.101,
+   58.066,
+   60.966,
+   63.711
+  ],
+  "mean_chroma": [
+   18.178,
+   21.607,
+   21.835,
+   29.416,
+   36.332
+  ]
+ },
+ "order_by_area": [
+  5,
+  10,
+  13,
+  0,
+  6,
+  4,
+  3,
+  17,
+  2,
+  15,
+  8,
+  19,
+  16,
+  22,
+  18,
+  23,
+  7,
+  12,
+  9,
+  20,
+  1,
+  25,
+  14,
+  11,
+  21,
+  24
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "seed": 11,
+ "era": null,
+ "template_canvas": "Leda And The Swan",
+ "palette": [
+  {
+   "id": 3,
+   "hex": "#a46b9e",
+   "name": "mauve",
+   "area": 0.263,
+   "achieved_area": 0.238
+  },
+  {
+   "id": 15,
+   "hex": "#caa6c8",
+   "name": "lilac",
+   "area": 0.176,
+   "achieved_area": 0.195
+  },
+  {
+   "id": 19,
+   "hex": "#daab1b",
+   "name": "golden yellow",
+   "area": 0.155,
+   "achieved_area": 0.153
+  },
+  {
+   "id": 2,
+   "hex": "#9c2029",
+   "name": "crimson",
+   "area": 0.124,
+   "achieved_area": 0.145
+  },
+  {
+   "id": 5,
+   "hex": "#a3cec3",
+   "name": "mint",
+   "area": 0.102,
+   "achieved_area": 0.059
+  },
+  {
+   "id": 29,
+   "hex": "#d2af7a",
+   "name": "biscuit",
+   "area": 0.099,
+   "achieved_area": 0.135
+  },
+  {
+   "id": 1,
+   "hex": "#4e9b98",
+   "name": "teal",
+   "area": 0.07,
+   "achieved_area": 0.059
+  },
+  {
+   "id": 13,
+   "hex": "#90417b",
+   "name": "magenta plum",
+   "area": 0.011,
+   "achieved_area": 0.013
+  }
+ ],
+ "borders": [
+  {
+   "pair": [
+    "crimson",
+    "golden yellow"
+   ],
+   "edge_share": 0.167,
+   "corpus_lift": 2.0
+  },
+  {
+   "pair": [
+    "mauve",
+    "lilac"
+   ],
+   "edge_share": 0.155,
+   "corpus_lift": 2.11
+  },
+  {
+   "pair": [
+    "teal",
+    "mint"
+   ],
+   "edge_share": 0.09,
+   "corpus_lift": 1.17
+  },
+  {
+   "pair": [
+    "crimson",
+    "lilac"
+   ],
+   "edge_share": 0.084,
+   "corpus_lift": 0.96
+  },
+  {
+   "pair": [
+    "crimson",
+    "mauve"
+   ],
+   "edge_share": 0.076,
+   "corpus_lift": 1.27
+  },
+  {
+   "pair": [
+    "crimson",
+    "biscuit"
+   ],
+   "edge_share": 0.07,
+   "corpus_lift": 1.96
+  },
+  {
+   "pair": [
+    "teal",
+    "biscuit"
+   ],
+   "edge_share": 0.054,
+   "corpus_lift": 1.48
+  },
+  {
+   "pair": [
+    "teal",
+    "crimson"
+   ],
+   "edge_share": 0.049,
+   "corpus_lift": 1.1
+  },
+  {
+   "pair": [
+    "golden yellow",
+    "biscuit"
+   ],
+   "edge_share": 0.038,
+   "corpus_lift": 2.77
+  },
+  {
+   "pair": [
+    "mauve",
+    "magenta plum"
+   ],
+   "edge_share": 0.033,
+   "corpus_lift": 0.85
+  },
+  {
+   "pair": [
+    "teal",
+    "lilac"
+   ],
+   "edge_share": 0.033,
+   "corpus_lift": 0.98
+  },
+  {
+   "pair": [
+    "lilac",
+    "golden yellow"
+   ],
+   "edge_share": 0.031,
+   "corpus_lift": 1.66
+  },
+  {
+   "pair": [
+    "mint",
+    "biscuit"
+   ],
+   "edge_share": 0.028,
+   "corpus_lift": 1.01
+  },
+  {
+   "pair": [
+    "lilac",
+    "biscuit"
+   ],
+   "edge_share": 0.028,
+   "corpus_lift": 2.16
+  },
+  {
+   "pair": [
+    "teal",
+    "mauve"
+   ],
+   "edge_share": 0.025,
+   "corpus_lift": 0.91
+  },
+  {
+   "pair": [
+    "magenta plum",
+    "lilac"
+   ],
+   "edge_share": 0.021,
+   "corpus_lift": 1.02
+  },
+  {
+   "pair": [
+    "crimson",
+    "magenta plum"
+   ],
+   "edge_share": 0.018,
+   "corpus_lift": 1.37
+  },
+  {
+   "pair": [
+    "crimson",
+    "mint"
+   ],
+   "edge_share": 0.001,
+   "corpus_lift": 0.79
+  }
+ ],
+ "mean_log_lift": 0.407,
+ "same_colour_touches": 0
+}

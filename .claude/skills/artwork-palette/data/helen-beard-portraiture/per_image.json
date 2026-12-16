@@ -1,0 +1,3491 @@
+[
+ {
+  "file": "00.jpg",
+  "title": "Untitled 01 (2023 upload)",
+  "year": 2023,
+  "medium": "Oil on canvas (assumed)",
+  "group": "core",
+  "year_note": "untitled; year inferred from Feb 2023 upload date",
+  "cropped": false,
+  "regions": 8,
+  "colours": [
+   {
+    "id": 0,
+    "hex": "#eb9691",
+    "area": 0.2802
+   },
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.2583
+   },
+   {
+    "id": 1,
+    "hex": "#4e9b98",
+    "area": 0.2577
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.1339
+   },
+   {
+    "id": 4,
+    "hex": "#421f2a",
+    "area": 0.05
+   },
+   {
+    "id": 6,
+    "hex": "#629e5f",
+    "area": 0.011
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.009
+   }
+  ]
+ },
+ {
+  "file": "01.jpg",
+  "title": "Untitled 02 (2023 upload)",
+  "year": 2023,
+  "medium": "Oil on canvas (assumed)",
+  "group": "core",
+  "year_note": "untitled; year inferred from Feb 2023 upload date",
+  "cropped": true,
+  "regions": 18,
+  "colours": [
+   {
+    "id": 4,
+    "hex": "#421f2a",
+    "area": 0.2416
+   },
+   {
+    "id": 8,
+    "hex": "#87a7d1",
+    "area": 0.1974
+   },
+   {
+    "id": 12,
+    "hex": "#171d33",
+    "area": 0.1284
+   },
+   {
+    "id": 7,
+    "hex": "#243744",
+    "area": 0.1194
+   },
+   {
+    "id": 14,
+    "hex": "#502b54",
+    "area": 0.0835
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.0632
+   },
+   {
+    "id": 9,
+    "hex": "#2f56a1",
+    "area": 0.0553
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.0484
+   },
+   {
+    "id": 34,
+    "hex": "#60b7bc",
+    "area": 0.0341
+   },
+   {
+    "id": 11,
+    "hex": "#3987b0",
+    "area": 0.0288
+   }
+  ]
+ },
+ {
+  "file": "02.jpg",
+  "title": "Untitled 03 (2023 upload)",
+  "year": 2023,
+  "medium": "Oil on canvas (assumed)",
+  "group": "core",
+  "year_note": "untitled; year inferred from Feb 2023 upload date",
+  "cropped": true,
+  "regions": 11,
+  "colours": [
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.2972
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.2387
+   },
+   {
+    "id": 16,
+    "hex": "#a7bf5a",
+    "area": 0.2183
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.1679
+   },
+   {
+    "id": 34,
+    "hex": "#60b7bc",
+    "area": 0.0329
+   },
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.0256
+   },
+   {
+    "id": 17,
+    "hex": "#8e8d90",
+    "area": 0.0194
+   }
+  ]
+ },
+ {
+  "file": "03.jpg",
+  "title": "Untitled 04 (2023 upload)",
+  "year": 2023,
+  "medium": "Oil on canvas (assumed)",
+  "group": "core",
+  "year_note": "untitled; year inferred from Feb 2023 upload date",
+  "cropped": true,
+  "regions": 16,
+  "colours": [
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.2516
+   },
+   {
+    "id": 0,
+    "hex": "#eb9691",
+    "area": 0.1902
+   },
+   {
+    "id": 4,
+    "hex": "#421f2a",
+    "area": 0.1512
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.1253
+   },
+   {
+    "id": 20,
+    "hex": "#8c5041",
+    "area": 0.099
+   },
+   {
+    "id": 18,
+    "hex": "#144239",
+    "area": 0.078
+   },
+   {
+    "id": 1,
+    "hex": "#4e9b98",
+    "area": 0.0736
+   },
+   {
+    "id": 21,
+    "hex": "#2f6c4f",
+    "area": 0.0234
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.0077
+   }
+  ]
+ },
+ {
+  "file": "04.jpg",
+  "title": "Untitled 05 (2023 upload)",
+  "year": 2023,
+  "medium": "Oil on canvas (assumed)",
+  "group": "core",
+  "year_note": "untitled; year inferred from Feb 2023 upload date",
+  "cropped": false,
+  "regions": 10,
+  "colours": [
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.3721
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.3105
+   },
+   {
+    "id": 23,
+    "hex": "#261e20",
+    "area": 0.186
+   },
+   {
+    "id": 1,
+    "hex": "#4e9b98",
+    "area": 0.0613
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.0203
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.0193
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.0155
+   },
+   {
+    "id": 0,
+    "hex": "#eb9691",
+    "area": 0.0085
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.0064
+   }
+  ]
+ },
+ {
+  "file": "05.jpg",
+  "title": "Untitled 06 (2023 upload)",
+  "year": 2023,
+  "medium": "Oil on canvas (assumed)",
+  "group": "core",
+  "year_note": "untitled; year inferred from Feb 2023 upload date",
+  "cropped": false,
+  "regions": 9,
+  "colours": [
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.2776
+   },
+   {
+    "id": 4,
+    "hex": "#421f2a",
+    "area": 0.2647
+   },
+   {
+    "id": 1,
+    "hex": "#4e9b98",
+    "area": 0.2598
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.1451
+   },
+   {
+    "id": 33,
+    "hex": "#be9d94",
+    "area": 0.0527
+   }
+  ]
+ },
+ {
+  "file": "06.jpg",
+  "title": "Untitled 07 (2023 upload)",
+  "year": 2023,
+  "medium": "Oil on canvas (assumed)",
+  "group": "core",
+  "year_note": "untitled; year inferred from Feb 2023 upload date",
+  "cropped": true,
+  "regions": 15,
+  "colours": [
+   {
+    "id": 0,
+    "hex": "#eb9691",
+    "area": 0.5457
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.1203
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.104
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.0753
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.0453
+   },
+   {
+    "id": 26,
+    "hex": "#1f5e6c",
+    "area": 0.0388
+   },
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.0294
+   },
+   {
+    "id": 1,
+    "hex": "#4e9b98",
+    "area": 0.0286
+   },
+   {
+    "id": 23,
+    "hex": "#261e20",
+    "area": 0.0127
+   }
+  ]
+ },
+ {
+  "file": "07.jpg",
+  "title": "Untitled 08 (2023 upload)",
+  "year": 2023,
+  "medium": "Oil on canvas (assumed)",
+  "group": "core",
+  "year_note": "untitled; year inferred from Feb 2023 upload date",
+  "cropped": true,
+  "regions": 18,
+  "colours": [
+   {
+    "id": 14,
+    "hex": "#502b54",
+    "area": 0.2158
+   },
+   {
+    "id": 9,
+    "hex": "#2f56a1",
+    "area": 0.1897
+   },
+   {
+    "id": 4,
+    "hex": "#421f2a",
+    "area": 0.1657
+   },
+   {
+    "id": 12,
+    "hex": "#171d33",
+    "area": 0.1445
+   },
+   {
+    "id": 7,
+    "hex": "#243744",
+    "area": 0.1135
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.0601
+   },
+   {
+    "id": 8,
+    "hex": "#87a7d1",
+    "area": 0.0544
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0291
+   },
+   {
+    "id": 34,
+    "hex": "#60b7bc",
+    "area": 0.0175
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.0098
+   }
+  ]
+ },
+ {
+  "file": "08.jpg",
+  "title": "Untitled 09 (2023 upload)",
+  "year": 2023,
+  "medium": "Oil on canvas (assumed)",
+  "group": "core",
+  "year_note": "untitled; year inferred from Feb 2023 upload date",
+  "cropped": true,
+  "regions": 16,
+  "colours": [
+   {
+    "id": 0,
+    "hex": "#eb9691",
+    "area": 0.2211
+   },
+   {
+    "id": 20,
+    "hex": "#8c5041",
+    "area": 0.2107
+   },
+   {
+    "id": 14,
+    "hex": "#502b54",
+    "area": 0.1524
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.1113
+   },
+   {
+    "id": 23,
+    "hex": "#261e20",
+    "area": 0.0948
+   },
+   {
+    "id": 1,
+    "hex": "#4e9b98",
+    "area": 0.0608
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.06
+   },
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.0362
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.0304
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.0225
+   }
+  ]
+ },
+ {
+  "file": "09.jpg",
+  "title": "Untitled 10 (2023 upload)",
+  "year": 2023,
+  "medium": "Oil on canvas (assumed)",
+  "group": "core",
+  "year_note": "untitled; year inferred from Feb 2023 upload date",
+  "cropped": true,
+  "regions": 25,
+  "colours": [
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.3455
+   },
+   {
+    "id": 27,
+    "hex": "#c4485b",
+    "area": 0.1778
+   },
+   {
+    "id": 20,
+    "hex": "#8c5041",
+    "area": 0.1611
+   },
+   {
+    "id": 14,
+    "hex": "#502b54",
+    "area": 0.1077
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.0547
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.0338
+   },
+   {
+    "id": 28,
+    "hex": "#415729",
+    "area": 0.0316
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.027
+   },
+   {
+    "id": 4,
+    "hex": "#421f2a",
+    "area": 0.0228
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.0227
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0156
+   }
+  ]
+ },
+ {
+  "file": "10.jpg",
+  "title": "Illicit Kisses",
+  "year": 2020,
+  "medium": "Oil on canvas",
+  "size": "1500mm x 1300mm",
+  "group": "core",
+  "cropped": false,
+  "regions": 12,
+  "colours": [
+   {
+    "id": 26,
+    "hex": "#1f5e6c",
+    "area": 0.3602
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.2952
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.2117
+   },
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.0897
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.0293
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.0052
+   }
+  ]
+ },
+ {
+  "file": "11.jpg",
+  "title": "This Is The Colour Of My Dreams",
+  "year": 2020,
+  "medium": "Oil on canvas",
+  "size": "1000mm x 1100mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 16,
+  "colours": [
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.3411
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.1637
+   },
+   {
+    "id": 8,
+    "hex": "#87a7d1",
+    "area": 0.1595
+   },
+   {
+    "id": 29,
+    "hex": "#d2af7a",
+    "area": 0.0887
+   },
+   {
+    "id": 23,
+    "hex": "#261e20",
+    "area": 0.0819
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.0795
+   },
+   {
+    "id": 30,
+    "hex": "#172e6c",
+    "area": 0.0393
+   },
+   {
+    "id": 9,
+    "hex": "#2f56a1",
+    "area": 0.0307
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.0104
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.0051
+   }
+  ]
+ },
+ {
+  "file": "12.jpg",
+  "title": "Syntribation",
+  "year": 2019,
+  "medium": "Oil on canvas",
+  "size": "2000 x 1600 mm",
+  "group": "core",
+  "cropped": false,
+  "regions": 10,
+  "colours": [
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.2629
+   },
+   {
+    "id": 31,
+    "hex": "#368a27",
+    "area": 0.2548
+   },
+   {
+    "id": 25,
+    "hex": "#e6bcac",
+    "area": 0.1634
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.0932
+   },
+   {
+    "id": 17,
+    "hex": "#8e8d90",
+    "area": 0.0886
+   },
+   {
+    "id": 18,
+    "hex": "#144239",
+    "area": 0.0758
+   },
+   {
+    "id": 27,
+    "hex": "#c4485b",
+    "area": 0.0383
+   },
+   {
+    "id": 23,
+    "hex": "#261e20",
+    "area": 0.0144
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.0086
+   }
+  ]
+ },
+ {
+  "file": "13.jpg",
+  "title": "Leda And The Swan",
+  "year": 2020,
+  "medium": "Oil on canvas",
+  "size": "1500mm x 1300mm",
+  "group": "core",
+  "cropped": false,
+  "regions": 15,
+  "colours": [
+   {
+    "id": 25,
+    "hex": "#e6bcac",
+    "area": 0.2573
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.1726
+   },
+   {
+    "id": 1,
+    "hex": "#4e9b98",
+    "area": 0.1521
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.1216
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.0997
+   },
+   {
+    "id": 27,
+    "hex": "#c4485b",
+    "area": 0.0965
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.069
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0108
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.008
+   },
+   {
+    "id": 32,
+    "hex": "#721d3c",
+    "area": 0.0079
+   }
+  ]
+ },
+ {
+  "file": "14.jpg",
+  "title": "I Think I May Be Enormous",
+  "year": 2019,
+  "medium": "Oil on linen board",
+  "size": "100 x 100 mm",
+  "group": "core",
+  "cropped": false,
+  "regions": 9,
+  "colours": [
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.2287
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.202
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.1957
+   },
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.152
+   },
+   {
+    "id": 23,
+    "hex": "#261e20",
+    "area": 0.1348
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.0455
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.0413
+   }
+  ]
+ },
+ {
+  "file": "15.jpg",
+  "title": "Tulip",
+  "year": 2020,
+  "medium": "Oil on canvas",
+  "size": "800mm x 620mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 14,
+  "colours": [
+   {
+    "id": 11,
+    "hex": "#3987b0",
+    "area": 0.4
+   },
+   {
+    "id": 7,
+    "hex": "#243744",
+    "area": 0.2011
+   },
+   {
+    "id": 27,
+    "hex": "#c4485b",
+    "area": 0.1232
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.1007
+   },
+   {
+    "id": 29,
+    "hex": "#d2af7a",
+    "area": 0.0489
+   },
+   {
+    "id": 33,
+    "hex": "#be9d94",
+    "area": 0.043
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0292
+   },
+   {
+    "id": 34,
+    "hex": "#60b7bc",
+    "area": 0.0292
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.0248
+   }
+  ]
+ },
+ {
+  "file": "16.jpg",
+  "title": "Meaningless Recreation",
+  "year": 2020,
+  "medium": "Oil on canvas",
+  "size": "2000mm x 1850mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 14,
+  "colours": [
+   {
+    "id": 31,
+    "hex": "#368a27",
+    "area": 0.4008
+   },
+   {
+    "id": 20,
+    "hex": "#8c5041",
+    "area": 0.3116
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0963
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.0561
+   },
+   {
+    "id": 7,
+    "hex": "#243744",
+    "area": 0.0509
+   },
+   {
+    "id": 16,
+    "hex": "#a7bf5a",
+    "area": 0.045
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.018
+   },
+   {
+    "id": 14,
+    "hex": "#502b54",
+    "area": 0.0118
+   },
+   {
+    "id": 28,
+    "hex": "#415729",
+    "area": 0.0096
+   }
+  ]
+ },
+ {
+  "file": "17.jpg",
+  "title": "Red Moon",
+  "year": 2020,
+  "medium": "Oil on canvas",
+  "size": "900mm x 800mm",
+  "group": "core",
+  "cropped": false,
+  "regions": 15,
+  "colours": [
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.5608
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.2563
+   },
+   {
+    "id": 26,
+    "hex": "#1f5e6c",
+    "area": 0.0728
+   },
+   {
+    "id": 8,
+    "hex": "#87a7d1",
+    "area": 0.0551
+   },
+   {
+    "id": 17,
+    "hex": "#8e8d90",
+    "area": 0.0281
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0147
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.0122
+   }
+  ]
+ },
+ {
+  "file": "18.jpg",
+  "title": "Lazy Susan",
+  "year": 2019,
+  "medium": "Oil on canvas",
+  "size": "1800mm x 2600mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 23,
+  "colours": [
+   {
+    "id": 4,
+    "hex": "#421f2a",
+    "area": 0.2576
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.1861
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.1744
+   },
+   {
+    "id": 7,
+    "hex": "#243744",
+    "area": 0.1491
+   },
+   {
+    "id": 11,
+    "hex": "#3987b0",
+    "area": 0.1246
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.0557
+   },
+   {
+    "id": 33,
+    "hex": "#be9d94",
+    "area": 0.0333
+   },
+   {
+    "id": 20,
+    "hex": "#8c5041",
+    "area": 0.008
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.0059
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.0053
+   }
+  ]
+ },
+ {
+  "file": "19.jpg",
+  "title": "Big Kiss",
+  "year": 2020,
+  "medium": "Oil on canvas",
+  "size": "2000mm x 1850mm",
+  "group": "core",
+  "cropped": false,
+  "regions": 20,
+  "colours": [
+   {
+    "id": 34,
+    "hex": "#60b7bc",
+    "area": 0.33
+   },
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.3205
+   },
+   {
+    "id": 23,
+    "hex": "#261e20",
+    "area": 0.1548
+   },
+   {
+    "id": 21,
+    "hex": "#2f6c4f",
+    "area": 0.0735
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.0528
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.0298
+   },
+   {
+    "id": 30,
+    "hex": "#172e6c",
+    "area": 0.019
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.0148
+   }
+  ]
+ },
+ {
+  "file": "20.jpg",
+  "title": "New Beginnings",
+  "year": 2019,
+  "medium": "Oil on canvas",
+  "size": "1800 x 1600 mm",
+  "group": "core",
+  "cropped": false,
+  "regions": 12,
+  "colours": [
+   {
+    "id": 31,
+    "hex": "#368a27",
+    "area": 0.258
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.2032
+   },
+   {
+    "id": 18,
+    "hex": "#144239",
+    "area": 0.1698
+   },
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.1177
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.0941
+   },
+   {
+    "id": 23,
+    "hex": "#261e20",
+    "area": 0.0728
+   },
+   {
+    "id": 25,
+    "hex": "#e6bcac",
+    "area": 0.0423
+   },
+   {
+    "id": 17,
+    "hex": "#8e8d90",
+    "area": 0.0208
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.0172
+   }
+  ]
+ },
+ {
+  "file": "21.jpg",
+  "title": "Do I Dare To Eat A Peach?",
+  "year": 2019,
+  "medium": "Oil on canvas",
+  "size": "800 x 600 mm",
+  "group": "core",
+  "cropped": false,
+  "regions": 18,
+  "colours": [
+   {
+    "id": 25,
+    "hex": "#e6bcac",
+    "area": 0.2566
+   },
+   {
+    "id": 31,
+    "hex": "#368a27",
+    "area": 0.2183
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.1241
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.1173
+   },
+   {
+    "id": 6,
+    "hex": "#629e5f",
+    "area": 0.0697
+   },
+   {
+    "id": 27,
+    "hex": "#c4485b",
+    "area": 0.0697
+   },
+   {
+    "id": 23,
+    "hex": "#261e20",
+    "area": 0.0484
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.0346
+   },
+   {
+    "id": 28,
+    "hex": "#415729",
+    "area": 0.0322
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.0292
+   }
+  ]
+ },
+ {
+  "file": "22.jpg",
+  "title": "Pothos",
+  "year": 2018,
+  "medium": "Oil on canvas",
+  "size": "700mm x 600mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 13,
+  "colours": [
+   {
+    "id": 12,
+    "hex": "#171d33",
+    "area": 0.3072
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.2042
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.1743
+   },
+   {
+    "id": 11,
+    "hex": "#3987b0",
+    "area": 0.1486
+   },
+   {
+    "id": 34,
+    "hex": "#60b7bc",
+    "area": 0.065
+   },
+   {
+    "id": 1,
+    "hex": "#4e9b98",
+    "area": 0.0418
+   },
+   {
+    "id": 7,
+    "hex": "#243744",
+    "area": 0.0287
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.0208
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.0094
+   }
+  ]
+ },
+ {
+  "file": "23.jpg",
+  "title": "Big Night In",
+  "year": 2017,
+  "medium": "Oil on canvas",
+  "size": "2400 x 2000 mm | Murderme collection",
+  "group": "core",
+  "cropped": false,
+  "regions": 15,
+  "colours": [
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.2821
+   },
+   {
+    "id": 30,
+    "hex": "#172e6c",
+    "area": 0.2618
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.1131
+   },
+   {
+    "id": 8,
+    "hex": "#87a7d1",
+    "area": 0.092
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.0866
+   },
+   {
+    "id": 9,
+    "hex": "#2f56a1",
+    "area": 0.0715
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.047
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.0351
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.0108
+   }
+  ]
+ },
+ {
+  "file": "24.jpg",
+  "title": "The Seducer",
+  "year": 2019,
+  "medium": "Oil on canvas",
+  "size": "1500mm x 1300mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 15,
+  "colours": [
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.2509
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.1935
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.1859
+   },
+   {
+    "id": 32,
+    "hex": "#721d3c",
+    "area": 0.1655
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.0719
+   },
+   {
+    "id": 23,
+    "hex": "#261e20",
+    "area": 0.0663
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.0474
+   },
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.0187
+   }
+  ]
+ },
+ {
+  "file": "25.jpg",
+  "title": "Sweet Kisses",
+  "year": 2020,
+  "medium": "Oil on canvas",
+  "size": "1200mm x 1200mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 19,
+  "colours": [
+   {
+    "id": 14,
+    "hex": "#502b54",
+    "area": 0.3038
+   },
+   {
+    "id": 11,
+    "hex": "#3987b0",
+    "area": 0.2916
+   },
+   {
+    "id": 30,
+    "hex": "#172e6c",
+    "area": 0.1637
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0857
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.0814
+   },
+   {
+    "id": 27,
+    "hex": "#c4485b",
+    "area": 0.0258
+   },
+   {
+    "id": 7,
+    "hex": "#243744",
+    "area": 0.0206
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.0203
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.0071
+   }
+  ]
+ },
+ {
+  "file": "26.jpg",
+  "title": "Take Good Care Of Yourself",
+  "year": 2019,
+  "medium": "Oil on canvas",
+  "size": "1800mm x 2100mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 21,
+  "colours": [
+   {
+    "id": 8,
+    "hex": "#87a7d1",
+    "area": 0.3867
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.2483
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.1246
+   },
+   {
+    "id": 12,
+    "hex": "#171d33",
+    "area": 0.0906
+   },
+   {
+    "id": 26,
+    "hex": "#1f5e6c",
+    "area": 0.0404
+   },
+   {
+    "id": 30,
+    "hex": "#172e6c",
+    "area": 0.036
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0327
+   },
+   {
+    "id": 9,
+    "hex": "#2f56a1",
+    "area": 0.0213
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.0145
+   }
+  ]
+ },
+ {
+  "file": "27.jpg",
+  "title": "Small Double Fantasy",
+  "year": 2018,
+  "medium": "Oil on canvas",
+  "size": "1100 x 900 mm",
+  "group": "core",
+  "cropped": false,
+  "regions": 42,
+  "colours": [
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.2908
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.1324
+   },
+   {
+    "id": 21,
+    "hex": "#2f6c4f",
+    "area": 0.1263
+   },
+   {
+    "id": 17,
+    "hex": "#8e8d90",
+    "area": 0.1125
+   },
+   {
+    "id": 6,
+    "hex": "#629e5f",
+    "area": 0.0881
+   },
+   {
+    "id": 7,
+    "hex": "#243744",
+    "area": 0.0838
+   },
+   {
+    "id": 27,
+    "hex": "#c4485b",
+    "area": 0.0809
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.0709
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.0142
+   }
+  ]
+ },
+ {
+  "file": "28.jpg",
+  "title": "Athene",
+  "year": 2018,
+  "medium": "Oil on canvas",
+  "size": "700mm x 600mm",
+  "group": "core",
+  "cropped": false,
+  "regions": 39,
+  "colours": [
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.2581
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.1922
+   },
+   {
+    "id": 17,
+    "hex": "#8e8d90",
+    "area": 0.127
+   },
+   {
+    "id": 4,
+    "hex": "#421f2a",
+    "area": 0.1232
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.0775
+   },
+   {
+    "id": 23,
+    "hex": "#261e20",
+    "area": 0.0731
+   },
+   {
+    "id": 1,
+    "hex": "#4e9b98",
+    "area": 0.0655
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.0415
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0239
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.018
+   }
+  ]
+ },
+ {
+  "file": "29.jpg",
+  "title": "The Green Rider",
+  "year": 2018,
+  "medium": "Oil on canvas",
+  "size": "1800 x 1600 mm",
+  "group": "core",
+  "cropped": false,
+  "regions": 17,
+  "colours": [
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.2242
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.1761
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.1718
+   },
+   {
+    "id": 4,
+    "hex": "#421f2a",
+    "area": 0.1433
+   },
+   {
+    "id": 6,
+    "hex": "#629e5f",
+    "area": 0.085
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.0838
+   },
+   {
+    "id": 7,
+    "hex": "#243744",
+    "area": 0.0547
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.0246
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.0223
+   },
+   {
+    "id": 28,
+    "hex": "#415729",
+    "area": 0.0075
+   },
+   {
+    "id": 23,
+    "hex": "#261e20",
+    "area": 0.0067
+   }
+  ]
+ },
+ {
+  "file": "30.jpg",
+  "title": "Wetting A New Tongue With No Telling",
+  "year": 2020,
+  "medium": "Oil on canvas",
+  "size": "2000mm x 1800mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 13,
+  "colours": [
+   {
+    "id": 9,
+    "hex": "#2f56a1",
+    "area": 0.3357
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.3297
+   },
+   {
+    "id": 12,
+    "hex": "#171d33",
+    "area": 0.162
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.1007
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0319
+   },
+   {
+    "id": 34,
+    "hex": "#60b7bc",
+    "area": 0.03
+   },
+   {
+    "id": 25,
+    "hex": "#e6bcac",
+    "area": 0.01
+   }
+  ]
+ },
+ {
+  "file": "31.jpg",
+  "title": "Purple Heart",
+  "year": 2018,
+  "medium": "Oil on canvas",
+  "size": "2050 x 1745 mm",
+  "group": "core",
+  "cropped": false,
+  "regions": 14,
+  "colours": [
+   {
+    "id": 6,
+    "hex": "#629e5f",
+    "area": 0.2952
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.1752
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.1723
+   },
+   {
+    "id": 14,
+    "hex": "#502b54",
+    "area": 0.1189
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.094
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.0894
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.0362
+   },
+   {
+    "id": 23,
+    "hex": "#261e20",
+    "area": 0.0189
+   }
+  ]
+ },
+ {
+  "file": "32.jpg",
+  "title": "A Position of Trust",
+  "year": 2019,
+  "medium": "Oil on canvas",
+  "size": "1600mm x 1600mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 23,
+  "colours": [
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.3174
+   },
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.2812
+   },
+   {
+    "id": 32,
+    "hex": "#721d3c",
+    "area": 0.0854
+   },
+   {
+    "id": 25,
+    "hex": "#e6bcac",
+    "area": 0.0766
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.0716
+   },
+   {
+    "id": 1,
+    "hex": "#4e9b98",
+    "area": 0.0497
+   },
+   {
+    "id": 21,
+    "hex": "#2f6c4f",
+    "area": 0.0494
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.0241
+   },
+   {
+    "id": 4,
+    "hex": "#421f2a",
+    "area": 0.021
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.0186
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0052
+   }
+  ]
+ },
+ {
+  "file": "33.jpg",
+  "title": "The Golden Triangle",
+  "year": 2018,
+  "medium": "Oil on canvas",
+  "size": "2050 x 1745 mm",
+  "group": "core",
+  "cropped": false,
+  "regions": 17,
+  "colours": [
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.2168
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.1933
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.1163
+   },
+   {
+    "id": 17,
+    "hex": "#8e8d90",
+    "area": 0.1042
+   },
+   {
+    "id": 23,
+    "hex": "#261e20",
+    "area": 0.1009
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.0983
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.0928
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.0489
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.0285
+   }
+  ]
+ },
+ {
+  "file": "34.jpg",
+  "title": "Deep Stack",
+  "year": 2019,
+  "medium": "Oil and 23.5 carat gold on linen",
+  "size": "300mm x 300mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 10,
+  "colours": [
+   {
+    "id": 12,
+    "hex": "#171d33",
+    "area": 0.2016
+   },
+   {
+    "id": 29,
+    "hex": "#d2af7a",
+    "area": 0.1922
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.1466
+   },
+   {
+    "id": 27,
+    "hex": "#c4485b",
+    "area": 0.1228
+   },
+   {
+    "id": 30,
+    "hex": "#172e6c",
+    "area": 0.1099
+   },
+   {
+    "id": 9,
+    "hex": "#2f56a1",
+    "area": 0.0811
+   },
+   {
+    "id": 8,
+    "hex": "#87a7d1",
+    "area": 0.0636
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.0554
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.0267
+   }
+  ]
+ },
+ {
+  "file": "35.jpg",
+  "title": "The Mirror",
+  "year": 2018,
+  "medium": "Oil on canvas",
+  "size": "Diptych | Each panel 3226 x 2743 mm",
+  "group": "core",
+  "cropped": false,
+  "regions": 39,
+  "colours": [
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.2009
+   },
+   {
+    "id": 26,
+    "hex": "#1f5e6c",
+    "area": 0.1737
+   },
+   {
+    "id": 1,
+    "hex": "#4e9b98",
+    "area": 0.1496
+   },
+   {
+    "id": 29,
+    "hex": "#d2af7a",
+    "area": 0.1364
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.0979
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.079
+   },
+   {
+    "id": 12,
+    "hex": "#171d33",
+    "area": 0.0721
+   },
+   {
+    "id": 17,
+    "hex": "#8e8d90",
+    "area": 0.0416
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.0321
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.0134
+   }
+  ]
+ },
+ {
+  "file": "36.jpg",
+  "title": "Cyssan",
+  "year": 2017,
+  "medium": "Oil on canvas",
+  "size": "2400 x 2000 mm | Murderme collection",
+  "group": "core",
+  "cropped": false,
+  "regions": 18,
+  "colours": [
+   {
+    "id": 14,
+    "hex": "#502b54",
+    "area": 0.3546
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.3132
+   },
+   {
+    "id": 33,
+    "hex": "#be9d94",
+    "area": 0.1836
+   },
+   {
+    "id": 28,
+    "hex": "#415729",
+    "area": 0.0397
+   },
+   {
+    "id": 16,
+    "hex": "#a7bf5a",
+    "area": 0.0353
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.0208
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0168
+   },
+   {
+    "id": 30,
+    "hex": "#172e6c",
+    "area": 0.0119
+   },
+   {
+    "id": 11,
+    "hex": "#3987b0",
+    "area": 0.0088
+   },
+   {
+    "id": 12,
+    "hex": "#171d33",
+    "area": 0.0078
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.0075
+   }
+  ]
+ },
+ {
+  "file": "37.jpg",
+  "title": "Old Gold",
+  "year": 2017,
+  "medium": "Oil on canvas",
+  "size": "2400 x 2000 mm | Murderme collection",
+  "group": "core",
+  "cropped": false,
+  "regions": 17,
+  "colours": [
+   {
+    "id": 7,
+    "hex": "#243744",
+    "area": 0.1971
+   },
+   {
+    "id": 14,
+    "hex": "#502b54",
+    "area": 0.1617
+   },
+   {
+    "id": 9,
+    "hex": "#2f56a1",
+    "area": 0.1553
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.1425
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.1405
+   },
+   {
+    "id": 8,
+    "hex": "#87a7d1",
+    "area": 0.0682
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.0635
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.0372
+   },
+   {
+    "id": 33,
+    "hex": "#be9d94",
+    "area": 0.0198
+   },
+   {
+    "id": 4,
+    "hex": "#421f2a",
+    "area": 0.0141
+   }
+  ]
+ },
+ {
+  "file": "38.jpg",
+  "title": "Yellow Moon",
+  "year": 2020,
+  "medium": "Oil on canvas",
+  "size": "900mm x 800mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 14,
+  "colours": [
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.2968
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.2924
+   },
+   {
+    "id": 8,
+    "hex": "#87a7d1",
+    "area": 0.2362
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0703
+   },
+   {
+    "id": 27,
+    "hex": "#c4485b",
+    "area": 0.0478
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.0406
+   },
+   {
+    "id": 9,
+    "hex": "#2f56a1",
+    "area": 0.016
+   }
+  ]
+ },
+ {
+  "file": "39.jpg",
+  "title": "Inside Straight",
+  "year": 2019,
+  "medium": "Oil and 23.5 carat gold on linen",
+  "size": "300mm x 300mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 10,
+  "colours": [
+   {
+    "id": 27,
+    "hex": "#c4485b",
+    "area": 0.2746
+   },
+   {
+    "id": 4,
+    "hex": "#421f2a",
+    "area": 0.1671
+   },
+   {
+    "id": 11,
+    "hex": "#3987b0",
+    "area": 0.1554
+   },
+   {
+    "id": 29,
+    "hex": "#d2af7a",
+    "area": 0.1548
+   },
+   {
+    "id": 12,
+    "hex": "#171d33",
+    "area": 0.1408
+   },
+   {
+    "id": 34,
+    "hex": "#60b7bc",
+    "area": 0.0603
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.034
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.013
+   }
+  ]
+ },
+ {
+  "file": "40.jpg",
+  "title": "Wear Me",
+  "year": 2018,
+  "medium": "Oil on canvas",
+  "size": "1600mm x 1600mm",
+  "group": "core",
+  "cropped": false,
+  "regions": 17,
+  "colours": [
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.3906
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.3497
+   },
+   {
+    "id": 29,
+    "hex": "#d2af7a",
+    "area": 0.0855
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.0486
+   },
+   {
+    "id": 1,
+    "hex": "#4e9b98",
+    "area": 0.0355
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.032
+   },
+   {
+    "id": 28,
+    "hex": "#415729",
+    "area": 0.0184
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.0112
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.0111
+   },
+   {
+    "id": 23,
+    "hex": "#261e20",
+    "area": 0.0098
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.0076
+   }
+  ]
+ },
+ {
+  "file": "41.jpg",
+  "title": "The Big Dipper",
+  "year": 2017,
+  "medium": "Oil on canvas",
+  "size": "2400 x 2000 mm | Murderme collection",
+  "group": "core",
+  "cropped": false,
+  "regions": 10,
+  "colours": [
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.3923
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.3003
+   },
+   {
+    "id": 32,
+    "hex": "#721d3c",
+    "area": 0.1274
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.0807
+   },
+   {
+    "id": 4,
+    "hex": "#421f2a",
+    "area": 0.05
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0336
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.012
+   }
+  ]
+ },
+ {
+  "file": "42.jpg",
+  "title": "The Blue Monarch",
+  "year": 2019,
+  "medium": "Oil on canvas",
+  "size": "1300mm x 1500mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 20,
+  "colours": [
+   {
+    "id": 8,
+    "hex": "#87a7d1",
+    "area": 0.3412
+   },
+   {
+    "id": 11,
+    "hex": "#3987b0",
+    "area": 0.2006
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.1494
+   },
+   {
+    "id": 33,
+    "hex": "#be9d94",
+    "area": 0.12
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.1057
+   },
+   {
+    "id": 23,
+    "hex": "#261e20",
+    "area": 0.0409
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0287
+   },
+   {
+    "id": 30,
+    "hex": "#172e6c",
+    "area": 0.0135
+   }
+  ]
+ },
+ {
+  "file": "43.jpg",
+  "title": "Deepcut",
+  "year": 2018,
+  "medium": "Oil on canvas",
+  "size": "1500 x 1300 mm",
+  "group": "core",
+  "cropped": false,
+  "regions": 20,
+  "colours": [
+   {
+    "id": 21,
+    "hex": "#2f6c4f",
+    "area": 0.2382
+   },
+   {
+    "id": 25,
+    "hex": "#e6bcac",
+    "area": 0.2255
+   },
+   {
+    "id": 27,
+    "hex": "#c4485b",
+    "area": 0.1242
+   },
+   {
+    "id": 18,
+    "hex": "#144239",
+    "area": 0.1072
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.0996
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.0954
+   },
+   {
+    "id": 4,
+    "hex": "#421f2a",
+    "area": 0.0695
+   },
+   {
+    "id": 6,
+    "hex": "#629e5f",
+    "area": 0.0405
+   }
+  ]
+ },
+ {
+  "file": "44.jpg",
+  "title": "Wet Wednesday",
+  "year": 2017,
+  "medium": "Oil on canvas",
+  "size": "2400 x 2000 mm | Murderme collection",
+  "group": "core",
+  "cropped": false,
+  "regions": 14,
+  "colours": [
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.4031
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.123
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.0994
+   },
+   {
+    "id": 30,
+    "hex": "#172e6c",
+    "area": 0.0974
+   },
+   {
+    "id": 18,
+    "hex": "#144239",
+    "area": 0.09
+   },
+   {
+    "id": 33,
+    "hex": "#be9d94",
+    "area": 0.0775
+   },
+   {
+    "id": 35,
+    "hex": "#6e7686",
+    "area": 0.0644
+   },
+   {
+    "id": 12,
+    "hex": "#171d33",
+    "area": 0.0274
+   },
+   {
+    "id": 1,
+    "hex": "#4e9b98",
+    "area": 0.0094
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.0085
+   }
+  ]
+ },
+ {
+  "file": "45.jpg",
+  "title": "Temporarily Banishing Isolation",
+  "year": 2017,
+  "medium": "Oil on canvas",
+  "size": "1800 x 1500 mm | Murderme collection",
+  "group": "core",
+  "cropped": false,
+  "regions": 11,
+  "colours": [
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.2722
+   },
+   {
+    "id": 1,
+    "hex": "#4e9b98",
+    "area": 0.2611
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.2517
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.0896
+   },
+   {
+    "id": 31,
+    "hex": "#368a27",
+    "area": 0.0591
+   },
+   {
+    "id": 18,
+    "hex": "#144239",
+    "area": 0.0202
+   },
+   {
+    "id": 25,
+    "hex": "#e6bcac",
+    "area": 0.0194
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0187
+   },
+   {
+    "id": 27,
+    "hex": "#c4485b",
+    "area": 0.008
+   }
+  ]
+ },
+ {
+  "file": "46.jpg",
+  "title": "Shining the Kitchen Floor",
+  "year": 2017,
+  "medium": "Oil on canvas",
+  "size": "1800 x 1500 mm | Murderme collection",
+  "group": "core",
+  "cropped": false,
+  "regions": 14,
+  "colours": [
+   {
+    "id": 1,
+    "hex": "#4e9b98",
+    "area": 0.3623
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.2718
+   },
+   {
+    "id": 17,
+    "hex": "#8e8d90",
+    "area": 0.1816
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.057
+   },
+   {
+    "id": 12,
+    "hex": "#171d33",
+    "area": 0.0392
+   },
+   {
+    "id": 25,
+    "hex": "#e6bcac",
+    "area": 0.0336
+   },
+   {
+    "id": 8,
+    "hex": "#87a7d1",
+    "area": 0.0308
+   },
+   {
+    "id": 33,
+    "hex": "#be9d94",
+    "area": 0.0187
+   },
+   {
+    "id": 21,
+    "hex": "#2f6c4f",
+    "area": 0.0051
+   }
+  ]
+ },
+ {
+  "file": "47.jpg",
+  "title": "Double Fantasy",
+  "year": 2018,
+  "medium": "Oil on canvas",
+  "size": "Diptych | Each panel 1800 x 1500 mm",
+  "group": "core",
+  "cropped": false,
+  "regions": 45,
+  "colours": [
+   {
+    "id": 25,
+    "hex": "#e6bcac",
+    "area": 0.1952
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.1592
+   },
+   {
+    "id": 7,
+    "hex": "#243744",
+    "area": 0.1589
+   },
+   {
+    "id": 8,
+    "hex": "#87a7d1",
+    "area": 0.1449
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.0928
+   },
+   {
+    "id": 11,
+    "hex": "#3987b0",
+    "area": 0.0822
+   },
+   {
+    "id": 21,
+    "hex": "#2f6c4f",
+    "area": 0.0548
+   },
+   {
+    "id": 17,
+    "hex": "#8e8d90",
+    "area": 0.0483
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.0304
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.0225
+   },
+   {
+    "id": 36,
+    "hex": "#595159",
+    "area": 0.0106
+   }
+  ]
+ },
+ {
+  "file": "48.jpg",
+  "title": "Each Peach Pear Plum",
+  "year": 2017,
+  "medium": "Oil on canvas",
+  "size": "700 x 600 mm | Murderme collection",
+  "group": "core",
+  "cropped": false,
+  "regions": 12,
+  "colours": [
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.2486
+   },
+   {
+    "id": 18,
+    "hex": "#144239",
+    "area": 0.2172
+   },
+   {
+    "id": 33,
+    "hex": "#be9d94",
+    "area": 0.2117
+   },
+   {
+    "id": 28,
+    "hex": "#415729",
+    "area": 0.2109
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.0557
+   },
+   {
+    "id": 8,
+    "hex": "#87a7d1",
+    "area": 0.0304
+   },
+   {
+    "id": 37,
+    "hex": "#9b947d",
+    "area": 0.0255
+   }
+  ]
+ },
+ {
+  "file": "49.jpg",
+  "title": "Red Haunch",
+  "year": 2017,
+  "medium": "Oil on canvas",
+  "size": "700 x 600 mm | Murderme collection",
+  "group": "core",
+  "cropped": false,
+  "regions": 15,
+  "colours": [
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.507
+   },
+   {
+    "id": 11,
+    "hex": "#3987b0",
+    "area": 0.2282
+   },
+   {
+    "id": 30,
+    "hex": "#172e6c",
+    "area": 0.0735
+   },
+   {
+    "id": 9,
+    "hex": "#2f56a1",
+    "area": 0.0593
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.0539
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0493
+   },
+   {
+    "id": 16,
+    "hex": "#a7bf5a",
+    "area": 0.0218
+   },
+   {
+    "id": 8,
+    "hex": "#87a7d1",
+    "area": 0.0069
+   }
+  ]
+ },
+ {
+  "file": "50.jpg",
+  "title": "Royal Flush",
+  "year": 2019,
+  "medium": "Oil and 23.5 carat gold on linen",
+  "size": "300mm x 300mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 20,
+  "colours": [
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.2118
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.1776
+   },
+   {
+    "id": 23,
+    "hex": "#261e20",
+    "area": 0.1627
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.1362
+   },
+   {
+    "id": 14,
+    "hex": "#502b54",
+    "area": 0.0865
+   },
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.0754
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.04
+   },
+   {
+    "id": 27,
+    "hex": "#c4485b",
+    "area": 0.0366
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.0327
+   },
+   {
+    "id": 29,
+    "hex": "#d2af7a",
+    "area": 0.0223
+   },
+   {
+    "id": 11,
+    "hex": "#3987b0",
+    "area": 0.0181
+   }
+  ]
+ },
+ {
+  "file": "51.jpg",
+  "title": "Blue Valentine",
+  "year": 2017,
+  "medium": "Oil on canvas",
+  "size": "1800 x 1500 mm | Murderme collection",
+  "group": "core",
+  "cropped": false,
+  "regions": 11,
+  "colours": [
+   {
+    "id": 11,
+    "hex": "#3987b0",
+    "area": 0.6292
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.1441
+   },
+   {
+    "id": 30,
+    "hex": "#172e6c",
+    "area": 0.0776
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.0496
+   },
+   {
+    "id": 29,
+    "hex": "#d2af7a",
+    "area": 0.0314
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0301
+   },
+   {
+    "id": 8,
+    "hex": "#87a7d1",
+    "area": 0.0202
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.0179
+   }
+  ]
+ },
+ {
+  "file": "52.jpg",
+  "title": "Beastie Boy",
+  "year": 2017,
+  "medium": "Oil on canvas",
+  "size": "900 x 900 mm | Private collection",
+  "group": "core",
+  "cropped": false,
+  "regions": 23,
+  "colours": [
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.5192
+   },
+   {
+    "id": 23,
+    "hex": "#261e20",
+    "area": 0.0953
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.0918
+   },
+   {
+    "id": 16,
+    "hex": "#a7bf5a",
+    "area": 0.087
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.0848
+   },
+   {
+    "id": 26,
+    "hex": "#1f5e6c",
+    "area": 0.0718
+   },
+   {
+    "id": 17,
+    "hex": "#8e8d90",
+    "area": 0.02
+   },
+   {
+    "id": 29,
+    "hex": "#d2af7a",
+    "area": 0.0179
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.0122
+   }
+  ]
+ },
+ {
+  "file": "53.jpg",
+  "title": "Pink Moon",
+  "year": 2020,
+  "medium": "Oil on canvas",
+  "size": "900mm x 800mm",
+  "group": "core",
+  "cropped": false,
+  "regions": 17,
+  "colours": [
+   {
+    "id": 27,
+    "hex": "#c4485b",
+    "area": 0.3241
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.2837
+   },
+   {
+    "id": 18,
+    "hex": "#144239",
+    "area": 0.2423
+   },
+   {
+    "id": 34,
+    "hex": "#60b7bc",
+    "area": 0.0413
+   },
+   {
+    "id": 21,
+    "hex": "#2f6c4f",
+    "area": 0.0407
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.0209
+   },
+   {
+    "id": 17,
+    "hex": "#8e8d90",
+    "area": 0.0195
+   },
+   {
+    "id": 35,
+    "hex": "#6e7686",
+    "area": 0.0173
+   },
+   {
+    "id": 31,
+    "hex": "#368a27",
+    "area": 0.0102
+   }
+  ]
+ },
+ {
+  "file": "54.jpg",
+  "title": "To Give and to Take",
+  "year": 2011,
+  "medium": "Oil on canvas",
+  "size": "900 x 900 mm | Collection of Polly Borland and John Hillcoat",
+  "group": "core",
+  "cropped": false,
+  "regions": 13,
+  "colours": [
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.2715
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.1575
+   },
+   {
+    "id": 20,
+    "hex": "#8c5041",
+    "area": 0.1485
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.1303
+   },
+   {
+    "id": 8,
+    "hex": "#87a7d1",
+    "area": 0.125
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0889
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.0558
+   },
+   {
+    "id": 30,
+    "hex": "#172e6c",
+    "area": 0.0225
+   }
+  ]
+ },
+ {
+  "file": "55.jpg",
+  "title": "Remember Me As A Sunny Day",
+  "year": 2019,
+  "medium": "Oil on canvas",
+  "size": "1400mm x 1000mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 22,
+  "colours": [
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.2524
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.2378
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.1579
+   },
+   {
+    "id": 21,
+    "hex": "#2f6c4f",
+    "area": 0.1479
+   },
+   {
+    "id": 17,
+    "hex": "#8e8d90",
+    "area": 0.0965
+   },
+   {
+    "id": 19,
+    "hex": "#daab1b",
+    "area": 0.0405
+   },
+   {
+    "id": 4,
+    "hex": "#421f2a",
+    "area": 0.0274
+   },
+   {
+    "id": 25,
+    "hex": "#e6bcac",
+    "area": 0.0214
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.0121
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.006
+   }
+  ]
+ },
+ {
+  "file": "56.jpg",
+  "title": "What Men Want",
+  "year": 2010,
+  "medium": "Oil on canvas",
+  "size": "900 x 900 mm | Murderme collection",
+  "group": "core",
+  "cropped": false,
+  "regions": 14,
+  "colours": [
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.2674
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.2322
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.2285
+   },
+   {
+    "id": 4,
+    "hex": "#421f2a",
+    "area": 0.1011
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.0805
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.0516
+   },
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.0386
+   }
+  ]
+ },
+ {
+  "file": "57.jpg",
+  "title": "Pinned and Mounted",
+  "year": 2018,
+  "medium": "Oil on canvas",
+  "size": "Diptych | each panel: 760mm x 600mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 32,
+  "colours": [
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.2273
+   },
+   {
+    "id": 30,
+    "hex": "#172e6c",
+    "area": 0.2036
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.1532
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.151
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.1003
+   },
+   {
+    "id": 11,
+    "hex": "#3987b0",
+    "area": 0.0596
+   },
+   {
+    "id": 14,
+    "hex": "#502b54",
+    "area": 0.0333
+   },
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.0303
+   },
+   {
+    "id": 17,
+    "hex": "#8e8d90",
+    "area": 0.0299
+   },
+   {
+    "id": 8,
+    "hex": "#87a7d1",
+    "area": 0.0115
+   }
+  ]
+ },
+ {
+  "file": "58.jpg",
+  "title": "What Women Want",
+  "year": 2010,
+  "medium": "Oil on canvas",
+  "size": "900 x 900 mm | Murderme collection",
+  "group": "core",
+  "cropped": false,
+  "regions": 13,
+  "colours": [
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.3582
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.2475
+   },
+   {
+    "id": 4,
+    "hex": "#421f2a",
+    "area": 0.1396
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.0922
+   },
+   {
+    "id": 13,
+    "hex": "#90417b",
+    "area": 0.0639
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.0518
+   },
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.0468
+   }
+  ]
+ },
+ {
+  "file": "59.jpg",
+  "title": "It's Complicated",
+  "year": 2020,
+  "medium": "Oil on canvas",
+  "size": "1000mm x 1360mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 26,
+  "colours": [
+   {
+    "id": 33,
+    "hex": "#be9d94",
+    "area": 0.1793
+   },
+   {
+    "id": 11,
+    "hex": "#3987b0",
+    "area": 0.168
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.1449
+   },
+   {
+    "id": 2,
+    "hex": "#9c2029",
+    "area": 0.144
+   },
+   {
+    "id": 4,
+    "hex": "#421f2a",
+    "area": 0.1217
+   },
+   {
+    "id": 5,
+    "hex": "#a3cec3",
+    "area": 0.0661
+   },
+   {
+    "id": 22,
+    "hex": "#d8d3c5",
+    "area": 0.0483
+   },
+   {
+    "id": 23,
+    "hex": "#261e20",
+    "area": 0.0446
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0308
+   },
+   {
+    "id": 39,
+    "hex": "#564427",
+    "area": 0.03
+   },
+   {
+    "id": 24,
+    "hex": "#c84b26",
+    "area": 0.0163
+   },
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.006
+   }
+  ]
+ },
+ {
+  "file": "60.jpg",
+  "title": "Blue Moon",
+  "year": 2020,
+  "medium": "Oil on canvas",
+  "size": "900mm x 800mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 14,
+  "colours": [
+   {
+    "id": 9,
+    "hex": "#2f56a1",
+    "area": 0.3002
+   },
+   {
+    "id": 11,
+    "hex": "#3987b0",
+    "area": 0.2959
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.2439
+   },
+   {
+    "id": 12,
+    "hex": "#171d33",
+    "area": 0.0787
+   },
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.0609
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0149
+   },
+   {
+    "id": 27,
+    "hex": "#c4485b",
+    "area": 0.0054
+   }
+  ]
+ },
+ {
+  "file": "61.jpg",
+  "title": "Sidesaddle",
+  "year": 2019,
+  "medium": "Oil on canvas",
+  "size": "2000mm x 1900mm",
+  "group": "core",
+  "cropped": true,
+  "regions": 20,
+  "colours": [
+   {
+    "id": 6,
+    "hex": "#629e5f",
+    "area": 0.2572
+   },
+   {
+    "id": 10,
+    "hex": "#ab812b",
+    "area": 0.2134
+   },
+   {
+    "id": 4,
+    "hex": "#421f2a",
+    "area": 0.17
+   },
+   {
+    "id": 38,
+    "hex": "#e4ce44",
+    "area": 0.1579
+   },
+   {
+    "id": 3,
+    "hex": "#a46b9e",
+    "area": 0.0917
+   },
+   {
+    "id": 15,
+    "hex": "#caa6c8",
+    "area": 0.0783
+   },
+   {
+    "id": 18,
+    "hex": "#144239",
+    "area": 0.0166
+   },
+   {
+    "id": 32,
+    "hex": "#721d3c",
+    "area": 0.0148
+   }
+  ]
+ }
+]
