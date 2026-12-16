@@ -1,0 +1,3391 @@
+{
+ "credit": {
+  "artist": "Sophie Derrick",
+  "artist_url": "https://www.sophiederrickart.com",
+  "source_url": "https://www.sophiederrickart.com/selected-works/project-one-ephnc-pzphe",
+  "copyright": "Artworks \u00a9 Sophie Derrick",
+  "statement": "Colour data derived from photographs of Sophie Derrick's work published at https://www.sophiederrickart.com/selected-works/project-one-ephnc-pzphe. Independent study; not affiliated with or endorsed by the artist. No artwork images are included."
+ },
+ "n_panels": 26,
+ "n_split": 20,
+ "params": {
+  "max_side": 480,
+  "k": 16,
+  "local_merge": 6.0,
+  "merge_de": 10.0,
+  "min_area": 0.004,
+  "edge_drop": 0.55,
+  "offset": 3,
+  "edge_px": 5,
+  "min_support": 3
+ },
+ "colors": [
+  {
+   "id": 0,
+   "hex": "#bfb6d9",
+   "rgb": [
+    191,
+    182,
+    217
+   ],
+   "lab": [
+    75.69,
+    10.29,
+    -16.4
+   ],
+   "lch": [
+    75.69,
+    19.36,
+    302.09
+   ],
+   "name": "lilac",
+   "family": "violet",
+   "area_share": 0.02505,
+   "image_count": 8,
+   "image_frac": 0.3077,
+   "median_area_when_present": 0.0722,
+   "max_area": 0.1654,
+   "spread_de2000": 5.37,
+   "by_series": {
+    "Apricity": 0.0664,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0223,
+    "Free'd Feint": 0.1118,
+    "Laid Bare": 0.011,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0876,
+    "Tulip": 0.0262
+   },
+   "edge_lift": 0.8,
+   "edge_lift_ci90": [
+    0.66,
+    0.95
+   ],
+   "largest_in": [
+    "Apricity Neon",
+    "Free'd Feint",
+    "The Space Between - Slip"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 1,
+   "hex": "#d594a0",
+   "rgb": [
+    213,
+    148,
+    160
+   ],
+   "lab": [
+    68.02,
+    25.85,
+    3.73
+   ],
+   "lch": [
+    68.02,
+    26.12,
+    8.22
+   ],
+   "name": "rose pink",
+   "family": "pink-red",
+   "area_share": 0.04975,
+   "image_count": 14,
+   "image_frac": 0.5385,
+   "median_area_when_present": 0.0816,
+   "max_area": 0.184,
+   "spread_de2000": 5.15,
+   "by_series": {
+    "Apricity": 0.0279,
+    "Colour Me Happy": 0.0136,
+    "Earthly Origin": 0.0723,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0757,
+    "Sheer Nothingness": 0.0435,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0859
+   },
+   "edge_lift": 1.271,
+   "edge_lift_ci90": [
+    0.69,
+    1.97
+   ],
+   "largest_in": [
+    "Tulip Indigo #15",
+    "Laid Bare Collection (blush)",
+    "Laid Bare pair (blue-grey)"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 2,
+   "hex": "#7d5942",
+   "rgb": [
+    125,
+    89,
+    66
+   ],
+   "lab": [
+    41.11,
+    11.89,
+    19.22
+   ],
+   "lch": [
+    41.11,
+    22.6,
+    58.26
+   ],
+   "name": "burnt umber",
+   "family": "orange-earth",
+   "area_share": 0.02749,
+   "image_count": 12,
+   "image_frac": 0.4615,
+   "median_area_when_present": 0.0522,
+   "max_area": 0.1231,
+   "spread_de2000": 5.27,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0574,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0591,
+    "Sheer Nothingness": 0.0047,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0466
+   },
+   "edge_lift": 0.97,
+   "edge_lift_ci90": [
+    0.64,
+    1.34
+   ],
+   "largest_in": [
+    "Laid Bare pair (salmon)",
+    "Earthly Origin - Dusk Blue",
+    "Earthly Origin - Forest Green"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 3,
+   "hex": "#d6d7e1",
+   "rgb": [
+    214,
+    215,
+    225
+   ],
+   "lab": [
+    86.05,
+    1.64,
+    -5.23
+   ],
+   "lch": [
+    86.05,
+    5.48,
+    287.41
+   ],
+   "name": "titanium white",
+   "family": "white",
+   "area_share": 0.15093,
+   "image_count": 21,
+   "image_frac": 0.8077,
+   "median_area_when_present": 0.1258,
+   "max_area": 0.5336,
+   "spread_de2000": 4.8,
+   "by_series": {
+    "Apricity": 0.0602,
+    "Colour Me Happy": 0.1102,
+    "Earthly Origin": 0.16,
+    "Free'd Feint": 0.0707,
+    "Laid Bare": 0.2881,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.2714,
+    "The Space Between": 0.5336,
+    "Tulip": 0.1013
+   },
+   "edge_lift": 1.092,
+   "edge_lift_ci90": [
+    0.83,
+    1.47
+   ],
+   "largest_in": [
+    "The Space Between - Slip",
+    "Laid Bare Collection (salmon)",
+    "Laid Bare pair (salmon)"
+   ],
+   "role": "daub",
+   "note": "white paint as photographed; reads slightly cool"
+  },
+  {
+   "id": 4,
+   "hex": "#cb9053",
+   "rgb": [
+    203,
+    144,
+    83
+   ],
+   "lab": [
+    64.27,
+    16.07,
+    40.75
+   ],
+   "lch": [
+    64.27,
+    43.8,
+    68.48
+   ],
+   "name": "gold ochre",
+   "family": "orange-earth",
+   "area_share": 0.03579,
+   "image_count": 14,
+   "image_frac": 0.5385,
+   "median_area_when_present": 0.0676,
+   "max_area": 0.1162,
+   "spread_de2000": 5.42,
+   "by_series": {
+    "Apricity": 0.0716,
+    "Colour Me Happy": 0.0123,
+    "Earthly Origin": 0.0541,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0176,
+    "Sheer Nothingness": 0.021,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0706
+   },
+   "edge_lift": 0.477,
+   "edge_lift_ci90": [
+    0.35,
+    0.6
+   ],
+   "largest_in": [
+    "Tulip - Lilac & Olive (olive panel)",
+    "Earthly Origin - Dusk Blue",
+    "Apricity Blue"
+   ],
+   "role": "daub",
+   "note": "includes metallic gold, which photographs as amber"
+  },
+  {
+   "id": 5,
+   "hex": "#39496f",
+   "rgb": [
+    57,
+    73,
+    111
+   ],
+   "lab": [
+    31.18,
+    5.45,
+    -24.3
+   ],
+   "lch": [
+    31.18,
+    24.9,
+    282.64
+   ],
+   "name": "navy",
+   "family": "blue",
+   "area_share": 0.00972,
+   "image_count": 6,
+   "image_frac": 0.2308,
+   "median_area_when_present": 0.0348,
+   "max_area": 0.072,
+   "spread_de2000": 4.74,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0078,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0443
+   },
+   "edge_lift": 1.625,
+   "edge_lift_ci90": [
+    0.86,
+    2.48
+   ],
+   "largest_in": [
+    "Tulip - Lilac",
+    "Tulip Indigo #15",
+    "Tulip - Lilac & Olive (lilac panel)"
+   ],
+   "role": "accent"
+  },
+  {
+   "id": 6,
+   "hex": "#ad4628",
+   "rgb": [
+    173,
+    70,
+    40
+   ],
+   "lab": [
+    43.33,
+    40.29,
+    38.66
+   ],
+   "lch": [
+    43.33,
+    55.84,
+    43.82
+   ],
+   "name": "vermilion",
+   "family": "orange-earth",
+   "area_share": 0.00688,
+   "image_count": 3,
+   "image_frac": 0.1154,
+   "median_area_when_present": 0.0656,
+   "max_area": 0.0717,
+   "spread_de2000": 3.02,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0083,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0275
+   },
+   "edge_lift": 0.511,
+   "edge_lift_ci90": [
+    0.4,
+    1.0
+   ],
+   "largest_in": [
+    "Tulip Indigo #15",
+    "Tulip - Lilac & Olive (olive panel)",
+    "Laid Bare pair (blue-grey)"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 7,
+   "hex": "#242b21",
+   "rgb": [
+    36,
+    43,
+    33
+   ],
+   "lab": [
+    16.69,
+    -5.76,
+    5.55
+   ],
+   "lch": [
+    16.69,
+    8.0,
+    136.07
+   ],
+   "name": "green-black",
+   "family": "dark",
+   "area_share": 0.0114,
+   "image_count": 6,
+   "image_frac": 0.2308,
+   "median_area_when_present": 0.0475,
+   "max_area": 0.0693,
+   "spread_de2000": 3.98,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0478,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0306
+   },
+   "edge_lift": 1.698,
+   "edge_lift_ci90": [
+    1.1,
+    2.31
+   ],
+   "largest_in": [
+    "Earthly Origin - Forest Green",
+    "Tulip Indigo #15",
+    "Tulip - Lilac"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 8,
+   "hex": "#89a478",
+   "rgb": [
+    137,
+    164,
+    120
+   ],
+   "lab": [
+    64.46,
+    -17.77,
+    19.94
+   ],
+   "lch": [
+    64.46,
+    26.72,
+    131.71
+   ],
+   "name": "sage",
+   "family": "green",
+   "area_share": 0.00582,
+   "image_count": 3,
+   "image_frac": 0.1154,
+   "median_area_when_present": 0.0569,
+   "max_area": 0.0576,
+   "spread_de2000": 4.75,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0303
+   },
+   "edge_lift": 0.613,
+   "edge_lift_ci90": [
+    0.44,
+    0.87
+   ],
+   "largest_in": [
+    "Tulip - Lilac",
+    "Tulip Indigo #15",
+    "Tulip - Lilac & Olive (olive panel)"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 9,
+   "hex": "#455a3f",
+   "rgb": [
+    69,
+    90,
+    63
+   ],
+   "lab": [
+    35.83,
+    -14.13,
+    13.18
+   ],
+   "lch": [
+    35.83,
+    19.32,
+    136.99
+   ],
+   "name": "forest green",
+   "family": "green",
+   "area_share": 0.02115,
+   "image_count": 9,
+   "image_frac": 0.3462,
+   "median_area_when_present": 0.0526,
+   "max_area": 0.1229,
+   "spread_de2000": 5.29,
+   "by_series": {
+    "Apricity": 0.0169,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0833,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0498
+   },
+   "edge_lift": 1.29,
+   "edge_lift_ci90": [
+    0.99,
+    1.74
+   ],
+   "largest_in": [
+    "Earthly Origin - Rose",
+    "Earthly Origin - Dusk Blue",
+    "Tulip - Lilac"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 10,
+   "hex": "#b36a61",
+   "rgb": [
+    179,
+    106,
+    97
+   ],
+   "lab": [
+    52.68,
+    28.27,
+    17.42
+   ],
+   "lch": [
+    52.68,
+    33.21,
+    31.65
+   ],
+   "name": "terracotta",
+   "family": "pink-red",
+   "area_share": 0.01131,
+   "image_count": 3,
+   "image_frac": 0.1154,
+   "median_area_when_present": 0.0727,
+   "max_area": 0.1652,
+   "spread_de2000": 3.36,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0551,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0112,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0145
+   },
+   "edge_lift": 0.982,
+   "edge_lift_ci90": [
+    0.47,
+    1.33
+   ],
+   "largest_in": [
+    "Earthly Origin - Rose",
+    "Tulip Indigo #15",
+    "Laid Bare pair (blue-grey)"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 11,
+   "hex": "#5e84c1",
+   "rgb": [
+    94,
+    132,
+    193
+   ],
+   "lab": [
+    54.77,
+    4.4,
+    -36.21
+   ],
+   "lch": [
+    54.77,
+    36.47,
+    276.92
+   ],
+   "name": "cobalt",
+   "family": "blue",
+   "area_share": 0.01925,
+   "image_count": 11,
+   "image_frac": 0.4231,
+   "median_area_when_present": 0.0348,
+   "max_area": 0.0865,
+   "spread_de2000": 3.79,
+   "by_series": {
+    "Apricity": 0.0489,
+    "Colour Me Happy": 0.0332,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.0146,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0413
+   },
+   "edge_lift": 1.098,
+   "edge_lift_ci90": [
+    0.59,
+    1.62
+   ],
+   "largest_in": [
+    "Apricity Pink",
+    "Tulip Indigo #15",
+    "Colour Me Happy - Mint"
+   ],
+   "role": "accent"
+  },
+  {
+   "id": 12,
+   "hex": "#c8b183",
+   "rgb": [
+    200,
+    177,
+    131
+   ],
+   "lab": [
+    73.07,
+    1.46,
+    26.76
+   ],
+   "lch": [
+    73.07,
+    26.8,
+    86.87
+   ],
+   "name": "straw",
+   "family": "yellow",
+   "area_share": 0.03508,
+   "image_count": 17,
+   "image_frac": 0.6538,
+   "median_area_when_present": 0.0535,
+   "max_area": 0.0911,
+   "spread_de2000": 5.44,
+   "by_series": {
+    "Apricity": 0.0145,
+    "Colour Me Happy": 0.0575,
+    "Earthly Origin": 0.019,
+    "Free'd Feint": 0.0376,
+    "Laid Bare": 0.0558,
+    "Sheer Nothingness": 0.02,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0411
+   },
+   "edge_lift": 0.651,
+   "edge_lift_ci90": [
+    0.49,
+    0.87
+   ],
+   "largest_in": [
+    "Laid Bare Collection (salmon)",
+    "Colour Me Happy - Cornflower Blue",
+    "Colour Me Happy Collection (salmon)"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 13,
+   "hex": "#686b73",
+   "rgb": [
+    104,
+    107,
+    115
+   ],
+   "lab": [
+    45.09,
+    0.88,
+    -5.2
+   ],
+   "lch": [
+    45.09,
+    5.27,
+    279.58
+   ],
+   "name": "graphite",
+   "family": "grey",
+   "area_share": 0.00493,
+   "image_count": 4,
+   "image_frac": 0.1538,
+   "median_area_when_present": 0.0377,
+   "max_area": 0.0469,
+   "spread_de2000": 3.12,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0146,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0057,
+    "The Space Between": 0.0,
+    "Tulip": 0.0157
+   },
+   "edge_lift": 1.406,
+   "edge_lift_ci90": [
+    1.12,
+    1.61
+   ],
+   "largest_in": [
+    "Tulip Indigo #15",
+    "Earthly Origin - Forest Green",
+    "Tulip - Lilac"
+   ],
+   "role": "accent"
+  },
+  {
+   "id": 14,
+   "hex": "#edd57d",
+   "rgb": [
+    237,
+    213,
+    125
+   ],
+   "lab": [
+    85.5,
+    -3.24,
+    46.11
+   ],
+   "lch": [
+    85.5,
+    46.22,
+    94.02
+   ],
+   "name": "lemon",
+   "family": "yellow",
+   "area_share": 0.06519,
+   "image_count": 18,
+   "image_frac": 0.6923,
+   "median_area_when_present": 0.0792,
+   "max_area": 0.1868,
+   "spread_de2000": 5.0,
+   "by_series": {
+    "Apricity": 0.1207,
+    "Colour Me Happy": 0.0634,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.0824,
+    "Laid Bare": 0.0251,
+    "Sheer Nothingness": 0.1121,
+    "Space Girl": 0.1089,
+    "The Space Between": 0.0,
+    "Tulip": 0.0853
+   },
+   "edge_lift": 0.349,
+   "edge_lift_ci90": [
+    0.24,
+    0.48
+   ],
+   "largest_in": [
+    "Sheer Nothingness (2)",
+    "Tulip - Lilac & Olive (lilac panel)",
+    "Apricity Neon"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 15,
+   "hex": "#e1dbc5",
+   "rgb": [
+    225,
+    219,
+    197
+   ],
+   "lab": [
+    87.27,
+    -1.43,
+    11.19
+   ],
+   "lch": [
+    87.27,
+    11.28,
+    97.26
+   ],
+   "name": "cream",
+   "family": "white",
+   "area_share": 0.05828,
+   "image_count": 11,
+   "image_frac": 0.4231,
+   "median_area_when_present": 0.093,
+   "max_area": 0.4775,
+   "spread_de2000": 5.4,
+   "by_series": {
+    "Apricity": 0.0134,
+    "Colour Me Happy": 0.019,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.028,
+    "Sheer Nothingness": 0.0921,
+    "Space Girl": 0.4775,
+    "The Space Between": 0.2138,
+    "Tulip": 0.0583
+   },
+   "edge_lift": 0.747,
+   "edge_lift_ci90": [
+    0.38,
+    1.15
+   ],
+   "largest_in": [
+    "Space Girl",
+    "The Space Between - Slip",
+    "Tulip - Lilac"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 16,
+   "hex": "#e6bbce",
+   "rgb": [
+    230,
+    187,
+    206
+   ],
+   "lab": [
+    79.95,
+    18.63,
+    -3.95
+   ],
+   "lch": [
+    79.95,
+    19.04,
+    348.04
+   ],
+   "name": "blush",
+   "family": "pink-red",
+   "area_share": 0.086,
+   "image_count": 18,
+   "image_frac": 0.6923,
+   "median_area_when_present": 0.1043,
+   "max_area": 0.3595,
+   "spread_de2000": 5.31,
+   "by_series": {
+    "Apricity": 0.0757,
+    "Colour Me Happy": 0.0684,
+    "Earthly Origin": 0.0895,
+    "Free'd Feint": 0.1165,
+    "Laid Bare": 0.0796,
+    "Sheer Nothingness": 0.2283,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0534
+   },
+   "edge_lift": 0.841,
+   "edge_lift_ci90": [
+    0.5,
+    1.14
+   ],
+   "largest_in": [
+    "Sheer Nothingness (1)",
+    "Sheer Nothingness (2)",
+    "Laid Bare Collection (pale aqua)"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 17,
+   "hex": "#bba7a2",
+   "rgb": [
+    187,
+    167,
+    162
+   ],
+   "lab": [
+    69.98,
+    6.53,
+    4.95
+   ],
+   "lch": [
+    69.98,
+    8.19,
+    37.17
+   ],
+   "name": "warm shadow",
+   "family": "white",
+   "area_share": 0.0645,
+   "image_count": 11,
+   "image_frac": 0.4231,
+   "median_area_when_present": 0.153,
+   "max_area": 0.2962,
+   "spread_de2000": 5.22,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0145,
+    "Earthly Origin": 0.0266,
+    "Free'd Feint": 0.0787,
+    "Laid Bare": 0.186,
+    "Sheer Nothingness": 0.1769,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 0.967,
+   "edge_lift_ci90": [
+    0.81,
+    1.11
+   ],
+   "largest_in": [
+    "Sheer Nothingness (3)",
+    "Laid Bare Collection (blush)",
+    "Laid Bare pair (salmon)"
+   ],
+   "role": "base",
+   "note": "white paint and skin in warm shadow"
+  },
+  {
+   "id": 18,
+   "hex": "#99bde1",
+   "rgb": [
+    153,
+    189,
+    225
+   ],
+   "lab": [
+    75.24,
+    -3.83,
+    -21.89
+   ],
+   "lch": [
+    75.24,
+    22.23,
+    260.08
+   ],
+   "name": "powder blue",
+   "family": "blue",
+   "area_share": 0.03822,
+   "image_count": 9,
+   "image_frac": 0.3462,
+   "median_area_when_present": 0.0967,
+   "max_area": 0.2785,
+   "spread_de2000": 5.85,
+   "by_series": {
+    "Apricity": 0.0322,
+    "Colour Me Happy": 0.163,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0123,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0416
+   },
+   "edge_lift": 1.762,
+   "edge_lift_ci90": [
+    1.14,
+    2.55
+   ],
+   "largest_in": [
+    "Colour Me Happy - Cornflower Blue",
+    "Colour Me Happy Collection (salmon)",
+    "Colour Me Happy Collection (blue)"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 19,
+   "hex": "#d46747",
+   "rgb": [
+    212,
+    103,
+    71
+   ],
+   "lab": [
+    56.23,
+    40.26,
+    37.82
+   ],
+   "lch": [
+    56.23,
+    55.24,
+    43.21
+   ],
+   "name": "coral",
+   "family": "orange-earth",
+   "area_share": 0.00833,
+   "image_count": 4,
+   "image_frac": 0.1538,
+   "median_area_when_present": 0.0531,
+   "max_area": 0.0615,
+   "spread_de2000": 3.8,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0261,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0224
+   },
+   "edge_lift": 0.444,
+   "edge_lift_ci90": [
+    0.35,
+    0.7
+   ],
+   "largest_in": [
+    "Tulip - Lilac & Olive (lilac panel)",
+    "Colour Me Happy - Mint",
+    "Tulip - Indigo"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 20,
+   "hex": "#6d865b",
+   "rgb": [
+    109,
+    134,
+    91
+   ],
+   "lab": [
+    52.94,
+    -17.05,
+    20.27
+   ],
+   "lch": [
+    52.94,
+    26.49,
+    130.06
+   ],
+   "name": "sap green",
+   "family": "green",
+   "area_share": 0.0096,
+   "image_count": 4,
+   "image_frac": 0.1538,
+   "median_area_when_present": 0.0658,
+   "max_area": 0.0883,
+   "spread_de2000": 2.63,
+   "by_series": {
+    "Apricity": 0.0294,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.01,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0263
+   },
+   "edge_lift": 0.657,
+   "edge_lift_ci90": [
+    0.42,
+    1.03
+   ],
+   "largest_in": [
+    "Apricity Blue",
+    "Tulip - Indigo",
+    "Tulip - Lilac & Olive (lilac panel)"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 21,
+   "hex": "#8d9083",
+   "rgb": [
+    141,
+    144,
+    131
+   ],
+   "lab": [
+    59.29,
+    -3.51,
+    6.43
+   ],
+   "lch": [
+    59.29,
+    7.33,
+    118.64
+   ],
+   "name": "stone grey",
+   "family": "grey",
+   "area_share": 0.0104,
+   "image_count": 7,
+   "image_frac": 0.2692,
+   "median_area_when_present": 0.0356,
+   "max_area": 0.0607,
+   "spread_de2000": 5.5,
+   "by_series": {
+    "Apricity": 0.015,
+    "Colour Me Happy": 0.0152,
+    "Earthly Origin": 0.0198,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.021
+   },
+   "edge_lift": 1.385,
+   "edge_lift_ci90": [
+    0.99,
+    1.92
+   ],
+   "largest_in": [
+    "Colour Me Happy Collection (blue)",
+    "Apricity Pink",
+    "Tulip - Lilac & Olive (lilac panel)"
+   ],
+   "role": "accent"
+  },
+  {
+   "id": 22,
+   "hex": "#debfa5",
+   "rgb": [
+    222,
+    191,
+    165
+   ],
+   "lab": [
+    79.41,
+    6.99,
+    17.56
+   ],
+   "lch": [
+    79.41,
+    18.91,
+    68.29
+   ],
+   "name": "biscuit",
+   "family": "orange-earth",
+   "area_share": 0.01886,
+   "image_count": 8,
+   "image_frac": 0.3077,
+   "median_area_when_present": 0.0584,
+   "max_area": 0.0914,
+   "spread_de2000": 4.66,
+   "by_series": {
+    "Apricity": 0.0164,
+    "Colour Me Happy": 0.0321,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0226,
+    "Space Girl": 0.0914,
+    "The Space Between": 0.0,
+    "Tulip": 0.0307
+   },
+   "edge_lift": 0.569,
+   "edge_lift_ci90": [
+    0.34,
+    0.93
+   ],
+   "largest_in": [
+    "Space Girl",
+    "Tulip - Lilac & Olive (olive panel)",
+    "Colour Me Happy Collection (blue)"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 23,
+   "hex": "#d78e79",
+   "rgb": [
+    215,
+    142,
+    121
+   ],
+   "lab": [
+    65.8,
+    25.2,
+    22.61
+   ],
+   "lch": [
+    65.8,
+    33.85,
+    41.89
+   ],
+   "name": "salmon",
+   "family": "orange-earth",
+   "area_share": 0.0278,
+   "image_count": 12,
+   "image_frac": 0.4615,
+   "median_area_when_present": 0.0569,
+   "max_area": 0.1412,
+   "spread_de2000": 5.71,
+   "by_series": {
+    "Apricity": 0.0108,
+    "Colour Me Happy": 0.0784,
+    "Earthly Origin": 0.0468,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.007,
+    "Sheer Nothingness": 0.0085,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0352
+   },
+   "edge_lift": 1.243,
+   "edge_lift_ci90": [
+    0.38,
+    2.21
+   ],
+   "largest_in": [
+    "Colour Me Happy Collection (salmon)",
+    "Earthly Origin - Forest Green",
+    "Colour Me Happy Collection (blue)"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 24,
+   "hex": "#8ed3d5",
+   "rgb": [
+    142,
+    211,
+    213
+   ],
+   "lab": [
+    80.25,
+    -21.23,
+    -7.78
+   ],
+   "lch": [
+    80.25,
+    22.61,
+    200.13
+   ],
+   "name": "aqua",
+   "family": "teal-aqua",
+   "area_share": 0.04074,
+   "image_count": 12,
+   "image_frac": 0.4615,
+   "median_area_when_present": 0.0968,
+   "max_area": 0.1367,
+   "spread_de2000": 5.7,
+   "by_series": {
+    "Apricity": 0.0797,
+    "Colour Me Happy": 0.1039,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.136,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0779,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0351,
+    "Tulip": 0.0
+   },
+   "edge_lift": 1.287,
+   "edge_lift_ci90": [
+    0.68,
+    2.14
+   ],
+   "largest_in": [
+    "Sheer Nothingness (1)",
+    "Free'd Feint",
+    "Colour Me Happy Collection (salmon)"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 25,
+   "hex": "#778297",
+   "rgb": [
+    119,
+    130,
+    151
+   ],
+   "lab": [
+    54.16,
+    0.5,
+    -12.6
+   ],
+   "lch": [
+    54.16,
+    12.61,
+    272.29
+   ],
+   "name": "slate blue",
+   "family": "blue",
+   "area_share": 0.00607,
+   "image_count": 3,
+   "image_frac": 0.1154,
+   "median_area_when_present": 0.0555,
+   "max_area": 0.0626,
+   "spread_de2000": 2.1,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0395,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 1.288,
+   "edge_lift_ci90": [
+    1.03,
+    1.47
+   ],
+   "largest_in": [
+    "Colour Me Happy - Cornflower Blue",
+    "Colour Me Happy - Mint",
+    "Colour Me Happy Collection (salmon)"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 26,
+   "hex": "#df93c5",
+   "rgb": [
+    223,
+    147,
+    197
+   ],
+   "lab": [
+    69.98,
+    35.69,
+    -13.98
+   ],
+   "lch": [
+    69.98,
+    38.33,
+    338.61
+   ],
+   "name": "orchid",
+   "family": "violet",
+   "area_share": 0.02526,
+   "image_count": 8,
+   "image_frac": 0.3077,
+   "median_area_when_present": 0.0792,
+   "max_area": 0.1405,
+   "spread_de2000": 4.8,
+   "by_series": {
+    "Apricity": 0.0331,
+    "Colour Me Happy": 0.0321,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0997,
+    "Space Girl": 0.0,
+    "The Space Between": 0.1298,
+    "Tulip": 0.0
+   },
+   "edge_lift": 0.644,
+   "edge_lift_ci90": [
+    0.46,
+    0.93
+   ],
+   "largest_in": [
+    "Sheer Nothingness (1)",
+    "The Space Between - Slip",
+    "Colour Me Happy - Mint"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 27,
+   "hex": "#7ba39d",
+   "rgb": [
+    123,
+    163,
+    157
+   ],
+   "lab": [
+    63.92,
+    -14.93,
+    -1.28
+   ],
+   "lch": [
+    63.92,
+    14.98,
+    184.9
+   ],
+   "name": "dusty teal",
+   "family": "teal-aqua",
+   "area_share": 0.01122,
+   "image_count": 6,
+   "image_frac": 0.2308,
+   "median_area_when_present": 0.0471,
+   "max_area": 0.066,
+   "spread_de2000": 6.05,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0358,
+    "Earthly Origin": 0.0127,
+    "Free'd Feint": 0.066,
+    "Laid Bare": 0.0089,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 2.059,
+   "edge_lift_ci90": [
+    1.0,
+    3.34
+   ],
+   "largest_in": [
+    "Free'd Feint",
+    "Colour Me Happy Collection (blue)",
+    "Colour Me Happy - Mint"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 28,
+   "hex": "#aeb1b0",
+   "rgb": [
+    174,
+    177,
+    176
+   ],
+   "lab": [
+    72.06,
+    -1.62,
+    0.46
+   ],
+   "lch": [
+    72.06,
+    1.68,
+    164.12
+   ],
+   "name": "cool shadow",
+   "family": "white",
+   "area_share": 0.01249,
+   "image_count": 6,
+   "image_frac": 0.2308,
+   "median_area_when_present": 0.0493,
+   "max_area": 0.0771,
+   "spread_de2000": 3.68,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0435,
+    "Earthly Origin": 0.0163,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0189,
+    "Space Girl": 0.0451,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 1.064,
+   "edge_lift_ci90": [
+    0.9,
+    1.3
+   ],
+   "largest_in": [
+    "Colour Me Happy Collection (blue)",
+    "Sheer Nothingness (3)",
+    "Colour Me Happy - Mint"
+   ],
+   "role": "daub",
+   "note": "white paint in cool shadow"
+  },
+  {
+   "id": 29,
+   "hex": "#494c4f",
+   "rgb": [
+    73,
+    76,
+    79
+   ],
+   "lab": [
+    32.17,
+    -0.82,
+    -1.99
+   ],
+   "lch": [
+    32.17,
+    2.15,
+    247.5
+   ],
+   "name": "charcoal",
+   "family": "grey",
+   "area_share": 0.0053,
+   "image_count": 3,
+   "image_frac": 0.1154,
+   "median_area_when_present": 0.0456,
+   "max_area": 0.056,
+   "spread_de2000": 4.43,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0204,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.056,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 1.292,
+   "edge_lift_ci90": [
+    1.0,
+    1.45
+   ],
+   "largest_in": [
+    "Free'd Feint",
+    "Colour Me Happy Collection (salmon)",
+    "Colour Me Happy Collection (blue)"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 30,
+   "hex": "#847074",
+   "rgb": [
+    132,
+    112,
+    116
+   ],
+   "lab": [
+    49.23,
+    8.43,
+    0.57
+   ],
+   "lch": [
+    49.23,
+    8.45,
+    3.84
+   ],
+   "name": "mauve grey",
+   "family": "grey",
+   "area_share": 0.00537,
+   "image_count": 3,
+   "image_frac": 0.1154,
+   "median_area_when_present": 0.0469,
+   "max_area": 0.0526,
+   "spread_de2000": 4.86,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0101,
+    "Earthly Origin": 0.0156,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0105,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 1.951,
+   "edge_lift_ci90": [
+    1.0,
+    2.55
+   ],
+   "largest_in": [
+    "Laid Bare pair (blue-grey)",
+    "Earthly Origin - Rose",
+    "Colour Me Happy Collection (blue)"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 31,
+   "hex": "#9f7d63",
+   "rgb": [
+    159,
+    125,
+    99
+   ],
+   "lab": [
+    55.13,
+    9.28,
+    19.44
+   ],
+   "lch": [
+    55.13,
+    21.54,
+    64.48
+   ],
+   "name": "tan",
+   "family": "orange-earth",
+   "area_share": 0.02504,
+   "image_count": 7,
+   "image_frac": 0.2692,
+   "median_area_when_present": 0.0763,
+   "max_area": 0.1673,
+   "spread_de2000": 5.84,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0483,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.1012,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 0.723,
+   "edge_lift_ci90": [
+    0.5,
+    0.97
+   ],
+   "largest_in": [
+    "Laid Bare Collection (pale aqua)",
+    "Laid Bare Collection (salmon)",
+    "Laid Bare pair (blue-grey)"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 32,
+   "hex": "#4e332f",
+   "rgb": [
+    78,
+    51,
+    47
+   ],
+   "lab": [
+    24.34,
+    11.92,
+    7.35
+   ],
+   "lch": [
+    24.34,
+    14.01,
+    31.66
+   ],
+   "name": "oxblood",
+   "family": "dark",
+   "area_share": 0.011,
+   "image_count": 6,
+   "image_frac": 0.2308,
+   "median_area_when_present": 0.0477,
+   "max_area": 0.0627,
+   "spread_de2000": 4.45,
+   "by_series": {
+    "Apricity": 0.0109,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0525,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0191,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 1.073,
+   "edge_lift_ci90": [
+    0.65,
+    1.5
+   ],
+   "largest_in": [
+    "Earthly Origin - Dusk Blue",
+    "Laid Bare pair (blue-grey)",
+    "Earthly Origin - Forest Green"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 33,
+   "hex": "#c85f8a",
+   "rgb": [
+    200,
+    95,
+    138
+   ],
+   "lab": [
+    54.37,
+    46.15,
+    -3.67
+   ],
+   "lch": [
+    54.37,
+    46.29,
+    355.45
+   ],
+   "name": "raspberry",
+   "family": "pink-red",
+   "area_share": 0.01271,
+   "image_count": 5,
+   "image_frac": 0.1923,
+   "median_area_when_present": 0.0715,
+   "max_area": 0.1261,
+   "spread_de2000": 5.62,
+   "by_series": {
+    "Apricity": 0.0587,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.0282,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.042,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 0.672,
+   "edge_lift_ci90": [
+    0.56,
+    0.99
+   ],
+   "largest_in": [
+    "Sheer Nothingness (3)",
+    "Apricity Pink",
+    "Apricity Blue"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 34,
+   "hex": "#a3869b",
+   "rgb": [
+    163,
+    134,
+    155
+   ],
+   "lab": [
+    59.17,
+    14.46,
+    -6.96
+   ],
+   "lch": [
+    59.17,
+    16.05,
+    334.29
+   ],
+   "name": "dusty mauve",
+   "family": "violet",
+   "area_share": 0.00658,
+   "image_count": 3,
+   "image_frac": 0.1154,
+   "median_area_when_present": 0.0541,
+   "max_area": 0.0788,
+   "spread_de2000": 4.51,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.018,
+    "Free'd Feint": 0.0788,
+    "Laid Bare": 0.0076,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 1.42,
+   "edge_lift_ci90": [
+    0.82,
+    2.13
+   ],
+   "largest_in": [
+    "Free'd Feint",
+    "Earthly Origin - Rose",
+    "Laid Bare Collection (salmon)"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 35,
+   "hex": "#614e65",
+   "rgb": [
+    97,
+    78,
+    101
+   ],
+   "lab": [
+    35.88,
+    12.62,
+    -10.04
+   ],
+   "lch": [
+    35.88,
+    16.13,
+    321.5
+   ],
+   "name": "plum",
+   "family": "violet",
+   "area_share": 0.00127,
+   "image_count": 1,
+   "image_frac": 0.0385,
+   "median_area_when_present": 0.0331,
+   "max_area": 0.0331,
+   "spread_de2000": 0.0,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.0331,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 1.0,
+   "edge_lift_ci90": [
+    1.0,
+    1.0
+   ],
+   "largest_in": [
+    "Free'd Feint"
+   ],
+   "role": "accent-rare"
+  },
+  {
+   "id": 36,
+   "hex": "#657b77",
+   "rgb": [
+    101,
+    123,
+    119
+   ],
+   "lab": [
+    49.83,
+    -9.03,
+    -0.5
+   ],
+   "lch": [
+    49.83,
+    9.04,
+    183.15
+   ],
+   "name": "grey teal",
+   "family": "grey",
+   "area_share": 0.00359,
+   "image_count": 2,
+   "image_frac": 0.0769,
+   "median_area_when_present": 0.0467,
+   "max_area": 0.0664,
+   "spread_de2000": 1.27,
+   "by_series": {
+    "Apricity": 0.0221,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.027,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 1.289,
+   "edge_lift_ci90": [
+    1.0,
+    1.48
+   ],
+   "largest_in": [
+    "Apricity Neon",
+    "Free'd Feint"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 37,
+   "hex": "#2c2c33",
+   "rgb": [
+    44,
+    44,
+    51
+   ],
+   "lab": [
+    18.27,
+    1.69,
+    -4.47
+   ],
+   "lch": [
+    18.27,
+    4.78,
+    290.65
+   ],
+   "name": "ink black",
+   "family": "dark",
+   "area_share": 0.00276,
+   "image_count": 2,
+   "image_frac": 0.0769,
+   "median_area_when_present": 0.0358,
+   "max_area": 0.0381,
+   "spread_de2000": 2.35,
+   "by_series": {
+    "Apricity": 0.0127,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.0336,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 0.957,
+   "edge_lift_ci90": [
+    0.92,
+    1.0
+   ],
+   "largest_in": [
+    "Apricity Neon",
+    "Free'd Feint"
+   ],
+   "role": "accent"
+  },
+  {
+   "id": 38,
+   "hex": "#894562",
+   "rgb": [
+    137,
+    69,
+    98
+   ],
+   "lab": [
+    38.76,
+    32.32,
+    -3.32
+   ],
+   "lch": [
+    38.76,
+    32.49,
+    354.14
+   ],
+   "name": "mulberry",
+   "family": "pink-red",
+   "area_share": 0.00112,
+   "image_count": 1,
+   "image_frac": 0.0385,
+   "median_area_when_present": 0.0291,
+   "max_area": 0.0291,
+   "spread_de2000": 0.0,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.0291,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 1.0,
+   "edge_lift_ci90": [
+    1.0,
+    1.0
+   ],
+   "largest_in": [
+    "Free'd Feint"
+   ],
+   "role": "accent-rare"
+  },
+  {
+   "id": 39,
+   "hex": "#e5ab27",
+   "rgb": [
+    229,
+    171,
+    39
+   ],
+   "lab": [
+    73.41,
+    10.3,
+    69.46
+   ],
+   "lch": [
+    73.41,
+    70.22,
+    81.57
+   ],
+   "name": "golden yellow",
+   "family": "yellow",
+   "area_share": 0.00421,
+   "image_count": 2,
+   "image_frac": 0.0769,
+   "median_area_when_present": 0.0547,
+   "max_area": 0.1012,
+   "spread_de2000": 0.38,
+   "by_series": {
+    "Apricity": 0.0337,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0027,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 0.62,
+   "edge_lift_ci90": [
+    0.49,
+    1.0
+   ],
+   "largest_in": [
+    "Apricity Pink",
+    "Sheer Nothingness (2)"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 40,
+   "hex": "#c5354d",
+   "rgb": [
+    197,
+    53,
+    77
+   ],
+   "lab": [
+    45.64,
+    57.56,
+    20.47
+   ],
+   "lch": [
+    45.64,
+    61.09,
+    19.57
+   ],
+   "name": "crimson",
+   "family": "pink-red",
+   "area_share": 0.01088,
+   "image_count": 4,
+   "image_frac": 0.1538,
+   "median_area_when_present": 0.0695,
+   "max_area": 0.1054,
+   "spread_de2000": 3.46,
+   "by_series": {
+    "Apricity": 0.0774,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0169,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 0.482,
+   "edge_lift_ci90": [
+    0.35,
+    0.79
+   ],
+   "largest_in": [
+    "Apricity Neon",
+    "Apricity Pink",
+    "Sheer Nothingness (3)"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 41,
+   "hex": "#804944",
+   "rgb": [
+    128,
+    73,
+    68
+   ],
+   "lab": [
+    37.46,
+    22.41,
+    13.41
+   ],
+   "lch": [
+    37.46,
+    26.11,
+    30.9
+   ],
+   "name": "brick",
+   "family": "pink-red",
+   "area_share": 0.00452,
+   "image_count": 3,
+   "image_frac": 0.1154,
+   "median_area_when_present": 0.0431,
+   "max_area": 0.0488,
+   "spread_de2000": 3.0,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0392,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 1.145,
+   "edge_lift_ci90": [
+    0.81,
+    1.5
+   ],
+   "largest_in": [
+    "Earthly Origin - Dusk Blue",
+    "Earthly Origin - Rose",
+    "Earthly Origin - Forest Green"
+   ],
+   "role": "daub"
+  },
+  {
+   "id": 42,
+   "hex": "#916023",
+   "rgb": [
+    145,
+    96,
+    35
+   ],
+   "lab": [
+    44.99,
+    14.37,
+    41.28
+   ],
+   "lch": [
+    44.99,
+    43.71,
+    70.81
+   ],
+   "name": "dark ochre",
+   "family": "orange-earth",
+   "area_share": 0.00217,
+   "image_count": 1,
+   "image_frac": 0.0385,
+   "median_area_when_present": 0.0564,
+   "max_area": 0.0564,
+   "spread_de2000": 0.0,
+   "by_series": {
+    "Apricity": 0.0,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0188,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 0.809,
+   "edge_lift_ci90": [
+    0.67,
+    1.0
+   ],
+   "largest_in": [
+    "Earthly Origin - Dusk Blue"
+   ],
+   "role": "daub-rare"
+  },
+  {
+   "id": 43,
+   "hex": "#655a27",
+   "rgb": [
+    101,
+    90,
+    39
+   ],
+   "lab": [
+    38.3,
+    -2.66,
+    30.83
+   ],
+   "lch": [
+    38.3,
+    30.95,
+    94.93
+   ],
+   "name": "olive ochre",
+   "family": "yellow",
+   "area_share": 0.0026,
+   "image_count": 1,
+   "image_frac": 0.0385,
+   "median_area_when_present": 0.0676,
+   "max_area": 0.0676,
+   "spread_de2000": 0.0,
+   "by_series": {
+    "Apricity": 0.0225,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 0.707,
+   "edge_lift_ci90": [
+    0.58,
+    1.0
+   ],
+   "largest_in": [
+    "Apricity Pink"
+   ],
+   "role": "daub-rare"
+  },
+  {
+   "id": 44,
+   "hex": "#ce69c8",
+   "rgb": [
+    206,
+    105,
+    200
+   ],
+   "lab": [
+    59.43,
+    52.7,
+    -32.12
+   ],
+   "lch": [
+    59.43,
+    61.72,
+    328.64
+   ],
+   "name": "magenta",
+   "family": "violet",
+   "area_share": 0.00335,
+   "image_count": 2,
+   "image_frac": 0.0769,
+   "median_area_when_present": 0.0436,
+   "max_area": 0.0489,
+   "spread_de2000": 1.03,
+   "by_series": {
+    "Apricity": 0.029,
+    "Colour Me Happy": 0.0,
+    "Earthly Origin": 0.0,
+    "Free'd Feint": 0.0,
+    "Laid Bare": 0.0,
+    "Sheer Nothingness": 0.0,
+    "Space Girl": 0.0,
+    "The Space Between": 0.0,
+    "Tulip": 0.0
+   },
+   "edge_lift": 0.822,
+   "edge_lift_ci90": [
+    0.65,
+    1.0
+   ],
+   "largest_in": [
+    "Apricity Neon",
+    "Apricity Blue"
+   ],
+   "role": "daub"
+  }
+ ],
+ "grounds": [
+  {
+   "panel": "tulip-indigo-15",
+   "title": "Tulip Indigo #15",
+   "series": "Tulip",
+   "name": "indigo",
+   "hex": "#1a1436",
+   "lab": [
+    8.88,
+    13.52,
+    -21.35
+   ],
+   "lch": [
+    8.88,
+    25.28,
+    302.35
+   ],
+   "share": 0.298,
+   "nearest_paint": 37,
+   "nearest_paint_dE": 14.8
+  },
+  {
+   "panel": "tulip-lilac",
+   "title": "Tulip - Lilac",
+   "series": "Tulip",
+   "name": "lilac",
+   "hex": "#e6e5fd",
+   "lab": [
+    91.77,
+    4.72,
+    -11.58
+   ],
+   "lch": [
+    91.77,
+    12.51,
+    292.19
+   ],
+   "share": 0.28,
+   "nearest_paint": 3,
+   "nearest_paint_dE": 6.6
+  },
+  {
+   "panel": "tulip-lilac-2",
+   "title": "Tulip - Lilac & Olive (lilac panel)",
+   "series": "Tulip",
+   "name": "lilac",
+   "hex": "#e5e9fd",
+   "lab": [
+    92.57,
+    2.57,
+    -10.36
+   ],
+   "lch": [
+    92.57,
+    10.68,
+    283.95
+   ],
+   "share": 0.258,
+   "nearest_paint": 3,
+   "nearest_paint_dE": 5.7
+  },
+  {
+   "panel": "tulip-olive",
+   "title": "Tulip - Lilac & Olive (olive panel)",
+   "series": "Tulip",
+   "name": "olive",
+   "hex": "#485543",
+   "lab": [
+    34.54,
+    -9.2,
+    8.97
+   ],
+   "lch": [
+    34.54,
+    12.85,
+    135.7
+   ],
+   "share": 0.214,
+   "nearest_paint": 9,
+   "nearest_paint_dE": 4.4
+  },
+  {
+   "panel": "cmh-cornflower",
+   "title": "Colour Me Happy - Cornflower Blue",
+   "series": "Colour Me Happy",
+   "name": "cornflower blue",
+   "hex": "#95c2fd",
+   "lab": [
+    77.3,
+    -0.2,
+    -33.97
+   ],
+   "lch": [
+    77.3,
+    33.98,
+    269.66
+   ],
+   "share": 0.255,
+   "nearest_paint": 18,
+   "nearest_paint_dE": 4.2
+  },
+  {
+   "panel": "cmh-mint",
+   "title": "Colour Me Happy - Mint",
+   "series": "Colour Me Happy",
+   "name": "mint",
+   "hex": "#98c7bd",
+   "lab": [
+    76.85,
+    -17.52,
+    -0.01
+   ],
+   "lch": [
+    76.85,
+    17.52,
+    180.02
+   ],
+   "share": 0.295,
+   "nearest_paint": 24,
+   "nearest_paint_dE": 6.3
+  },
+  {
+   "panel": "cmh-salmon",
+   "title": "Colour Me Happy Collection (salmon)",
+   "series": "Colour Me Happy",
+   "name": "salmon",
+   "hex": "#fdb7b0",
+   "lab": [
+    80.8,
+    24.31,
+    13.87
+   ],
+   "lch": [
+    80.8,
+    27.99,
+    29.71
+   ],
+   "share": 0.176,
+   "nearest_paint": 1,
+   "nearest_paint_dE": 11.8
+  },
+  {
+   "panel": "cmh-blue",
+   "title": "Colour Me Happy Collection (blue)",
+   "series": "Colour Me Happy",
+   "name": "blue",
+   "hex": "#7789b7",
+   "lab": [
+    57.33,
+    4.93,
+    -26.19
+   ],
+   "lch": [
+    57.33,
+    26.66,
+    280.67
+   ],
+   "share": 0.275,
+   "nearest_paint": 11,
+   "nearest_paint_dE": 6.0
+  },
+  {
+   "panel": "lb-pair-blue",
+   "title": "Laid Bare pair (blue-grey)",
+   "series": "Laid Bare",
+   "name": "blue-grey",
+   "hex": "#6a959e",
+   "lab": [
+    58.86,
+    -12.05,
+    -9.54
+   ],
+   "lch": [
+    58.86,
+    15.37,
+    218.38
+   ],
+   "share": 0.311,
+   "nearest_paint": 27,
+   "nearest_paint_dE": 8.3
+  },
+  {
+   "panel": "lb-pair-salmon",
+   "title": "Laid Bare pair (salmon)",
+   "series": "Laid Bare",
+   "name": "salmon",
+   "hex": "#d0888c",
+   "lab": [
+    64.18,
+    27.84,
+    9.63
+   ],
+   "lch": [
+    64.18,
+    29.46,
+    19.09
+   ],
+   "share": 0.308,
+   "nearest_paint": 1,
+   "nearest_paint_dE": 4.9
+  },
+  {
+   "panel": "sheer-1",
+   "title": "Sheer Nothingness (1)",
+   "series": "Sheer Nothingness",
+   "name": "white",
+   "hex": "#d0d3e2",
+   "lab": [
+    84.75,
+    1.81,
+    -7.93
+   ],
+   "lch": [
+    84.75,
+    8.14,
+    282.85
+   ],
+   "share": null,
+   "nearest_paint": 3,
+   "nearest_paint_dE": 2.3
+  },
+  {
+   "panel": "sheer-2",
+   "title": "Sheer Nothingness (2)",
+   "series": "Sheer Nothingness",
+   "name": "white",
+   "hex": "#d0d8e1",
+   "lab": [
+    85.9,
+    -0.96,
+    -5.35
+   ],
+   "lch": [
+    85.9,
+    5.44,
+    259.8
+   ],
+   "share": null,
+   "nearest_paint": 3,
+   "nearest_paint_dE": 3.7
+  },
+  {
+   "panel": "sheer-3",
+   "title": "Sheer Nothingness (3)",
+   "series": "Sheer Nothingness",
+   "name": "white",
+   "hex": "#c7d0df",
+   "lab": [
+    83.12,
+    -0.13,
+    -8.34
+   ],
+   "lch": [
+    83.12,
+    8.34,
+    269.08
+   ],
+   "share": null,
+   "nearest_paint": 3,
+   "nearest_paint_dE": 4.1
+  },
+  {
+   "panel": "lb-salmon",
+   "title": "Laid Bare Collection (salmon)",
+   "series": "Laid Bare",
+   "name": "salmon",
+   "hex": "#e3b1b2",
+   "lab": [
+    76.69,
+    18.26,
+    6.66
+   ],
+   "lch": [
+    76.69,
+    19.44,
+    20.05
+   ],
+   "share": 0.256,
+   "nearest_paint": 16,
+   "nearest_paint_dE": 7.6
+  },
+  {
+   "panel": "lb-aqua",
+   "title": "Laid Bare Collection (pale aqua)",
+   "series": "Laid Bare",
+   "name": "pale aqua",
+   "hex": "#9dc9d5",
+   "lab": [
+    78.34,
+    -11.8,
+    -10.84
+   ],
+   "lch": [
+    78.34,
+    16.03,
+    222.58
+   ],
+   "share": 0.247,
+   "nearest_paint": 24,
+   "nearest_paint_dE": 7.5
+  },
+  {
+   "panel": "lb-blush",
+   "title": "Laid Bare Collection (blush)",
+   "series": "Laid Bare",
+   "name": "blush",
+   "hex": "#dfdde1",
+   "lab": [
+    88.27,
+    1.78,
+    -2.09
+   ],
+   "lch": [
+    88.27,
+    2.75,
+    310.29
+   ],
+   "share": null,
+   "nearest_paint": 3,
+   "nearest_paint_dE": 3.1
+  },
+  {
+   "panel": "eo-dusk-blue",
+   "title": "Earthly Origin - Dusk Blue",
+   "series": "Earthly Origin",
+   "name": "dusk blue",
+   "hex": "#608694",
+   "lab": [
+    53.69,
+    -9.48,
+    -11.59
+   ],
+   "lch": [
+    53.69,
+    14.97,
+    230.72
+   ],
+   "share": 0.302,
+   "nearest_paint": 36,
+   "nearest_paint_dE": 9.3
+  },
+  {
+   "panel": "eo-forest",
+   "title": "Earthly Origin - Forest Green",
+   "series": "Earthly Origin",
+   "name": "forest green",
+   "hex": "#282f2d",
+   "lab": [
+    18.74,
+    -3.76,
+    0.19
+   ],
+   "lch": [
+    18.74,
+    3.76,
+    177.04
+   ],
+   "share": 0.353,
+   "nearest_paint": 7,
+   "nearest_paint_dE": 5.1
+  },
+  {
+   "panel": "eo-rose",
+   "title": "Earthly Origin - Rose",
+   "series": "Earthly Origin",
+   "name": "rose",
+   "hex": "#da968d",
+   "lab": [
+    68.49,
+    24.78,
+    15.01
+   ],
+   "lch": [
+    68.49,
+    28.97,
+    31.2
+   ],
+   "share": 0.32,
+   "nearest_paint": 23,
+   "nearest_paint_dE": 5.2
+  },
+  {
+   "panel": "tulip-indigo",
+   "title": "Tulip - Indigo",
+   "series": "Tulip",
+   "name": "indigo",
+   "hex": "#2a2838",
+   "lab": [
+    17.07,
+    4.84,
+    -10.02
+   ],
+   "lch": [
+    17.07,
+    11.13,
+    295.8
+   ],
+   "share": 0.374,
+   "nearest_paint": 37,
+   "nearest_paint_dE": 5.3
+  },
+  {
+   "panel": "apricity-pink",
+   "title": "Apricity Pink",
+   "series": "Apricity",
+   "name": "pink",
+   "hex": "#ffc5d3",
+   "lab": [
+    84.97,
+    22.34,
+    1.21
+   ],
+   "lch": [
+    84.97,
+    22.37,
+    3.09
+   ],
+   "share": 0.309,
+   "nearest_paint": 16,
+   "nearest_paint_dE": 5.3
+  },
+  {
+   "panel": "apricity-blue",
+   "title": "Apricity Blue",
+   "series": "Apricity",
+   "name": "sky blue",
+   "hex": "#a4f9ff",
+   "lab": [
+    93.07,
+    -24.39,
+    -10.78
+   ],
+   "lch": [
+    93.07,
+    26.67,
+    203.84
+   ],
+   "share": 0.351,
+   "nearest_paint": 24,
+   "nearest_paint_dE": 8.6
+  },
+  {
+   "panel": "apricity-neon",
+   "title": "Apricity Neon",
+   "series": "Apricity",
+   "name": "neon green",
+   "hex": "#99e9b1",
+   "lab": [
+    86.01,
+    -35.67,
+    19.37
+   ],
+   "lch": [
+    86.01,
+    40.59,
+    151.49
+   ],
+   "share": 0.406,
+   "nearest_paint": 8,
+   "nearest_paint_dE": 18.0
+  },
+  {
+   "panel": "space-between-slip",
+   "title": "The Space Between - Slip",
+   "series": "The Space Between",
+   "name": "aqua",
+   "hex": "#84d8d0",
+   "lab": [
+    80.98,
+    -27.27,
+    -4.3
+   ],
+   "lch": [
+    80.98,
+    27.6,
+    188.97
+   ],
+   "share": 0.398,
+   "nearest_paint": 24,
+   "nearest_paint_dE": 4.4
+  }
+ ],
+ "composition": {
+  "quantiles": "p10,p25,p50,p75,p90",
+  "ground_share": [
+   0.244,
+   0.258,
+   0.3,
+   0.328,
+   0.377
+  ],
+  "paints_ge_1pct_of_figure": [
+   7.5,
+   9.25,
+   13.0,
+   15.0,
+   15.0
+  ],
+  "white_share_of_figure": [
+   0.0,
+   0.086,
+   0.117,
+   0.193,
+   0.309
+  ],
+  "largest_paint_share": [
+   0.131,
+   0.146,
+   0.191,
+   0.29,
+   0.418
+  ],
+  "top3_share": [
+   0.327,
+   0.339,
+   0.45,
+   0.584,
+   0.693
+  ],
+  "regions": [
+   41.0,
+   53.5,
+   69.5,
+   73.75,
+   78.5
+  ],
+  "figure_mean_chroma": [
+   14.763,
+   17.681,
+   21.957,
+   25.879,
+   29.513
+  ],
+  "figure_mean_lightness": [
+   59.632,
+   66.471,
+   69.282,
+   73.157,
+   78.746
+  ],
+  "ground_chroma": [
+   6.248,
+   11.014,
+   16.776,
+   26.903,
+   29.311
+  ],
+  "ground_lightness": [
+   23.48,
+   58.48,
+   77.82,
+   85.202,
+   90.716
+  ],
+  "ground_darker_than_figure": 9,
+  "ground_panels": 24
+ },
+ "series": {
+  "Apricity": {
+   "panels": [
+    "apricity-pink",
+    "apricity-blue",
+    "apricity-neon"
+   ],
+   "grounds": [
+    "pink",
+    "sky blue",
+    "neon green"
+   ],
+   "ground_hex": [
+    "#ffc5d3",
+    "#a4f9ff",
+    "#99e9b1"
+   ],
+   "paints": [
+    {
+     "id": 14,
+     "hex": "#edd57d",
+     "area": 0.1207
+    },
+    {
+     "id": 24,
+     "hex": "#8ed3d5",
+     "area": 0.0797
+    },
+    {
+     "id": 40,
+     "hex": "#c5354d",
+     "area": 0.0774
+    },
+    {
+     "id": 16,
+     "hex": "#e6bbce",
+     "area": 0.0757
+    },
+    {
+     "id": 4,
+     "hex": "#cb9053",
+     "area": 0.0716
+    },
+    {
+     "id": 0,
+     "hex": "#bfb6d9",
+     "area": 0.0664
+    },
+    {
+     "id": 3,
+     "hex": "#d6d7e1",
+     "area": 0.0602
+    },
+    {
+     "id": 33,
+     "hex": "#c85f8a",
+     "area": 0.0587
+    },
+    {
+     "id": 11,
+     "hex": "#5e84c1",
+     "area": 0.0489
+    },
+    {
+     "id": 39,
+     "hex": "#e5ab27",
+     "area": 0.0337
+    }
+   ],
+   "mean_chroma": 33.2
+  },
+  "Colour Me Happy": {
+   "panels": [
+    "cmh-cornflower",
+    "cmh-mint",
+    "cmh-salmon",
+    "cmh-blue"
+   ],
+   "grounds": [
+    "cornflower blue",
+    "mint",
+    "salmon",
+    "blue"
+   ],
+   "ground_hex": [
+    "#95c2fd",
+    "#98c7bd",
+    "#fdb7b0",
+    "#7789b7"
+   ],
+   "paints": [
+    {
+     "id": 18,
+     "hex": "#99bde1",
+     "area": 0.163
+    },
+    {
+     "id": 3,
+     "hex": "#d6d7e1",
+     "area": 0.1102
+    },
+    {
+     "id": 24,
+     "hex": "#8ed3d5",
+     "area": 0.1039
+    },
+    {
+     "id": 23,
+     "hex": "#d78e79",
+     "area": 0.0784
+    },
+    {
+     "id": 16,
+     "hex": "#e6bbce",
+     "area": 0.0684
+    },
+    {
+     "id": 14,
+     "hex": "#edd57d",
+     "area": 0.0634
+    },
+    {
+     "id": 12,
+     "hex": "#c8b183",
+     "area": 0.0575
+    },
+    {
+     "id": 28,
+     "hex": "#aeb1b0",
+     "area": 0.0435
+    },
+    {
+     "id": 25,
+     "hex": "#778297",
+     "area": 0.0395
+    },
+    {
+     "id": 27,
+     "hex": "#7ba39d",
+     "area": 0.0358
+    }
+   ],
+   "mean_chroma": 22.3
+  },
+  "Earthly Origin": {
+   "panels": [
+    "eo-dusk-blue",
+    "eo-forest",
+    "eo-rose"
+   ],
+   "grounds": [
+    "dusk blue",
+    "forest green",
+    "rose"
+   ],
+   "ground_hex": [
+    "#608694",
+    "#282f2d",
+    "#da968d"
+   ],
+   "paints": [
+    {
+     "id": 3,
+     "hex": "#d6d7e1",
+     "area": 0.16
+    },
+    {
+     "id": 16,
+     "hex": "#e6bbce",
+     "area": 0.0895
+    },
+    {
+     "id": 9,
+     "hex": "#455a3f",
+     "area": 0.0833
+    },
+    {
+     "id": 1,
+     "hex": "#d594a0",
+     "area": 0.0723
+    },
+    {
+     "id": 2,
+     "hex": "#7d5942",
+     "area": 0.0574
+    },
+    {
+     "id": 10,
+     "hex": "#b36a61",
+     "area": 0.0551
+    },
+    {
+     "id": 4,
+     "hex": "#cb9053",
+     "area": 0.0541
+    },
+    {
+     "id": 32,
+     "hex": "#4e332f",
+     "area": 0.0525
+    },
+    {
+     "id": 31,
+     "hex": "#9f7d63",
+     "area": 0.0483
+    },
+    {
+     "id": 7,
+     "hex": "#242b21",
+     "area": 0.0478
+    }
+   ],
+   "mean_chroma": 19.4
+  },
+  "Free'd Feint": {
+   "panels": [
+    "freed-feint"
+   ],
+   "grounds": [],
+   "ground_hex": [],
+   "paints": [
+    {
+     "id": 24,
+     "hex": "#8ed3d5",
+     "area": 0.136
+    },
+    {
+     "id": 16,
+     "hex": "#e6bbce",
+     "area": 0.1165
+    },
+    {
+     "id": 0,
+     "hex": "#bfb6d9",
+     "area": 0.1118
+    },
+    {
+     "id": 14,
+     "hex": "#edd57d",
+     "area": 0.0824
+    },
+    {
+     "id": 34,
+     "hex": "#a3869b",
+     "area": 0.0788
+    },
+    {
+     "id": 17,
+     "hex": "#bba7a2",
+     "area": 0.0787
+    },
+    {
+     "id": 3,
+     "hex": "#d6d7e1",
+     "area": 0.0707
+    },
+    {
+     "id": 27,
+     "hex": "#7ba39d",
+     "area": 0.066
+    },
+    {
+     "id": 29,
+     "hex": "#494c4f",
+     "area": 0.056
+    },
+    {
+     "id": 12,
+     "hex": "#c8b183",
+     "area": 0.0376
+    }
+   ],
+   "mean_chroma": 19.4
+  },
+  "Laid Bare": {
+   "panels": [
+    "lb-pair-blue",
+    "lb-pair-salmon",
+    "lb-salmon",
+    "lb-aqua",
+    "lb-blush"
+   ],
+   "grounds": [
+    "blue-grey",
+    "salmon",
+    "salmon",
+    "pale aqua",
+    "blush"
+   ],
+   "ground_hex": [
+    "#6a959e",
+    "#d0888c",
+    "#e3b1b2",
+    "#9dc9d5",
+    "#dfdde1"
+   ],
+   "paints": [
+    {
+     "id": 3,
+     "hex": "#d6d7e1",
+     "area": 0.2881
+    },
+    {
+     "id": 17,
+     "hex": "#bba7a2",
+     "area": 0.186
+    },
+    {
+     "id": 31,
+     "hex": "#9f7d63",
+     "area": 0.1012
+    },
+    {
+     "id": 16,
+     "hex": "#e6bbce",
+     "area": 0.0796
+    },
+    {
+     "id": 1,
+     "hex": "#d594a0",
+     "area": 0.0757
+    },
+    {
+     "id": 2,
+     "hex": "#7d5942",
+     "area": 0.0591
+    },
+    {
+     "id": 12,
+     "hex": "#c8b183",
+     "area": 0.0558
+    },
+    {
+     "id": 15,
+     "hex": "#e1dbc5",
+     "area": 0.028
+    },
+    {
+     "id": 14,
+     "hex": "#edd57d",
+     "area": 0.0251
+    }
+   ],
+   "mean_chroma": 15.8
+  },
+  "Sheer Nothingness": {
+   "panels": [
+    "sheer-1",
+    "sheer-2",
+    "sheer-3"
+   ],
+   "grounds": [
+    "white",
+    "white",
+    "white"
+   ],
+   "ground_hex": [
+    "#d0d3e2",
+    "#d0d8e1",
+    "#c7d0df"
+   ],
+   "paints": [
+    {
+     "id": 16,
+     "hex": "#e6bbce",
+     "area": 0.2283
+    },
+    {
+     "id": 17,
+     "hex": "#bba7a2",
+     "area": 0.1769
+    },
+    {
+     "id": 14,
+     "hex": "#edd57d",
+     "area": 0.1121
+    },
+    {
+     "id": 26,
+     "hex": "#df93c5",
+     "area": 0.0997
+    },
+    {
+     "id": 15,
+     "hex": "#e1dbc5",
+     "area": 0.0921
+    },
+    {
+     "id": 24,
+     "hex": "#8ed3d5",
+     "area": 0.0779
+    },
+    {
+     "id": 1,
+     "hex": "#d594a0",
+     "area": 0.0435
+    },
+    {
+     "id": 33,
+     "hex": "#c85f8a",
+     "area": 0.042
+    },
+    {
+     "id": 22,
+     "hex": "#debfa5",
+     "area": 0.0226
+    },
+    {
+     "id": 4,
+     "hex": "#cb9053",
+     "area": 0.021
+    }
+   ],
+   "mean_chroma": 24.5
+  },
+  "Space Girl": {
+   "panels": [
+    "space-girl"
+   ],
+   "grounds": [],
+   "ground_hex": [],
+   "paints": [
+    {
+     "id": 15,
+     "hex": "#e1dbc5",
+     "area": 0.4775
+    },
+    {
+     "id": 3,
+     "hex": "#d6d7e1",
+     "area": 0.2714
+    },
+    {
+     "id": 14,
+     "hex": "#edd57d",
+     "area": 0.1089
+    },
+    {
+     "id": 22,
+     "hex": "#debfa5",
+     "area": 0.0914
+    },
+    {
+     "id": 28,
+     "hex": "#aeb1b0",
+     "area": 0.0451
+    }
+   ],
+   "mean_chroma": 13.7
+  },
+  "The Space Between": {
+   "panels": [
+    "space-between-slip"
+   ],
+   "grounds": [
+    "aqua"
+   ],
+   "ground_hex": [
+    "#84d8d0"
+   ],
+   "paints": [
+    {
+     "id": 3,
+     "hex": "#d6d7e1",
+     "area": 0.5336
+    },
+    {
+     "id": 15,
+     "hex": "#e1dbc5",
+     "area": 0.2138
+    },
+    {
+     "id": 26,
+     "hex": "#df93c5",
+     "area": 0.1298
+    },
+    {
+     "id": 0,
+     "hex": "#bfb6d9",
+     "area": 0.0876
+    },
+    {
+     "id": 24,
+     "hex": "#8ed3d5",
+     "area": 0.0351
+    }
+   ],
+   "mean_chroma": 12.8
+  },
+  "Tulip": {
+   "panels": [
+    "tulip-indigo-15",
+    "tulip-lilac",
+    "tulip-lilac-2",
+    "tulip-olive",
+    "tulip-indigo"
+   ],
+   "grounds": [
+    "indigo",
+    "lilac",
+    "lilac",
+    "olive",
+    "indigo"
+   ],
+   "ground_hex": [
+    "#1a1436",
+    "#e6e5fd",
+    "#e5e9fd",
+    "#485543",
+    "#2a2838"
+   ],
+   "paints": [
+    {
+     "id": 3,
+     "hex": "#d6d7e1",
+     "area": 0.1013
+    },
+    {
+     "id": 1,
+     "hex": "#d594a0",
+     "area": 0.0859
+    },
+    {
+     "id": 14,
+     "hex": "#edd57d",
+     "area": 0.0853
+    },
+    {
+     "id": 4,
+     "hex": "#cb9053",
+     "area": 0.0706
+    },
+    {
+     "id": 15,
+     "hex": "#e1dbc5",
+     "area": 0.0583
+    },
+    {
+     "id": 16,
+     "hex": "#e6bbce",
+     "area": 0.0534
+    },
+    {
+     "id": 9,
+     "hex": "#455a3f",
+     "area": 0.0498
+    },
+    {
+     "id": 2,
+     "hex": "#7d5942",
+     "area": 0.0466
+    },
+    {
+     "id": 5,
+     "hex": "#39496f",
+     "area": 0.0443
+    },
+    {
+     "id": 18,
+     "hex": "#99bde1",
+     "area": 0.0416
+    }
+   ],
+   "mean_chroma": 25.7
+  }
+ },
+ "order_by_area": [
+  3,
+  16,
+  14,
+  17,
+  15,
+  1,
+  24,
+  18,
+  4,
+  12,
+  23,
+  2,
+  26,
+  0,
+  31,
+  9,
+  11,
+  22,
+  33,
+  28,
+  7,
+  10,
+  27,
+  32,
+  40,
+  21,
+  5,
+  20,
+  19,
+  6,
+  34,
+  25,
+  8,
+  30,
+  29,
+  13,
+  41,
+  39,
+  36,
+  44,
+  37,
+  43,
+  42,
+  35,
+  38
+ ]
+}

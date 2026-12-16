@@ -1,0 +1,186 @@
+{
+ "#d6d7e1": {
+  "name": "titanium white",
+  "family": "white",
+  "note": "white paint as photographed; reads slightly cool"
+ },
+ "#bba7a2": {
+  "name": "warm shadow",
+  "family": "white",
+  "note": "white paint and skin in warm shadow"
+ },
+ "#aeb1b0": {
+  "name": "cool shadow",
+  "family": "white",
+  "note": "white paint in cool shadow"
+ },
+ "#e1dbc5": {
+  "name": "cream",
+  "family": "white"
+ },
+ "#e6bbce": {
+  "name": "blush",
+  "family": "pink-red"
+ },
+ "#d594a0": {
+  "name": "rose pink",
+  "family": "pink-red"
+ },
+ "#c85f8a": {
+  "name": "raspberry",
+  "family": "pink-red"
+ },
+ "#c5354d": {
+  "name": "crimson",
+  "family": "pink-red"
+ },
+ "#b36a61": {
+  "name": "terracotta",
+  "family": "pink-red"
+ },
+ "#804944": {
+  "name": "brick",
+  "family": "pink-red"
+ },
+ "#d78e79": {
+  "name": "salmon",
+  "family": "orange-earth"
+ },
+ "#d46747": {
+  "name": "coral",
+  "family": "orange-earth"
+ },
+ "#ad4628": {
+  "name": "vermilion",
+  "family": "orange-earth"
+ },
+ "#cb9053": {
+  "name": "gold ochre",
+  "family": "orange-earth",
+  "note": "includes metallic gold, which photographs as amber"
+ },
+ "#debfa5": {
+  "name": "biscuit",
+  "family": "orange-earth"
+ },
+ "#9f7d63": {
+  "name": "tan",
+  "family": "orange-earth"
+ },
+ "#7d5942": {
+  "name": "burnt umber",
+  "family": "orange-earth"
+ },
+ "#edd57d": {
+  "name": "lemon",
+  "family": "yellow"
+ },
+ "#c8b183": {
+  "name": "straw",
+  "family": "yellow"
+ },
+ "#e5ab27": {
+  "name": "golden yellow",
+  "family": "yellow"
+ },
+ "#89a478": {
+  "name": "sage",
+  "family": "green"
+ },
+ "#6d865b": {
+  "name": "sap green",
+  "family": "green"
+ },
+ "#455a3f": {
+  "name": "forest green",
+  "family": "green"
+ },
+ "#8ed3d5": {
+  "name": "aqua",
+  "family": "teal-aqua"
+ },
+ "#7ba39d": {
+  "name": "dusty teal",
+  "family": "teal-aqua"
+ },
+ "#99bde1": {
+  "name": "powder blue",
+  "family": "blue"
+ },
+ "#5e84c1": {
+  "name": "cobalt",
+  "family": "blue"
+ },
+ "#778297": {
+  "name": "slate blue",
+  "family": "blue"
+ },
+ "#39496f": {
+  "name": "navy",
+  "family": "blue"
+ },
+ "#bfb6d9": {
+  "name": "lilac",
+  "family": "violet"
+ },
+ "#df93c5": {
+  "name": "orchid",
+  "family": "violet"
+ },
+ "#ce69c8": {
+  "name": "magenta",
+  "family": "violet"
+ },
+ "#a3869b": {
+  "name": "dusty mauve",
+  "family": "violet"
+ },
+ "#242b21": {
+  "name": "green-black",
+  "family": "dark"
+ },
+ "#4e332f": {
+  "name": "oxblood",
+  "family": "dark"
+ },
+ "#2c2c33": {
+  "name": "ink black",
+  "family": "dark"
+ },
+ "#8d9083": {
+  "name": "stone grey",
+  "family": "grey"
+ },
+ "#686b73": {
+  "name": "graphite",
+  "family": "grey"
+ },
+ "#494c4f": {
+  "name": "charcoal",
+  "family": "grey"
+ },
+ "#847074": {
+  "name": "mauve grey",
+  "family": "grey"
+ },
+ "#657b77": {
+  "name": "grey teal",
+  "family": "grey"
+ },
+ "#614e65": {
+  "name": "plum",
+  "family": "violet"
+ },
+ "#894562": {
+  "name": "mulberry",
+  "family": "pink-red"
+ },
+ "#655a27": {
+  "name": "olive ochre",
+  "family": "yellow"
+ },
+ "#916023": {
+  "name": "dark ochre",
+  "family": "orange-earth"
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "seed": 1,
+ "ground": {
+  "name": "pink",
+  "hex": "#ffc5d3"
+ },
+ "series": "Apricity",
+ "area_profile_from": "Apricity Neon",
+ "credit": "Original output from a colour model derived from analysis of Sophie Derrick's published work (https://www.sophiederrickart.com). Not a work by, or endorsed by, Sophie Derrick.",
+ "palette": [
+  {
+   "id": 3,
+   "hex": "#d6d7e1",
+   "name": "titanium white",
+   "area": 0.216,
+   "achieved_share_of_figure": 0.214
+  },
+  {
+   "id": 26,
+   "hex": "#df93c5",
+   "name": "orchid",
+   "area": 0.188,
+   "achieved_share_of_figure": 0.187
+  },
+  {
+   "id": 33,
+   "hex": "#c85f8a",
+   "name": "raspberry",
+   "area": 0.13,
+   "achieved_share_of_figure": 0.13
+  },
+  {
+   "id": 40,
+   "hex": "#c5354d",
+   "name": "crimson",
+   "area": 0.11,
+   "achieved_share_of_figure": 0.108
+  },
+  {
+   "id": 24,
+   "hex": "#8ed3d5",
+   "name": "aqua",
+   "area": 0.089,
+   "achieved_share_of_figure": 0.093
+  },
+  {
+   "id": 16,
+   "hex": "#e6bbce",
+   "name": "blush",
+   "area": 0.076,
+   "achieved_share_of_figure": 0.075
+  },
+  {
+   "id": 0,
+   "hex": "#bfb6d9",
+   "name": "lilac",
+   "area": 0.063,
+   "achieved_share_of_figure": 0.069
+  },
+  {
+   "id": 36,
+   "hex": "#657b77",
+   "name": "grey teal",
+   "area": 0.058,
+   "achieved_share_of_figure": 0.058
+  },
+  {
+   "id": 11,
+   "hex": "#5e84c1",
+   "name": "cobalt",
+   "area": 0.039,
+   "achieved_share_of_figure": 0.037
+  },
+  {
+   "id": 12,
+   "hex": "#c8b183",
+   "name": "straw",
+   "area": 0.031,
+   "achieved_share_of_figure": 0.029
+  }
+ ],
+ "borders": [
+  {
+   "pair": [
+    "lilac",
+    "titanium white"
+   ],
+   "edge_share": 0.084,
+   "corpus_lift": 2.26
+  },
+  {
+   "pair": [
+    "titanium white",
+    "orchid"
+   ],
+   "edge_share": 0.082,
+   "corpus_lift": 0.89
+  },
+  {
+   "pair": [
+    "orchid",
+    "raspberry"
+   ],
+   "edge_share": 0.069,
+   "corpus_lift": 2.24
+  },
+  {
+   "pair": [
+    "raspberry",
+    "crimson"
+   ],
+   "edge_share": 0.066,
+   "corpus_lift": 3.89
+  },
+  {
+   "pair": [
+    "titanium white",
+    "raspberry"
+   ],
+   "edge_share": 0.065,
+   "corpus_lift": 0.7
+  },
+  {
+   "pair": [
+    "titanium white",
+    "blush"
+   ],
+   "edge_share": 0.065,
+   "corpus_lift": 1.33
+  },
+  {
+   "pair": [
+    "titanium white",
+    "aqua"
+   ],
+   "edge_share": 0.054,
+   "corpus_lift": 1.21
+  },
+  {
+   "pair": [
+    "blush",
+    "orchid"
+   ],
+   "edge_share": 0.043,
+   "corpus_lift": 3.46
+  },
+  {
+   "pair": [
+    "raspberry",
+    "grey teal"
+   ],
+   "edge_share": 0.04,
+   "corpus_lift": 0.94
+  },
+  {
+   "pair": [
+    "lilac",
+    "aqua"
+   ],
+   "edge_share": 0.038,
+   "corpus_lift": 0.7
+  },
+  {
+   "pair": [
+    "titanium white",
+    "grey teal"
+   ],
+   "edge_share": 0.034,
+   "corpus_lift": 1.11
+  },
+  {
+   "pair": [
+    "titanium white",
+    "crimson"
+   ],
+   "edge_share": 0.033,
+   "corpus_lift": 0.44
+  },
+  {
+   "pair": [
+    "orchid",
+    "crimson"
+   ],
+   "edge_share": 0.023,
+   "corpus_lift": 0.6
+  },
+  {
+   "pair": [
+    "lilac",
+    "raspberry"
+   ],
+   "edge_share": 0.022,
+   "corpus_lift": 1.16
+  },
+  {
+   "pair": [
+    "titanium white",
+    "cobalt"
+   ],
+   "edge_share": 0.019,
+   "corpus_lift": 0.59
+  }
+ ],
+ "avoided_pairs_touching": 1,
+ "note": "white paints are drawn 55% lighter than measured: photographs grey them"
+}

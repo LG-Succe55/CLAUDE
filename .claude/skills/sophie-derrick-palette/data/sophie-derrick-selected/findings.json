@@ -1,0 +1,41 @@
+{
+ "title": "Sophie Derrick colour study",
+ "headline": "Touching daubs share a hue, and the ground sets the key",
+ "lede": "Colour rules measured from 26 panels by Sophie Derrick: one flat ground behind a head built from about 13 impasto paints on a white base. Neighbouring daubs are tints and shades of one hue far more often than chance, warm sits beside warm, and the head's values follow the ground.",
+ "source": {"label": "sophiederrickart.com, Selected works: Recent Work 2020-26", "url": "https://www.sophiederrickart.com/selected-works/project-one-ephnc-pzphe"},
+ "hero_caption": "Original study generated from the model: Apricity-series paints on a pink ground, placed by learned adjacency. Not a work by the artist; no face, no likeness.",
+ "rules": [
+  {"title": "Neighbours stay in one hue",
+   "body": "71% of borders between coloured daubs fall within 45° of hue, against 29% if the same paints were placed at random. Complementary borders almost vanish: 2% against 11%. Her signature pairs are ladders: one hue, a lighter and a darker version side by side.",
+   "chips": ["blush", "rose pink", "lemon", "straw", "cobalt", "powder blue", "navy"]},
+  {"title": "Step the value, not the hue",
+   "body": "47% of borders change lightness by 8-20 L* units (35% by chance), and jumps above 40 are halved (4% against 9%). Contrast comes from a moderate value step within a hue family.",
+   "chips": ["coral", "salmon", "burnt umber", "tan", "green-black", "forest green"]},
+  {"title": "Warm touches warm",
+   "body": "Warm-cool borders are 9% of all borders against 20% expected. Warm paints touch warm ones (30% against 23%); cool hues meet mostly through white.",
+   "chips": ["gold ochre", "straw", "salmon", "aqua", "powder blue"]},
+  {"title": "Contrasting paints share a head but are kept apart",
+   "body": "Lemon appears with blush in 13 panels yet touches it at 0.14× chance; the same holds for lemon with powder blue, rose pink and orchid, gold ochre with cobalt, and aqua with orchid. White or a bridging tint sits between them.",
+   "chips": ["lemon", "blush", "orchid", "aqua", "cobalt", "gold ochre"]},
+  {"title": "White is the base",
+   "body": "Titanium white is in 21 of 26 heads, at a median 12% of the figure. With cream and white in shadow it makes up a median 21%, and a white-family paint is the largest in 14 of 26 heads.",
+   "chips": ["titanium white", "cream", "warm shadow"]},
+  {"title": "One flat ground, about 30% of the panel",
+   "body": "Every panel has a single flat ground. It covers a median 30% of the panel (26-33% for the middle half). 15 of 24 grounds are pale (lilac, pink, sky blue, mint, neon green, salmon, white); 4 are deep (indigo, forest green, olive).",
+   "chips": []},
+  {"title": "The ground sets the figure's key",
+   "body": "Give each head another panel's ground and the match gets worse: the gap between head and ground lightness grows from 16 to 20 L* (real value below 99.8% of 2,000 shuffles), and the head's paints move further from the ground (ΔE00 30 against 32). The ground's own hue also recurs in the head: 18% of its coloured paint against 12%, a weaker result (97th percentile).",
+   "chips": []},
+  {"title": "Each series has its own key",
+   "body": "Apricity is the most saturated (mean chroma 33): lemon, aqua, crimson and gold ochre on pink, sky blue and neon green. Laid Bare is the quietest (16): white, warm shadow, tan, blush and burnt umber on salmon, aqua and blush. Earthly Origin sets forest green against blush and rose pink; Colour Me Happy runs on powder blue, aqua and salmon.",
+   "chips": ["crimson", "aqua", "tan", "forest green", "powder blue"]}
+ ],
+ "caveats": [
+  "Colours are measured from photographs taken in different light, several of them installation shots with walls, reflections and glare. Treat each hex as approximate (±5 ΔE00). Metallic gold reads as amber or straw.",
+  "White paint photographs as pale grey, and white in shadow as grey or warm grey. 'Warm shadow' and 'cool shadow' are mostly shading on white, not separate paints.",
+  "26 panels from one page of the artist's site (two duplicate collection shots removed). Many pairs appear in only 3-6 panels: tendencies with 90% bootstrap intervals, not laws.",
+  "The ground/figure split is automatic. It failed on the three white 'Sheer Nothingness' panels and one blush 'Laid Bare' panel, where white paint matches the ground; those four are left out of ground-share and outline figures but kept in the paint palette. Cut-out pieces (Free'd Feint, Space Girl) have no ground.",
+  "Paints along the outline sit closer to the ground's colour than the rest of the head does (ΔE00 24 against 32, in all 20 split panels). Part of this is the photograph blending the edge, so it is not offered as a rule.",
+  "Shuffling grounds tests whether ground and head were chosen together. With 24 grounds it detects strong habits only, and it cannot tell her choice of ground from the lighting of each photo."
+ ]
+}
