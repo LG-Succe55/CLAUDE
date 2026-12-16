@@ -1,6 +1,6 @@
 ---
 name: artwork-palette
-description: Extract colour palettes and colour-adjacency rules from artwork, i.e. which colours an artist puts next to each other, how often, and whether more than chance. Turn them into a data-backed colour style guide, CSS tokens, new palettes and original compositions. Ships a ready-made analysis of Helen Beard's portraiture (40 paints, adjacency + co-occurrence model). Use this whenever someone wants a palette or style guide from paintings, illustrations, a portfolio URL or reference images; asks what colours an artist uses or pairs; wants "colours that go next to each other" computed rather than guessed; wants palettes or compositions in the spirit of a body of work; or mentions Helen Beard. Use it even if they never say "palette".
+description: Extract colour palettes and colour-adjacency rules from artwork, i.e. which colours an artist puts next to each other, how often, and whether more than chance. Turn them into a data-backed colour style guide, CSS tokens, new palettes and original compositions. Ships a ready-made analysis of Helen Beard's portraiture (40 paints, adjacency + co-occurrence model). Use this whenever someone wants a palette or style guide from paintings, illustrations, a portfolio URL or reference images; asks what colours an artist uses or pairs; wants "colours that go next to each other" computed rather than guessed; wants palettes or compositions in the spirit of a body of work; wants a photo or image rendered in an artist's flat-colour style; or mentions Helen Beard. Use it even if they never say "palette".
 ---
 
 # Artwork palette + adjacency
@@ -17,12 +17,30 @@ obey those rules. Everything is numpy + Pillow; scripts live in `scripts/`.
 | "What goes next to X?" | `python scripts/generate.py neighbors --data <DATA> --color "<name or hex>"` |
 | A new palette in that spirit | `python scripts/generate.py palette --data <DATA> [--n 8] [--era 2023] [--start lilac] --png out.png` |
 | A visual sketch / poster / background using the rules | `python scripts/generate.py compose --data <DATA> --seed 3 [--era 2019] --out out/comp` → `.svg .png .json` |
+| A **photo rendered in that style** | `python scripts/stylize.py PHOTO --data <DATA> --out out/render --seed 1` → `.png .json _swatches.png`. Render seeds 1–4 in `balanced` and `shifted` and show a contact sheet: the palette changes a lot by seed. See "Rendering a photo" |
 | The same analysis for **another artist / image set** | Run the workflow below |
 | Design tokens | Copy §10 of the style guide, or generate them from `palette.json` |
 
 `<DATA>` for the bundled set is `data/helen-beard-portraiture` (62 oil works, 2010–2023). The
 early acrylic and wallpaper works (1999–2009) are in `data/helen-beard-early`, a different
 system that should not be mixed with the oils.
+
+## Rendering a photo
+
+`stylize.py` simplifies the photo into flat shapes, then paints each shape from the corpus palette.
+Shapes come from superpixels merged across weak edges, so gradients become one field and real edges
+survive. Each shape's paint is chosen by optimising the learned adjacency together with legibility.
+
+- **`--mode balanced`** (default): colourful subjects keep their colour family (a red car stays red),
+  neutrals take the artist's colours, and values move to the artist's key. **`shifted`** frees hue
+  entirely. **`faithful`** is a posterised photo in her paints; it rarely looks like her work.
+- **`--regions`**: 70 keeps a car or a figure legible; 30–40 is closer to her own simplicity (median 15).
+- **Check the result by eye**, not just the JSON: look for the subject merging into a background
+  field of the same paint. If it does, try another seed or more regions.
+- **Low-key photos** (night, black backgrounds) are lifted to her key by value histogram matching. Expect
+  dark areas to become coloured mid-tones; that is intended.
+- **Rights and credit:** the output is a new image made from the user's photo. Keep the credit line from
+  the JSON with anything shared, and remember that the source photo has its own rights holder.
 
 ## Workflow for a new corpus
 
@@ -93,7 +111,7 @@ session carries a credit. A good credit has four parts:
 The scripts handle most of this:
 - **Extraction:** pass `--artist`, `--artist-url` and `--source-url` to `extract_palette.py`. It writes a
   `credit` block into `palette.json` and `adjacency.json`.
-- **Downstream:** `render_report.py`, `build_page.py` and `generate.py` read that block. They put it in the
+- **Downstream:** `render_report.py`, `build_page.py`, `generate.py` and `stylize.py` read that block. They put it in the
   report footer, the page hero and footer, palette JSON, and a `<desc>` in every generated SVG.
 - **Written guides:** for a guide written by hand, open it with a credit block like the one at the top of
   `references/helen-beard-portraiture.md`.
@@ -109,6 +127,7 @@ repositories and published pages; share swatches, numbers and new work instead.
 - `scripts/extract_palette.py`: full analysis (palette, adjacency, bootstrap, selection test).
   `--report` renders `report.png`.
 - `scripts/generate.py`: `neighbors` · `palette` · `compose`.
+- `scripts/stylize.py`: render a photo as flat fields in the corpus palette (imports `generate.py`).
 - `scripts/build_page.py`: interactive HTML style guide from a dataset + `findings.json` + hero SVG.
 - `scripts/fetch_gallery.py`, `scripts/apply_names.py`, `scripts/render_report.py`,
   `scripts/colorlib.py` (Lab, ΔE2000, k-means, mat detection).
