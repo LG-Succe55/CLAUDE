@@ -35,7 +35,8 @@ system that should not be mixed with the oils.
    details and crops, and works in a different medium or period their own `group`. Mixed systems blur
    both. Here, wallpaper collages vs flat oils were separated.
 3. **Extract with a visual check.**
-   `python scripts/extract_palette.py --images work/img --meta work/img/meta.json --groups core --out work/out --debug`
+   `python scripts/extract_palette.py --images work/img --meta work/img/meta.json --groups core --out work/out --debug \
+   --artist "<name>" --artist-url <artist site> --source-url <gallery URL>`
    Open `work/out/debug/*.png` (original | quantised) and confirm that walls are gone, pale paint
    is kept and accents survive. Tune with `references/method.md`. Re-runs reuse the per-image cache.
 4. **Choose the merge threshold deliberately.** Compare `--merge-de 9/11/13` and pick the coarsest
@@ -79,13 +80,32 @@ system that should not be mixed with the oils.
   artwork, its figures or its composition. If someone asks for a copy of a particular painting,
   offer an original piece that uses the colour system instead.
 
-## Attribution and data hygiene
+## Credit the artist
 
-Describe outputs as "palette derived from analysis of published images of X's work". Keep downloaded
-images out of repositories and published pages; share swatches, numbers and new work instead.
+The palette is the artist's work, even when the output is just numbers, so every output that leaves the
+session carries a credit. A good credit has four parts:
+
+1. **The artist's name**, linked to their own site.
+2. **A © line**: "Artworks © <artist>".
+3. **The source**: the page the images came from.
+4. **Independence**: "Independent study; not affiliated with or endorsed by the artist."
+
+The scripts handle most of this:
+- **Extraction:** pass `--artist`, `--artist-url` and `--source-url` to `extract_palette.py`. It writes a
+  `credit` block into `palette.json` and `adjacency.json`.
+- **Downstream:** `render_report.py`, `build_page.py` and `generate.py` read that block. They put it in the
+  report footer, the page hero and footer, palette JSON, and a `<desc>` in every generated SVG.
+- **Written guides:** for a guide written by hand, open it with a credit block like the one at the top of
+  `references/helen-beard-portraiture.md`.
+- **Bundled Helen Beard data:** keep `CREDITS.md` with it.
+
+Generated compositions are original work. Describe them as "made with a colour model derived from <artist>'s
+work". Never present them as the artist's work, or as endorsed by the artist. Keep downloaded images out of
+repositories and published pages; share swatches, numbers and new work instead.
 
 ## Files
 
+- `CREDITS.md`: credit for the bundled Helen Beard data; keep it with that data.
 - `scripts/extract_palette.py`: full analysis (palette, adjacency, bootstrap, selection test).
   `--report` renders `report.png`.
 - `scripts/generate.py`: `neighbors` · `palette` · `compose`.

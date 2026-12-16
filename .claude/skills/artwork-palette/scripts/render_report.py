@@ -61,7 +61,8 @@ def render(palette, adjacency, out_png, min_images=5, title=None):
     cell = max(14, min(26, (W - 260) // max(n, 1)))
     heat_h = n * cell + 140
     pair_h = 520
-    H = 110 + rows * (sw + 70) + heat_h + pair_h
+    credit = palette.get("credit") or {}
+    H = 110 + rows * (sw + 70) + heat_h + pair_h + (70 if credit else 0)
     im = Image.new("RGB", (W, H), (248, 246, 242))
     d = ImageDraw.Draw(im)
     d.text((40, 30), title or palette.get("title", "Palette + adjacency report"), fill=(20, 20, 20), font=f_l)
@@ -124,6 +125,11 @@ def render(palette, adjacency, out_png, min_images=5, title=None):
                lambda r: f"{r['share'] * 100:.2f}% of all edges · lift {r['lift']:.2f}")
     pair_block(1020, py, "Share a canvas, avoid touching", adjacency.get("avoided_pairs", []),
                lambda r: f"lift {r['lift']:.2f} [{r['lift_ci90'][0]}–{r['lift_ci90'][1]}] · co {r['images_cooccur']}")
+    if credit:
+        d.line([(40, H - 64), (W - 40, H - 64)], fill=(200, 196, 190), width=1)
+        d.text((40, H - 54), f"{credit.get('copyright', '')} · "
+               f"{credit.get('artist_url') or credit.get('source_url') or ''}", fill=(20, 20, 20), font=f_m)
+        d.text((40, H - 28), credit.get("statement", ""), fill=(90, 90, 90), font=f_s)
     im.save(out_png)
     return out_png
 

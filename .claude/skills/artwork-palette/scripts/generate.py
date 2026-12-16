@@ -16,6 +16,7 @@ Dependencies: numpy, Pillow.
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import math
 import os
@@ -36,6 +37,10 @@ class Model:
         pi = os.path.join(d, "per_image.json")
         self.per = json.load(open(pi)) if os.path.exists(pi) else []
         self.C = self.pal["colors"]
+        cr = self.pal.get("credit") or {}
+        self.credit = (f"Original output from a colour model derived from analysis of {cr['artist']}'s published work "
+                       f"({cr.get('artist_url') or cr.get('source_url') or ''}). Not a work by, or endorsed by, "
+                       f"{cr['artist']}.") if cr.get("artist") else None
         self.K = len(self.C)
         self.lab = np.array([c["lab"] for c in self.C])
         self.L = self.lab[:, 0]
@@ -303,7 +308,7 @@ def compose(M: Model, n=None, era=None, seed=0, W=1000, H=1200, iters=30000, sta
                     corpus_lift=round(float(M.lift[a, b]), 2))
                for (a, b), v in sorted(agg.items(), key=lambda kv: -kv[1])]
     wl = sum(v * math.log(M.lift[a, b]) for (a, b), v in agg.items()) / max(sum(agg.values()), 1e-9)
-    info = dict(seed=seed, era=era, template_canvas=template,
+    info = dict(seed=seed, era=era, template_canvas=template, credit=M.credit,
                 palette=[dict(**c, achieved_area=round(float(got[i]), 3)) for i, c in enumerate(pal)],
                 borders=borders, mean_log_lift=round(wl, 3), same_colour_touches=int(sum(
                     1 for i, j, w in ei if x[i] == x[j])))
@@ -312,8 +317,10 @@ def compose(M: Model, n=None, era=None, seed=0, W=1000, H=1200, iters=30000, sta
 
 
 def write_outputs(layers, fills, info, stem, W, H):
-    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
-             f'<rect width="{W}" height="{H}" fill="{fills[0]}"/>']
+    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">']
+    if info.get("credit"):
+        parts.append(f"<desc>{html.escape(info['credit'])}</desc>")
+    parts.append(f'<rect width="{W}" height="{H}" fill="{fills[0]}"/>')
     for P, f in zip(layers[1:], fills[1:]):
         parts.append(f'<path d="{svg_path(P)}" fill="{f}"/>')
     parts.append("</svg>")
@@ -364,11 +371,13 @@ def main():
                             tag="signature" if (x, y) in M.sig else "avoid-touching" if (x, y) in M.avoid else ""))
         row.sort(key=lambda r: -r["p_neighbour"])
         print(json.dumps(dict(colour=M.C[c]["name"], hex=M.C[c]["hex"], neighbours=row[:a.top],
-                              most_overweighted=sorted(row, key=lambda r: -r["lift"])[:5]), indent=1))
+                              most_overweighted=sorted(row, key=lambda r: -r["lift"])[:5], credit=M.credit), indent=1))
     elif a.cmd == "palette":
         start = M.find(a.start) if a.start else None
         pal, tmpl = sample_palette(M, n=a.n, era=a.era, start=start, seed=a.seed)
         out = dict(palette=pal, area_profile_from=tmpl, pairs=pair_notes(M, [c["id"] for c in pal]))
+        if M.credit:
+            out["credit"] = M.credit
         print(json.dumps(out, indent=1))
         if a.png:
             swatch_png(pal, a.png)
@@ -377,7 +386,8 @@ def main():
         start = M.find(a.start) if a.start else None
         layers, fills, info = compose(M, n=a.n, era=a.era, seed=a.seed, W=W, H=H, iters=a.iters, start=start)
         write_outputs(layers, fills, info, a.out, W, H)
-        print(json.dumps({k: info[k] for k in ("palette", "mean_log_lift", "same_colour_touches")}, indent=1))
+        print(json.dumps({k: info[k] for k in ("palette", "mean_log_lift", "same_colour_touches", "credit")},
+                         indent=1))
 
 
 if __name__ == "__main__":

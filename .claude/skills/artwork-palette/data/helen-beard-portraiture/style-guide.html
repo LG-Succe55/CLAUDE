@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Helen Beard palette study</title>
-<meta name="claude:search" content="An interactive colour style guide derived from 62 artworks: 40 paints grouped by family, a what-goes-next-to-what explorer, an adjacency heatmap, signature and avoided pairs, era profiles and CSS tokens. Like a palette study or colour field guide, in flat colour blocks.">
+<meta name="claude:search" content="An interactive colour style guide derived from 62 artworks by Helen Beard: 40 paints grouped by family, a what-goes-next-to-what explorer, an adjacency heatmap, signature and avoided pairs, era profiles and CSS tokens. Like a palette study or colour field guide, in flat colour blocks.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -28,6 +28,7 @@ a{color:inherit}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
 .hero .txt{padding-bottom:clamp(28px,4vw,64px)}
 .lede{font-size:18px;margin-top:16px}
+.credit{font-size:14px;margin-top:10px;opacity:.85}.credit:empty{display:none}
 .figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:26px}
 .figs b{display:block;font:600 clamp(28px,3.6vw,40px)/1 Outfit,sans-serif}
 .figs span{font-size:14px}
@@ -93,6 +94,7 @@ pre{background:var(--card);padding:16px;border-radius:6px;font-size:13px;line-he
 .recipe ol{padding-left:1.2em;margin:0}.recipe li{margin-bottom:8px}
 footer{font-size:14px;color:var(--mute)}
 footer ul{padding-left:1.1em}
+footer h3+p{margin-bottom:22px}footer h3{color:var(--ink)}
 @media(max-width:760px){.explore,.recipe{grid-template-columns:1fr}.fam{grid-template-columns:1fr}.cmp .r{grid-template-columns:minmax(0,1fr) 5.5em}.cmp .r .b{grid-column:1/-1;grid-row:2}.row{grid-template-columns:28px minmax(0,7em) minmax(0,1fr) 6.5em}}
 @media(prefers-reduced-motion:no-preference){.sel{transition:background .2s}}
 </style>
@@ -103,6 +105,7 @@ footer ul{padding-left:1.1em}
   <div class="txt">
    <h1>Forty pre-harmonised paints and a handful of rules</h1>
    <p class="lede">Colour analysis of 62 flat-colour oil works (2010–2023) from Helen Beard&#x27;s portraiture page. Almost any eight of these paints, at her proportions, are statistically indistinguishable from her canvases on contrast. The palette carries the style. The rules below are the decisions that beat chance.</p>
+   <p class="credit">Paintings by <a href="https://www.helenbeard.art">Helen Beard</a>. Artworks © Helen Beard. Independent study, not affiliated with or endorsed by the artist.</p>
    <div class="figs">
     <div><b>62</b><span>works analysed</span></div>
     <div><b>40</b><span>paints in the vocabulary</span></div>
@@ -111,6 +114,7 @@ footer ul{padding-left:1.1em}
    </div>
   </div>
   <figure class="art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1000" role="img" aria-label="Generated composition" preserveAspectRatio="xMidYMid slice">
+<desc>Original output from a colour model derived from analysis of Helen Beard&#x27;s published work (https://www.helenbeard.art). Not a work by, or endorsed by, Helen Beard.</desc>
 <rect width="900" height="1000" fill="#a46b9e"/>
 <path d="M158.0,763.1 C125.6,699.5 85.4,594.5 124.3,517.5 C163.2,440.4 319.7,333.8 391.3,300.8 C463.0,267.9 503.3,298.5 554.2,320.0 C605.1,341.4 670.8,372.9 696.8,429.6 C722.7,486.3 725.2,594.2 709.8,660.4 C694.4,726.6 639.5,784.5 604.3,826.9 C569.0,869.2 546.0,902.4 498.4,914.4 C450.8,926.4 375.4,924.2 318.7,899.0 C262.0,873.8 190.4,826.7 158.0,763.1Z" fill="#90417b"/>
 <path d="M-129.0,858.2 C-176.6,802.8 -199.6,669.7 -179.0,585.4 C-158.4,501.2 -88.6,421.2 -5.5,352.6 C77.6,284.1 179.7,181.9 319.7,174.0 C459.8,166.1 757.1,250.5 834.6,305.0 C912.1,359.6 813.0,436.5 784.7,501.3 C756.5,566.1 746.8,625.8 665.3,693.9 C583.7,762.1 388.2,872.6 295.2,910.0 C202.1,947.4 177.8,926.9 107.1,918.2 C36.4,909.6 -81.3,913.7 -129.0,858.2Z" fill="#caa6c8"/>
@@ -208,9 +212,10 @@ footer ul{padding-left:1.1em}
 </div></section>
 
 <footer class="band"><div class="wrap">
+ <h3>Credit</h3><p>Every painting analysed here is by <a href="https://www.helenbeard.art">Helen Beard</a> and remains © Helen Beard. The colour data was measured from photographs published at <a href="https://www.helenbeard.art/portraiture-1">helenbeard.art/portraiture-1</a>. This is an independent study: it is not affiliated with or endorsed by the artist, and it reproduces none of the paintings. To see the work, visit <a href="https://www.helenbeard.art">Helen Beard</a>'s site.</p>
  <h3>Method and caveats</h3>
  <ul id="cav"></ul>
- <p>Source images: <a href="https://www.helenbeard.art/portraiture-1">helenbeard.art/portraiture-1</a>. This study shows derived colour data and original generated shapes only; no artwork is reproduced. Pipeline: CIELAB k-means per work, wall and mat removal, ΔE2000 merge into a shared palette, boundary counts at a 3 px offset, an area-only null model, and bootstrap intervals.</p>
+ <p>This study shows derived colour data and original generated shapes only. Pipeline: CIELAB k-means per work, wall and mat removal, ΔE2000 merge into a shared palette, boundary counts at a 3 px offset, an area-only null model, and bootstrap intervals.</p>
 </div></footer>
 
 <script>

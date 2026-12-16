@@ -3,6 +3,7 @@
  "headline": "Forty pre-harmonised paints and a handful of rules",
  "lede": "Colour analysis of 62 flat-colour oil works (2010–2023) from Helen Beard's portraiture page. Almost any eight of these paints, at her proportions, are statistically indistinguishable from her canvases on contrast. The palette carries the style. The rules below are the decisions that beat chance.",
  "source": {"label": "helenbeard.art/portraiture-1", "url": "https://www.helenbeard.art/portraiture-1"},
+ "credit": {"artist": "Helen Beard", "artist_url": "https://www.helenbeard.art", "copyright": "Artworks © Helen Beard", "statement": "Colour data derived from photographs of Helen Beard's paintings published at helenbeard.art/portraiture-1. Independent study; not affiliated with or endorsed by the artist. No artwork images are included."},
  "hero_caption": "Original composition generated from the model with the bundled generator. It is not a Helen Beard work.",
  "rules": [
   {"title": "One dark anchor per canvas",

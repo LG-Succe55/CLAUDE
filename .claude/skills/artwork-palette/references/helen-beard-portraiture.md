@@ -1,5 +1,11 @@
 # Helen Beard — Portraiture: colour style guide (derived)
 
+> **Credit.** All paintings analysed here are by **Helen Beard** (<https://www.helenbeard.art>).
+> Artworks © Helen Beard. The colour data was measured from photographs she published at
+> <https://www.helenbeard.art/portraiture-1>. This is an independent study: it is not affiliated with or
+> endorsed by the artist, and it contains none of her images. Keep this credit with any part of this guide
+> you share or publish.
+
 Derived by `scripts/extract_palette.py` from the 69 images on helenbeard.art/portraiture-1. The **core
 model is built from 62 oil works (2010–2023)**. The 7 acrylic-and-wallpaper works (1999–2009) follow a
 different system and are kept as their own dataset (`data/helen-beard-early/`), summarised in §9.

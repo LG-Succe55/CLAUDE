@@ -264,6 +264,20 @@ def is_warm(h, C):
 
 
 # ---------------------------------------------------------------- main
+def make_credit(a):
+    """Credit block carried by every output: who made the work, where the images came from, and that
+    this is an independent study. Returns None if no artist was given."""
+    if not a.artist:
+        return None
+    where = a.source_url or a.artist_url or "the artist's published images"
+    return dict(
+        artist=a.artist, artist_url=a.artist_url, source_url=a.source_url,
+        copyright=f"Artworks \u00a9 {a.artist}",
+        statement=a.credit or (f"Colour data derived from photographs of {a.artist}'s work published at "
+                               f"{where}. Independent study; not affiliated with or endorsed by the artist. "
+                               "No artwork images are included."))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--images", required=True)
@@ -280,6 +294,10 @@ def main():
     ap.add_argument("--min-support", type=int, default=3, help="images needed to list a pair")
     ap.add_argument("--bootstrap", type=int, default=300, help="bootstrap resamples over canvases")
     ap.add_argument("--report", action="store_true", help="also render report.png")
+    ap.add_argument("--artist", help="artist's name; written into a credit block in every output")
+    ap.add_argument("--artist-url", help="artist's own site")
+    ap.add_argument("--source-url", help="page the images were downloaded from")
+    ap.add_argument("--credit", help="override the credit statement")
     ap.add_argument("--debug", action="store_true", help="save per-image quantised previews")
     a = ap.parse_args()
 
@@ -588,7 +606,10 @@ def main():
 
     params = {k: getattr(a, k) for k in ("max_side", "k", "local_merge", "merge_de", "min_area",
                                          "edge_drop", "offset", "min_support", "groups")}
+    credit = make_credit(a)
     palette = dict(n_images=N, params=params, colors=colors, composition=composition)
+    if credit:
+        palette = {"credit": credit, **palette}
     order = sorted(range(K), key=lambda g: -colors[g]["area_share"])
     palette["order_by_area"] = order
     adjacency = dict(
@@ -601,6 +622,8 @@ def main():
         workhorse_pairs=workhorse, signature_pairs=signature, avoided_pairs=avoided,
         go_together=go_together, kept_apart=kept_apart, triads=triads,
         contrast=contrast, selection=selection)
+    if credit:
+        adjacency = {"credit": credit, **adjacency}
     json.dump(palette, open(os.path.join(a.out, "palette.json"), "w"), indent=1)
     json.dump(adjacency, open(os.path.join(a.out, "adjacency.json"), "w"))
     json.dump(per_image, open(os.path.join(a.out, "per_image.json"), "w"), indent=1)

@@ -1,4 +1,12 @@
 {
+ "credit": {
+  "artist": "Helen Beard",
+  "artist_url": "https://www.helenbeard.art",
+  "copyright": "Artworks © Helen Beard",
+  "source_url": "https://www.helenbeard.art/portraiture-1",
+  "works": "7 acrylic and wallpaper works (1999–2009)",
+  "statement": "Colour data derived from photographs of Helen Beard's paintings published at helenbeard.art/portraiture-1. Independent study; not affiliated with or endorsed by the artist. No artwork images are included."
+ },
  "n_images": 7,
  "params": {
   "max_side": 480,

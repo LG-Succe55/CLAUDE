@@ -25,8 +25,10 @@
   `images_adjacent`, `images_cooccur`. Ranked lists: `workhorse_pairs`, `signature_pairs`,
   `avoided_pairs`, `go_together`, `kept_apart`, `triads`. Also `contrast` (observed vs null) and
   `selection` (real vs random canvases).
+- `credit` (top of `palette.json` and `adjacency.json`, written when `--artist` is given): artist,
+  artist_url, source_url, copyright, statement. Every downstream output shows it.
 - `per_image.json`: each work's metadata and its paints with areas.
-- `report.png`: swatches, log2 lift heatmap (cell size ∝ boundary share), pair lists.
+- `report.png`: swatches, log2 lift heatmap (cell size ∝ boundary share), pair lists, credit footer.
 
 ## Reading the numbers (don't overclaim)
 

@@ -3,9 +3,11 @@
 
   python build_page.py --data DIR --findings DIR/findings.json --hero comp.svg --out guide.html
 
-findings.json: {"title","headline","lede","source":{"label","url"},"hero_caption",
+findings.json: {"title","headline","lede","source":{"label","url"},
+                "credit":{"artist","artist_url","copyright","statement"},"hero_caption",
                 "rules":[{"title","body","chips":[colour names]}],"caveats":[...]}
 The hero should be an ORIGINAL composition (generate.py compose), never the artist's images.
+The credit (findings.json, else palette.json) is shown under the lede and in the footer.
 """
 from __future__ import annotations
 
@@ -58,13 +60,30 @@ def main():
     js = json.dumps(data, separators=(",", ":")).replace("</", "<\\/")
     e = html.escape
     src = F.get("source", {})
+    cr = F.get("credit") or P.get("credit") or {}
+    src_url = src.get("url") or cr.get("source_url") or "#"
+    src_label = src.get("label") or src_url
+    if cr.get("artist"):
+        who = (f'<a href="{e(cr["artist_url"])}">{e(cr["artist"])}</a>' if cr.get("artist_url")
+               else e(cr["artist"]))
+        credit_short = (f'Paintings by {who}. {e(cr.get("copyright", ""))}. '
+                        "Independent study, not affiliated with or endorsed by the artist.")
+        credit_full = (f'<h3>Credit</h3><p>Every painting analysed here is by {who} and remains '
+                       f'\u00a9 {e(cr["artist"])}. The colour data was measured from photographs '
+                       f'published at <a href="{e(src_url)}">{e(src_label)}</a>. '
+                       "This is an independent study: it is not affiliated with or endorsed by the artist, "
+                       "and it reproduces none of the paintings. To see the work, visit "
+                       f"{who}'s site.</p>")
+    else:
+        credit_short = ""
+        credit_full = f'<p>Source images: <a href="{e(src_url)}">{e(src_label)}</a>.</p>'
     page = TEMPLATE
     for k, v in {
         "{{TITLE}}": e(F.get("title", "Palette study")),
         "{{HEADLINE}}": e(F.get("headline", "")),
         "{{LEDE}}": e(F.get("lede", "")),
-        "{{SRC_LABEL}}": e(src.get("label", "")),
-        "{{SRC_URL}}": e(src.get("url", "#")),
+        "{{CREDIT_SHORT}}": credit_short,
+        "{{CREDIT_FULL}}": credit_full,
         "{{CAPTION}}": e(F.get("hero_caption", "")),
         "{{N}}": str(P["n_images"]),
         "{{K}}": str(K),
@@ -72,7 +91,8 @@ def main():
         "{{FIELD}}": f"{P['composition']['largest_field'][2] * 100:.0f}%",
         "{{SVG}}": svg,
         "{{DATA}}": js,
-        "{{SEARCH}}": e(f"An interactive colour style guide derived from {P['n_images']} artworks: "
+        "{{SEARCH}}": e(f"An interactive colour style guide derived from {P['n_images']} artworks"
+                        f"{' by ' + cr['artist'] if cr.get('artist') else ''}: "
                         f"{K} paints grouped by family, a what-goes-next-to-what explorer, an adjacency "
                         "heatmap, signature and avoided pairs, era profiles and CSS tokens. "
                         "Like a palette study or colour field guide, in flat colour blocks."),
@@ -112,6 +132,7 @@ a{color:inherit}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
 .hero .txt{padding-bottom:clamp(28px,4vw,64px)}
 .lede{font-size:18px;margin-top:16px}
+.credit{font-size:14px;margin-top:10px;opacity:.85}.credit:empty{display:none}
 .figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:26px}
 .figs b{display:block;font:600 clamp(28px,3.6vw,40px)/1 Outfit,sans-serif}
 .figs span{font-size:14px}
@@ -177,6 +198,7 @@ pre{background:var(--card);padding:16px;border-radius:6px;font-size:13px;line-he
 .recipe ol{padding-left:1.2em;margin:0}.recipe li{margin-bottom:8px}
 footer{font-size:14px;color:var(--mute)}
 footer ul{padding-left:1.1em}
+footer h3+p{margin-bottom:22px}footer h3{color:var(--ink)}
 @media(max-width:760px){.explore,.recipe{grid-template-columns:1fr}.fam{grid-template-columns:1fr}.cmp .r{grid-template-columns:minmax(0,1fr) 5.5em}.cmp .r .b{grid-column:1/-1;grid-row:2}.row{grid-template-columns:28px minmax(0,7em) minmax(0,1fr) 6.5em}}
 @media(prefers-reduced-motion:no-preference){.sel{transition:background .2s}}
 </style>
@@ -187,6 +209,7 @@ footer ul{padding-left:1.1em}
   <div class="txt">
    <h1>{{HEADLINE}}</h1>
    <p class="lede">{{LEDE}}</p>
+   <p class="credit">{{CREDIT_SHORT}}</p>
    <div class="figs">
     <div><b>{{N}}</b><span>works analysed</span></div>
     <div><b>{{K}}</b><span>paints in the vocabulary</span></div>
@@ -281,9 +304,10 @@ footer ul{padding-left:1.1em}
 </div></section>
 
 <footer class="band"><div class="wrap">
+ {{CREDIT_FULL}}
  <h3>Method and caveats</h3>
  <ul id="cav"></ul>
- <p>Source images: <a href="{{SRC_URL}}">{{SRC_LABEL}}</a>. This study shows derived colour data and original generated shapes only; no artwork is reproduced. Pipeline: CIELAB k-means per work, wall and mat removal, ΔE2000 merge into a shared palette, boundary counts at a 3 px offset, an area-only null model, and bootstrap intervals.</p>
+ <p>This study shows derived colour data and original generated shapes only. Pipeline: CIELAB k-means per work, wall and mat removal, ΔE2000 merge into a shared palette, boundary counts at a 3 px offset, an area-only null model, and bootstrap intervals.</p>
 </div></footer>
 
 <script>
